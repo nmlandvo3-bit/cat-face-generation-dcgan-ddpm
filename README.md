@@ -18,6 +18,41 @@ reproducibility verification.
 ![Diffusers](https://img.shields.io/badge/Hugging%20Face-Diffusers-yellow)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)
 
+## Explore the Project
+
+- **[View the complete experimental notebook](cat_face_generation_dcgan_ddpm.ipynb)**
+- [Complete experimental history](docs/experiment_history.md)
+- [Model methodology](docs/methodology.md)
+- [Independent reproducibility documentation](docs/reproducibility.md)
+- [Dataset sources and attribution](data/README.md)
+
+The notebook contains the complete implementation,
+training experiments, generated images, and saved
+evaluation results.
+
+The saved outputs can be inspected without retraining.
+
+## Table of Contents
+
+- [Final Results](#final-results)
+- [Project Highlights](#project-highlights)
+- [Project Objectives](#project-objectives)
+- [Datasets](#datasets)
+- [Dataset Sources and Attribution](#dataset-sources-and-attribution)
+- [Model Architectures](#model-architectures)
+- [Experimental Progression](#experimental-progression)
+- [Training Performance](#training-performance)
+- [DDPM Color Stability Investigation](#ddpm-color-stability-investigation)
+- [Independent Image Reproduction](#independent-image-reproduction)
+- [Development Environment](#development-environment)
+- [Repository Structure](#repository-structure)
+- [Notebook](#notebook)
+- [Model Resources](#model-resources)
+- [Limitations](#limitations)
+- [Academic Context](#academic-context)
+- [References](#references)
+- [Technical Documentation](#technical-documentation)
+
 ## Final Results
 
 Both generative models produce a final 3 x 3 grid
@@ -201,6 +236,39 @@ removes noise to generate new images.
 - Regenerated all 18 approved images.
 - Confirmed exact pixel reproduction in the tested
   NVIDIA CUDA environment.
+
+## Training Performance
+
+The training histories document the optimization
+process for both generative architectures.
+
+DCGAN completed 100 cumulative training epochs,
+while DDPM completed 40 cumulative training epochs.
+
+### DCGAN - Extended V3
+
+![DCGAN - Extended V3 training loss](outputs/dcgan/dcgan_extended_v3/v3_epoch_loss_curve.png)
+
+### DCGAN - Extended V3
+
+![DCGAN - Extended V3 training loss](outputs/dcgan/dcgan_extended_v3/v3_iteration_loss_curve.png)
+
+### Training Configuration and Performance
+
+![Training performance comparison](outputs/comparison/training_performance_comparison.png)
+
+### Training Evidence
+
+- [DCGAN baseline](outputs/dcgan/dcgan_baseline_v1/)
+- [DCGAN extended training](outputs/dcgan/dcgan_extended_v3/)
+- [DDPM baseline](outputs/ddpm/ddpm_baseline_v1/)
+- [DDPM optimized training](outputs/ddpm/ddpm_optimized_v3/)
+- [Comparative analysis](outputs/comparison/)
+
+DCGAN adversarial losses and DDPM noise prediction
+losses represent different training objectives.
+Their numerical values should not be directly
+compared as equivalent performance metrics.
 
 ## DDPM Color Stability Investigation
 
