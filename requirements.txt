@@ -1,0 +1,14 @@
+# Main non-PyTorch notebook dependencies.
+# Versions taken from the original environment.
+# Install compatible PyTorch and Torchvision separately.
+# A fresh installation has not been independently tested.
+
+accelerate==1.16.0
+diffusers==0.43.0
+numpy==2.5.5
+pillow==13.0.0
+matplotlib==3.11.2
+tqdm==4.70.1
+ipykernel==7.4.0
+jupyter==1.1.1
+nbformat==5.11.1

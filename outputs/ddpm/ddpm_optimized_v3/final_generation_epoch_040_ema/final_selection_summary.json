@@ -1,0 +1,75 @@
+{
+    "experiment": "ddpm_optimized_v3",
+    "model": "DDPM Optimized V3",
+    "selected_checkpoint": "epoch_040.pt",
+    "checkpoint_sha256": "fc38b8b6bb554e33872c13e8b8cbbf72383deabc4a682ec8bf3b254b529d35d6",
+    "selected_epoch": 40,
+    "weight_key": "ema_state_dict",
+    "validation_mse": 0.015089647516608238,
+    "model_parameters": 63151235,
+    "training_images": 5153,
+    "validation_images": 500,
+    "image_resolution": [
+        64,
+        64
+    ],
+    "color_channels": 3,
+    "inference_timesteps": 1000,
+    "available_generated_images": 200,
+    "selected_images": 9,
+    "selected_sample_ids": [
+        109,
+        136,
+        179,
+        112,
+        115,
+        148,
+        57,
+        124,
+        184
+    ],
+    "real_mean_chroma": 0.12094660464674234,
+    "real_chroma_p95": 0.27115186154842363,
+    "all_generated_mean_chroma": 0.3140494227409363,
+    "selected_mean_chroma": 0.17035540151927206,
+    "selected_mean_brightness": 0.6815844111972384,
+    "selected_mean_contrast": 0.16474259313609865,
+    "all_generated_images_above_real_chroma_p95": 117,
+    "selected_images_above_real_chroma_p95": 1,
+    "selected_images_outside_real_brightness_range": 7,
+    "selected_color_statistics": {
+        "number_of_images": 9,
+        "mean_rgb": [
+            0.7304900288581848,
+            0.6691029667854309,
+            0.6175826191902161
+        ],
+        "std_rgb": [
+            0.21293465793132782,
+            0.23785409331321716,
+            0.262448787689209
+        ],
+        "per_image_mean_rgb_std": [
+            0.15003912150859833,
+            0.15397410094738007,
+            0.15848995745182037
+        ],
+        "red_minus_green": 0.061387062072753906,
+        "green_minus_blue": 0.051520347595214844,
+        "red_minus_blue": 0.11290740966796875,
+        "mean_pixel_chroma": 0.1703553944826126,
+        "mean_rgb_channel_range": 0.11290740966796875,
+        "raw_out_of_range_fraction": 0.0
+    },
+    "chroma_reduction_through_selection_percent": 45.75522539336091,
+    "excessive_chroma_deviation_reduction_percent": 74.41321811863537,
+    "manual_image_selection": true,
+    "manual_color_correction": false,
+    "image_enhancement": false,
+    "additional_training": false,
+    "original_pixel_preservation": true,
+    "original_png_file_preservation": true,
+    "selection_status": "Approved and finalized",
+    "reproducibility_verification": "Pending",
+    "final_grid": "final_generated_cat_faces.png"
+}

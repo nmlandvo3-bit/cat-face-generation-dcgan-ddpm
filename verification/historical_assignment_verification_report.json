@@ -1,0 +1,66 @@
+{
+    "required_notebook_name": "[redacted].ipynb",
+    "verification_results": {
+        "DCGAN": {
+            "training_images": 15747,
+            "completed_epochs": 100,
+            "selected_epoch": 90,
+            "selected_sample_ids": [
+                4,
+                8,
+                34,
+                79,
+                33,
+                69,
+                81,
+                75,
+                90
+            ],
+            "verified_images": 9,
+            "exact_pixel_reproductions": 9,
+            "original_pixel_preservation": true,
+            "status": "PASS"
+        },
+        "DDPM": {
+            "training_images": 5153,
+            "completed_epochs": 40,
+            "selected_epoch": 40,
+            "selected_weights": "EMA",
+            "selected_sample_ids": [
+                109,
+                136,
+                179,
+                112,
+                115,
+                148,
+                57,
+                124,
+                184
+            ],
+            "verified_images": 9,
+            "exact_tensor_reproductions": 9,
+            "exact_pixel_reproductions": 9,
+            "original_pixel_preservation": true,
+            "status": "PASS"
+        },
+        "comparative_analysis": {
+            "required_artifacts": 8,
+            "verified_artifacts": 8,
+            "compared_images": 18,
+            "status": "PASS"
+        }
+    },
+    "total_final_generated_images": 18,
+    "final_grids": 2,
+    "image_resolution": [
+        64,
+        64
+    ],
+    "additional_training": false,
+    "manual_color_correction": false,
+    "image_enhancement": false,
+    "technical_verification": "PASS",
+    "visual_quality_limitation": "Some DDPM color saturation, brightness and texture artifacts remain.",
+    "notebook_cleanup": "Pending",
+    "submission_export": "Pending"
+}

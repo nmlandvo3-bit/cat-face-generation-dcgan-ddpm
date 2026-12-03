@@ -1,0 +1,244 @@
+[
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.840180099999998,
+        "images_per_second": 0.3623162136413013,
+        "peak_allocated_mib": 1198.33740234375,
+        "peak_reserved_mib": 1352.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "epoch": 15,
+        "validation_loss": 0.01733352953195572,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.7565950155258179,
+                0.37885451316833496,
+                0.40564048290252686
+            ],
+            "std_rgb": [
+                0.2191670536994934,
+                0.20147603750228882,
+                0.2978227734565735
+            ],
+            "per_image_mean_rgb_std": [
+                0.15212146937847137,
+                0.10092902183532715,
+                0.23627904057502747
+            ],
+            "red_minus_green": 0.3777405023574829,
+            "green_minus_blue": -0.026785969734191895,
+            "red_minus_blue": 0.350954532623291,
+            "mean_pixel_chroma": 0.4356910288333893,
+            "mean_rgb_channel_range": 0.3777405023574829,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.11324027180671692,
+        "original_generation_max_difference": 0.0
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.601813200017205,
+        "images_per_second": 0.3658266944321692,
+        "peak_allocated_mib": 1198.33740234375,
+        "peak_reserved_mib": 1352.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "epoch": 15,
+        "validation_loss": 0.01733352953195572,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.768978476524353,
+                0.407845139503479,
+                0.4252188801765442
+            ],
+            "std_rgb": [
+                0.22868846356868744,
+                0.21182207763195038,
+                0.28741806745529175
+            ],
+            "per_image_mean_rgb_std": [
+                0.1766589730978012,
+                0.11470607668161392,
+                0.21550488471984863
+            ],
+            "red_minus_green": 0.361133337020874,
+            "green_minus_blue": -0.017373740673065186,
+            "red_minus_blue": 0.34375959634780884,
+            "mean_pixel_chroma": 0.4429488778114319,
+            "mean_rgb_channel_range": 0.361133337020874,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.11423068245251973
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.47361909999745,
+        "images_per_second": 0.3677429138382291,
+        "peak_allocated_mib": 1198.33740234375,
+        "peak_reserved_mib": 1352.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "epoch": 15,
+        "validation_loss": 0.01733352953195572,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.7861698865890503,
+                0.3967069089412689,
+                0.416381299495697
+            ],
+            "std_rgb": [
+                0.2061031460762024,
+                0.20848406851291656,
+                0.3081353008747101
+            ],
+            "per_image_mean_rgb_std": [
+                0.13262523710727692,
+                0.11267595738172531,
+                0.2499953657388687
+            ],
+            "red_minus_green": 0.38946297764778137,
+            "green_minus_blue": -0.0196743905544281,
+            "red_minus_blue": 0.36978858709335327,
+            "mean_pixel_chroma": 0.4551585018634796,
+            "mean_rgb_channel_range": 0.38946297764778137,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.12072803576787312
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.483770400023786,
+        "images_per_second": 0.36759044268734264,
+        "peak_allocated_mib": 1198.33740234375,
+        "peak_reserved_mib": 1352.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "epoch": 20,
+        "validation_loss": 0.016968116253614426,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.8142724633216858,
+                0.6496825814247131,
+                0.1141621544957161
+            ],
+            "std_rgb": [
+                0.2084527164697647,
+                0.1995217204093933,
+                0.11313717067241669
+            ],
+            "per_image_mean_rgb_std": [
+                0.09948088973760605,
+                0.10168182849884033,
+                0.039946362376213074
+            ],
+            "red_minus_green": 0.16458988189697266,
+            "green_minus_blue": 0.5355204343795776,
+            "red_minus_blue": 0.7001103162765503,
+            "mean_pixel_chroma": 0.7043049931526184,
+            "mean_rgb_channel_range": 0.7001103162765503,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.26709501693646115,
+        "original_generation_max_difference": 0.0
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.464369599998463,
+        "images_per_second": 0.36788195024655634,
+        "peak_allocated_mib": 1198.33740234375,
+        "peak_reserved_mib": 1352.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "epoch": 20,
+        "validation_loss": 0.016968116253614426,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.8086561560630798,
+                0.6605873703956604,
+                0.11474694311618805
+            ],
+            "std_rgb": [
+                0.22121883928775787,
+                0.2092733085155487,
+                0.11552438884973526
+            ],
+            "per_image_mean_rgb_std": [
+                0.1464875042438507,
+                0.13105259835720062,
+                0.040037933737039566
+            ],
+            "red_minus_green": 0.14806878566741943,
+            "green_minus_blue": 0.5458404421806335,
+            "red_minus_blue": 0.693909227848053,
+            "mean_pixel_chroma": 0.6954333782196045,
+            "mean_rgb_channel_range": 0.693909227848053,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.2686629146337509
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.541167399991537,
+        "images_per_second": 0.36673072039772253,
+        "peak_allocated_mib": 1198.33740234375,
+        "peak_reserved_mib": 1352.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "epoch": 20,
+        "validation_loss": 0.016968116253614426,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.8310585021972656,
+                0.655266284942627,
+                0.12854808568954468
+            ],
+            "std_rgb": [
+                0.19592809677124023,
+                0.199463352560997,
+                0.13112246990203857
+            ],
+            "per_image_mean_rgb_std": [
+                0.08243008702993393,
+                0.1052599772810936,
+                0.07292782515287399
+            ],
+            "red_minus_green": 0.17579221725463867,
+            "green_minus_blue": 0.5267181992530823,
+            "red_minus_blue": 0.702510416507721,
+            "mean_pixel_chroma": 0.7050374746322632,
+            "mean_rgb_channel_range": 0.702510416507721,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.2697562873363495
+    }
+]

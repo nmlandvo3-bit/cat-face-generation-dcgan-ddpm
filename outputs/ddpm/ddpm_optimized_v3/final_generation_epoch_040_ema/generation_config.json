@@ -1,0 +1,188 @@
+{
+    "experiment": "ddpm_optimized_v3",
+    "checkpoint": "epoch_040.pt",
+    "checkpoint_sha256": "fc38b8b6bb554e33872c13e8b8cbbf72383deabc4a682ec8bf3b254b529d35d6",
+    "selected_epoch": 40,
+    "weight_key": "ema_state_dict",
+    "validation_loss": 0.015089647516608238,
+    "model_parameters": 63151235,
+    "number_of_images": 200,
+    "batch_size": 10,
+    "number_of_batches": 20,
+    "image_resolution": [
+        64,
+        64
+    ],
+    "color_channels": 3,
+    "inference_timesteps": 1000,
+    "initial_noise_seed_base": 40000,
+    "reverse_noise_seed_base": 50000,
+    "batch_plan": [
+        {
+            "batch_id": 1,
+            "first_sample_id": 1,
+            "last_sample_id": 10,
+            "number_of_images": 10,
+            "initial_noise_seed": 40000,
+            "reverse_noise_seed": 50000
+        },
+        {
+            "batch_id": 2,
+            "first_sample_id": 11,
+            "last_sample_id": 20,
+            "number_of_images": 10,
+            "initial_noise_seed": 40001,
+            "reverse_noise_seed": 50001
+        },
+        {
+            "batch_id": 3,
+            "first_sample_id": 21,
+            "last_sample_id": 30,
+            "number_of_images": 10,
+            "initial_noise_seed": 40002,
+            "reverse_noise_seed": 50002
+        },
+        {
+            "batch_id": 4,
+            "first_sample_id": 31,
+            "last_sample_id": 40,
+            "number_of_images": 10,
+            "initial_noise_seed": 40003,
+            "reverse_noise_seed": 50003
+        },
+        {
+            "batch_id": 5,
+            "first_sample_id": 41,
+            "last_sample_id": 50,
+            "number_of_images": 10,
+            "initial_noise_seed": 40004,
+            "reverse_noise_seed": 50004
+        },
+        {
+            "batch_id": 6,
+            "first_sample_id": 51,
+            "last_sample_id": 60,
+            "number_of_images": 10,
+            "initial_noise_seed": 40005,
+            "reverse_noise_seed": 50005
+        },
+        {
+            "batch_id": 7,
+            "first_sample_id": 61,
+            "last_sample_id": 70,
+            "number_of_images": 10,
+            "initial_noise_seed": 40006,
+            "reverse_noise_seed": 50006
+        },
+        {
+            "batch_id": 8,
+            "first_sample_id": 71,
+            "last_sample_id": 80,
+            "number_of_images": 10,
+            "initial_noise_seed": 40007,
+            "reverse_noise_seed": 50007
+        },
+        {
+            "batch_id": 9,
+            "first_sample_id": 81,
+            "last_sample_id": 90,
+            "number_of_images": 10,
+            "initial_noise_seed": 40008,
+            "reverse_noise_seed": 50008
+        },
+        {
+            "batch_id": 10,
+            "first_sample_id": 91,
+            "last_sample_id": 100,
+            "number_of_images": 10,
+            "initial_noise_seed": 40009,
+            "reverse_noise_seed": 50009
+        },
+        {
+            "batch_id": 11,
+            "first_sample_id": 101,
+            "last_sample_id": 110,
+            "number_of_images": 10,
+            "initial_noise_seed": 40010,
+            "reverse_noise_seed": 50010
+        },
+        {
+            "batch_id": 12,
+            "first_sample_id": 111,
+            "last_sample_id": 120,
+            "number_of_images": 10,
+            "initial_noise_seed": 40011,
+            "reverse_noise_seed": 50011
+        },
+        {
+            "batch_id": 13,
+            "first_sample_id": 121,
+            "last_sample_id": 130,
+            "number_of_images": 10,
+            "initial_noise_seed": 40012,
+            "reverse_noise_seed": 50012
+        },
+        {
+            "batch_id": 14,
+            "first_sample_id": 131,
+            "last_sample_id": 140,
+            "number_of_images": 10,
+            "initial_noise_seed": 40013,
+            "reverse_noise_seed": 50013
+        },
+        {
+            "batch_id": 15,
+            "first_sample_id": 141,
+            "last_sample_id": 150,
+            "number_of_images": 10,
+            "initial_noise_seed": 40014,
+            "reverse_noise_seed": 50014
+        },
+        {
+            "batch_id": 16,
+            "first_sample_id": 151,
+            "last_sample_id": 160,
+            "number_of_images": 10,
+            "initial_noise_seed": 40015,
+            "reverse_noise_seed": 50015
+        },
+        {
+            "batch_id": 17,
+            "first_sample_id": 161,
+            "last_sample_id": 170,
+            "number_of_images": 10,
+            "initial_noise_seed": 40016,
+            "reverse_noise_seed": 50016
+        },
+        {
+            "batch_id": 18,
+            "first_sample_id": 171,
+            "last_sample_id": 180,
+            "number_of_images": 10,
+            "initial_noise_seed": 40017,
+            "reverse_noise_seed": 50017
+        },
+        {
+            "batch_id": 19,
+            "first_sample_id": 181,
+            "last_sample_id": 190,
+            "number_of_images": 10,
+            "initial_noise_seed": 40018,
+            "reverse_noise_seed": 50018
+        },
+        {
+            "batch_id": 20,
+            "first_sample_id": 191,
+            "last_sample_id": 200,
+            "number_of_images": 10,
+            "initial_noise_seed": 40019,
+            "reverse_noise_seed": 50019
+        }
+    ],
+    "torch_version": "2.13.0+cu130",
+    "cuda_version": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "manual_color_correction": false,
+    "image_enhancement": false,
+    "additional_training": false
+}

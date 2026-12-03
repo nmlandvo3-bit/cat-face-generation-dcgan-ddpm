@@ -1,0 +1,75 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Retain only the submitted notebook
+*.ipynb
+!/cat_face_generation_dcgan_ddpm.ipynb
+
+# Local training datasets
+/data/*
+!/data/README.md
+
+# Original training checkpoints
+/checkpoints/
+
+# Distribution archives
+/distribution/
+/final_submission/
+
+# Intermediate notebooks
+/notebooks/
+
+# Lecturer-provided materials
+/sample_code/
+/references/
+
+# Trained inference weights
+/models/inference_bundle/dcgan_generator.pt
+/models/inference_bundle/ddpm_ema.pt
+
+# Compressed archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Credentials and environment secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build artifacts
+build/
+dist/
+*.egg-info/

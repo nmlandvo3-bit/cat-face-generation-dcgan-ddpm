@@ -1,0 +1,214 @@
+{
+    "schema_version": 1,
+    "models": {
+        "dcgan": {
+            "selected_epoch": 90,
+            "parameters": 3576704,
+            "verified_tensor_entries": 25,
+            "weights": "dcgan_generator.pt",
+            "architecture": "dcgan_config.json",
+            "sampling": "sampling/dcgan_latent_vectors.pt",
+            "source_checkpoint_sha256": "99191ec18a8b8ebbece61251ed1ce6f912fbacb3e2dec7da3f41cd3a41290e1d",
+            "exact_weight_verification": true
+        },
+        "ddpm": {
+            "selected_epoch": 40,
+            "selected_weights": "EMA",
+            "parameters": 63151235,
+            "verified_tensor_entries": 382,
+            "weights": "ddpm_ema.pt",
+            "architecture": "ddpm_unet_config.json",
+            "scheduler": "ddpm_scheduler_config.json",
+            "sampling": "ddpm_generation_config.json",
+            "source_checkpoint_sha256": "fc38b8b6bb554e33872c13e8b8cbbf72383deabc4a682ec8bf3b254b529d35d6",
+            "exact_weight_verification": true
+        }
+    },
+    "reference_images": 18,
+    "dcgan_evaluation_latent_vectors": 100,
+    "ddpm_original_noise_batches": 8,
+    "files": [
+        {
+            "filename": "dcgan_config.json",
+            "size_bytes": 602,
+            "sha256": "23e7456531105d79b2097849aef2d8bf81b5d4ec51aeb8cb6743dea7f8ecbf40"
+        },
+        {
+            "filename": "dcgan_generator.pt",
+            "size_bytes": 14322768,
+            "sha256": "60892d018a84b7d6c987073a272cd06697fbc4601f0654a81ab6392705f381dd"
+        },
+        {
+            "filename": "ddpm_ema.pt",
+            "size_bytes": 252725575,
+            "sha256": "97708851014d45bfaa3da4ce73cff3334d3237155932903f0f2d3057c742e841"
+        },
+        {
+            "filename": "ddpm_generation_config.json",
+            "size_bytes": 3925,
+            "sha256": "95e3621ad6caa1d3afeec2e88673e807dba3d519d6600c55c95c28c78c6225d1"
+        },
+        {
+            "filename": "ddpm_scheduler_config.json",
+            "size_bytes": 515,
+            "sha256": "a81f6bd92f9e64a43b31f9edb4ebc8f713dc149c8b2cc6dfb7425489a2070666"
+        },
+        {
+            "filename": "ddpm_unet_config.json",
+            "size_bytes": 1779,
+            "sha256": "316d2d9687c7b27143b2ac02b8460cdaccd9d223524ebef72880047061f52e21"
+        },
+        {
+            "filename": "reference_image_manifest.json",
+            "size_bytes": 5962,
+            "sha256": "8dbe1dd177f21aa30c66dfe7286fd8c203559106da3ac042a11edfedb43b9a5e"
+        },
+        {
+            "filename": "reference_images/dcgan/cat_01_sample_004.png",
+            "size_bytes": 9066,
+            "sha256": "f5b0ed16724bcc8d5474a578790f097fef6d44f000ecaecd7f72f592c620c880"
+        },
+        {
+            "filename": "reference_images/dcgan/cat_02_sample_008.png",
+            "size_bytes": 10058,
+            "sha256": "19b288f365885c724b4e277b3a8938ebcff6751ae598b1eb6fd719fceb97bd11"
+        },
+        {
+            "filename": "reference_images/dcgan/cat_03_sample_034.png",
+            "size_bytes": 9025,
+            "sha256": "b876555bfa4d15c31aaf5732e44a06855a134e577068b4c4c277ef40ce470cbc"
+        },
+        {
+            "filename": "reference_images/dcgan/cat_04_sample_079.png",
+            "size_bytes": 9362,
+            "sha256": "98eed28fca774811ca16e16066047c649215511f5524159b1f8ce86e83f737ef"
+        },
+        {
+            "filename": "reference_images/dcgan/cat_05_sample_033.png",
+            "size_bytes": 8978,
+            "sha256": "88457f8ac10464f5cfeba867969dbfab2dd4d43b8fe70976c2b73611de2b9fda"
+        },
+        {
+            "filename": "reference_images/dcgan/cat_06_sample_069.png",
+            "size_bytes": 8708,
+            "sha256": "761517c1a4c899f7c7b94cec630f8bdccd4e8f7d1eb0ce8d24944c1206b4683b"
+        },
+        {
+            "filename": "reference_images/dcgan/cat_07_sample_081.png",
+            "size_bytes": 9047,
+            "sha256": "e5a040dacfb3b00886d8e3ccf50c3d60de92b42c6da120a7550e72f7c56ac84d"
+        },
+        {
+            "filename": "reference_images/dcgan/cat_08_sample_075.png",
+            "size_bytes": 9535,
+            "sha256": "8f8ff9ab460cad0da4b4cdc88c03116c8d4e8ef36d52dc135618d18ac6496f59"
+        },
+        {
+            "filename": "reference_images/dcgan/cat_09_sample_090.png",
+            "size_bytes": 9241,
+            "sha256": "35a5e3ad0986dc31294c08fd00624fbdc5dc70d56a3f23efcfe685d3e4ce02a9"
+        },
+        {
+            "filename": "reference_images/ddpm/cat_01_sample_109.png",
+            "size_bytes": 8038,
+            "sha256": "d953b00dc07fa8affc3e00253a9c0b133442021545d8c1a608931deaf01f9b03"
+        },
+        {
+            "filename": "reference_images/ddpm/cat_02_sample_136.png",
+            "size_bytes": 8630,
+            "sha256": "0c35fa8b256b54b0f8622d656ad93f53f3959bccd40b95b53c1eed6886d92ec3"
+        },
+        {
+            "filename": "reference_images/ddpm/cat_03_sample_179.png",
+            "size_bytes": 8265,
+            "sha256": "ce52b7792212335429a0a29ffe0161d71839dfd413ef8e1c6a91bdd6b76161c3"
+        },
+        {
+            "filename": "reference_images/ddpm/cat_04_sample_112.png",
+            "size_bytes": 7778,
+            "sha256": "1dbdaf0ec5b7ec83adcc82b1d9ff997018fdd00ba1a1dd02dc8575fac7f55327"
+        },
+        {
+            "filename": "reference_images/ddpm/cat_05_sample_115.png",
+            "size_bytes": 7996,
+            "sha256": "ee28137aa6536fa385c60f05af8846f6b3a5f9b56c64573a21e000c9fb32e33e"
+        },
+        {
+            "filename": "reference_images/ddpm/cat_06_sample_148.png",
+            "size_bytes": 7446,
+            "sha256": "3bd31c93f64eb921f6597af709619c598824651f614306c0a065faeb614aed99"
+        },
+        {
+            "filename": "reference_images/ddpm/cat_07_sample_057.png",
+            "size_bytes": 7258,
+            "sha256": "20963e73df5415a2504942b8deab43e25a125dfec9c73b9c8ec504f851a9b3f0"
+        },
+        {
+            "filename": "reference_images/ddpm/cat_08_sample_124.png",
+            "size_bytes": 7857,
+            "sha256": "0fb3b25932e54b1b47c5015ac3b17b3cb347f61ceb8c04a010012014b6d5a0c8"
+        },
+        {
+            "filename": "reference_images/ddpm/cat_09_sample_184.png",
+            "size_bytes": 8567,
+            "sha256": "51764dba0b11a30b0ddb6b52d28c2354b86085f7293b64e93d6ba4fc8a5bfc06"
+        },
+        {
+            "filename": "sampling/dcgan_latent_vectors.pt",
+            "size_bytes": 45709,
+            "sha256": "86674be80ef0a5bc884b9b0da641fc8b40e446738a7eb7776dc2ea85b7a41a0c"
+        },
+        {
+            "filename": "sampling/ddpm_batches/batch_006.pt",
+            "size_bytes": 493367,
+            "sha256": "255873aa9dd26308929bf056021c16d0b1fd3904ef863c8093eb2ab362ed1230"
+        },
+        {
+            "filename": "sampling/ddpm_batches/batch_011.pt",
+            "size_bytes": 493367,
+            "sha256": "fde4127ebf27d7691fffec8d97c3a7b9bee4c7f3e6ffd0d6b222da3745e16fdf"
+        },
+        {
+            "filename": "sampling/ddpm_batches/batch_012.pt",
+            "size_bytes": 493367,
+            "sha256": "42c3275cd6f1a48d0083901860a54ba133c09a1ac56652a955a81bd74eb4c9a4"
+        },
+        {
+            "filename": "sampling/ddpm_batches/batch_013.pt",
+            "size_bytes": 493367,
+            "sha256": "7b7f4439e9a168e702f5e34c7ebab07b0142dee0f4e1d398e009acd38a0a0fce"
+        },
+        {
+            "filename": "sampling/ddpm_batches/batch_014.pt",
+            "size_bytes": 493367,
+            "sha256": "dbb6975c1fc1bbc62d70df4e1fbfeb5bb75de391d2c8ac095d72a87c83eae7de"
+        },
+        {
+            "filename": "sampling/ddpm_batches/batch_015.pt",
+            "size_bytes": 493367,
+            "sha256": "aa15cde356f3fd4032fffa2efb5af51a7c40d0c5a2cca339122ea818715e3145"
+        },
+        {
+            "filename": "sampling/ddpm_batches/batch_018.pt",
+            "size_bytes": 493367,
+            "sha256": "5229442487b805b7cb735a4c5087f1b63a3c4e8653d41356f315fbd99fc5e0e5"
+        },
+        {
+            "filename": "sampling/ddpm_batches/batch_019.pt",
+            "size_bytes": 493367,
+            "sha256": "5928a7c3278d537888bf2c9ac81366664321f7ff35782cd45ab70f60b6a65669"
+        },
+        {
+            "filename": "sampling/ddpm_original_selected_images.pt",
+            "size_bytes": 444227,
+            "sha256": "496b1af1f3217c88b3f30b8c35f7c064d1797d03808898f4f84f8cacf852bfe1"
+        }
+    ],
+    "payload_size_bytes": 271652853,
+    "payload_size_mib": 259.0683488845825,
+    "original_sources_preserved": true,
+    "exact_exported_weight_verification": true,
+    "additional_training": false,
+    "quantization": false,
+    "independent_reviewer_inference": "Pending"
+}

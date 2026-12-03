@@ -1,0 +1,19 @@
+{
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "test_level": "full",
+    "python_version": "3.14.7",
+    "torch_version": "2.13.0+cu130",
+    "diffusers_version": "0.43.0",
+    "verified_resource_files": 35,
+    "dcgan_parameters": 3576704,
+    "dcgan_verified_tensor_entries": 25,
+    "ddpm_parameters": 63151235,
+    "ddpm_verified_tensor_entries": 382,
+    "verified_reference_images": 18,
+    "original_checkpoints_required": false,
+    "training_datasets_required": false,
+    "additional_training": false,
+    "model_restoration": "PASS",
+    "independent_inference": "Pending"
+}

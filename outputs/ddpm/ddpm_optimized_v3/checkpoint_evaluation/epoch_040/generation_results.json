@@ -1,0 +1,1110 @@
+[
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 25.222326899995096,
+        "images_per_second": 0.35682671292321366,
+        "peak_allocated_mib": 1441.19287109375,
+        "peak_reserved_mib": 1610.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_020_ordinary",
+        "validation_loss": 0.016968116253614426,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.8142724633216858,
+                0.6496825814247131,
+                0.1141621544957161
+            ],
+            "std_rgb": [
+                0.2084527164697647,
+                0.1995217204093933,
+                0.11313717067241669
+            ],
+            "per_image_mean_rgb_std": [
+                0.09948088973760605,
+                0.10168182849884033,
+                0.039946362376213074
+            ],
+            "red_minus_green": 0.16458988189697266,
+            "green_minus_blue": 0.5355204343795776,
+            "red_minus_blue": 0.7001103162765503,
+            "mean_pixel_chroma": 0.7043049931526184,
+            "mean_rgb_channel_range": 0.7001103162765503,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.26709501693646115,
+        "original_generation_max_difference": 0.0,
+        "source": "Archived Epoch 25 evaluation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2035,
+        "generation_duration_seconds": 24.640746799996123,
+        "images_per_second": 0.36524867014182444,
+        "peak_allocated_mib": 1441.19287109375,
+        "peak_reserved_mib": 1610.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_020_ordinary",
+        "validation_loss": 0.016968116253614426,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.7663719654083252,
+                0.6011554002761841,
+                0.14974209666252136
+            ],
+            "std_rgb": [
+                0.23004309833049774,
+                0.249541774392128,
+                0.14355723559856415
+            ],
+            "per_image_mean_rgb_std": [
+                0.13184024393558502,
+                0.184629887342453,
+                0.05891155079007149
+            ],
+            "red_minus_green": 0.1652165651321411,
+            "green_minus_blue": 0.4514133036136627,
+            "red_minus_blue": 0.6166298389434814,
+            "mean_pixel_chroma": 0.6374447345733643,
+            "mean_rgb_channel_range": 0.6166298389434814,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.22309247652689615,
+        "source": "Archived Epoch 25 evaluation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2036,
+        "generation_duration_seconds": 24.69407619998674,
+        "images_per_second": 0.36445987803361657,
+        "peak_allocated_mib": 1441.19287109375,
+        "peak_reserved_mib": 1610.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_020_ordinary",
+        "validation_loss": 0.016968116253614426,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.7772489190101624,
+                0.5923635959625244,
+                0.14246255159378052
+            ],
+            "std_rgb": [
+                0.24284587800502777,
+                0.22919775545597076,
+                0.14110922813415527
+            ],
+            "per_image_mean_rgb_std": [
+                0.1255376935005188,
+                0.1411975771188736,
+                0.07436200231313705
+            ],
+            "red_minus_green": 0.18488532304763794,
+            "green_minus_blue": 0.4499010443687439,
+            "red_minus_blue": 0.6347863674163818,
+            "mean_pixel_chroma": 0.6374180316925049,
+            "mean_rgb_channel_range": 0.6347863674163818,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.2262140413125356,
+        "source": "Archived Epoch 25 evaluation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.5881284000061,
+        "images_per_second": 0.3660302994024453,
+        "peak_allocated_mib": 1441.19287109375,
+        "peak_reserved_mib": 1610.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_025_ordinary",
+        "validation_loss": 0.0158497768715024,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.4831789433956146,
+                0.578815758228302,
+                0.17803449928760529
+            ],
+            "std_rgb": [
+                0.29191872477531433,
+                0.22319206595420837,
+                0.1645975559949875
+            ],
+            "per_image_mean_rgb_std": [
+                0.24089929461479187,
+                0.1368664652109146,
+                0.0976572185754776
+            ],
+            "red_minus_green": -0.09563681483268738,
+            "green_minus_blue": 0.4007812738418579,
+            "red_minus_blue": 0.30514442920684814,
+            "mean_pixel_chroma": 0.4499930143356323,
+            "mean_rgb_channel_range": 0.4007812738418579,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.12042082846164703,
+        "source": "Archived Epoch 25 evaluation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2035,
+        "generation_duration_seconds": 24.56048240000382,
+        "images_per_second": 0.36644231385286635,
+        "peak_allocated_mib": 1441.19287109375,
+        "peak_reserved_mib": 1610.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_025_ordinary",
+        "validation_loss": 0.0158497768715024,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.5464997887611389,
+                0.5791575908660889,
+                0.3139984607696533
+            ],
+            "std_rgb": [
+                0.3011373281478882,
+                0.2822389006614685,
+                0.25282052159309387
+            ],
+            "per_image_mean_rgb_std": [
+                0.24829882383346558,
+                0.2226589322090149,
+                0.19701479375362396
+            ],
+            "red_minus_green": -0.03265780210494995,
+            "green_minus_blue": 0.26515913009643555,
+            "red_minus_blue": 0.2325013279914856,
+            "mean_pixel_chroma": 0.3603368401527405,
+            "mean_rgb_channel_range": 0.26515913009643555,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.08771702647209167,
+        "source": "Archived Epoch 25 evaluation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2036,
+        "generation_duration_seconds": 24.647139100008644,
+        "images_per_second": 0.3651539419435842,
+        "peak_allocated_mib": 1441.19287109375,
+        "peak_reserved_mib": 1610.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_025_ordinary",
+        "validation_loss": 0.0158497768715024,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.5632094144821167,
+                0.5506589412689209,
+                0.23969657719135284
+            ],
+            "std_rgb": [
+                0.3186723589897156,
+                0.25947487354278564,
+                0.225444495677948
+            ],
+            "per_image_mean_rgb_std": [
+                0.2683833837509155,
+                0.19205135107040405,
+                0.17739640176296234
+            ],
+            "red_minus_green": 0.0125504732131958,
+            "green_minus_blue": 0.31096237897872925,
+            "red_minus_blue": 0.32351285219192505,
+            "mean_pixel_chroma": 0.3963187634944916,
+            "mean_rgb_channel_range": 0.32351285219192505,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.1085546463727951,
+        "source": "Archived Epoch 25 evaluation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.553662000020267,
+        "images_per_second": 0.36654410246392455,
+        "peak_allocated_mib": 1441.19287109375,
+        "peak_reserved_mib": 1610.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_025_ema",
+        "validation_loss": 0.01568156972527504,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.5702725648880005,
+                0.5249669551849365,
+                0.29092898964881897
+            ],
+            "std_rgb": [
+                0.2753607928752899,
+                0.2281477451324463,
+                0.2567726969718933
+            ],
+            "per_image_mean_rgb_std": [
+                0.21686528623104095,
+                0.1544048935174942,
+                0.20155204832553864
+            ],
+            "red_minus_green": 0.045305609703063965,
+            "green_minus_blue": 0.23403796553611755,
+            "red_minus_blue": 0.2793435752391815,
+            "mean_pixel_chroma": 0.34185513854026794,
+            "mean_rgb_channel_range": 0.2793435752391815,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.08526756366093953,
+        "source": "Archived Epoch 25 evaluation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2035,
+        "generation_duration_seconds": 24.570330599992303,
+        "images_per_second": 0.3662954376365949,
+        "peak_allocated_mib": 1441.19287109375,
+        "peak_reserved_mib": 1610.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_025_ema",
+        "validation_loss": 0.01568156972527504,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.6288695931434631,
+                0.5632179379463196,
+                0.4748336374759674
+            ],
+            "std_rgb": [
+                0.2812292277812958,
+                0.2957425117492676,
+                0.31331950426101685
+            ],
+            "per_image_mean_rgb_std": [
+                0.22769707441329956,
+                0.24312131106853485,
+                0.2616718113422394
+            ],
+            "red_minus_green": 0.06565165519714355,
+            "green_minus_blue": 0.08838430047035217,
+            "red_minus_blue": 0.15403595566749573,
+            "mean_pixel_chroma": 0.2712908089160919,
+            "mean_rgb_channel_range": 0.15403595566749573,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.104396919409434,
+        "source": "Archived Epoch 25 evaluation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2036,
+        "generation_duration_seconds": 24.5354335999873,
+        "images_per_second": 0.3668164234115944,
+        "peak_allocated_mib": 1441.19287109375,
+        "peak_reserved_mib": 1610.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_025_ema",
+        "validation_loss": 0.01568156972527504,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.6091049313545227,
+                0.4947696924209595,
+                0.3513355255126953
+            ],
+            "std_rgb": [
+                0.3243292570114136,
+                0.27179381251335144,
+                0.26342952251434326
+            ],
+            "per_image_mean_rgb_std": [
+                0.2819036543369293,
+                0.21355393528938293,
+                0.20534202456474304
+            ],
+            "red_minus_green": 0.11433523893356323,
+            "green_minus_blue": 0.14343416690826416,
+            "red_minus_blue": 0.2577694058418274,
+            "mean_pixel_chroma": 0.33380597829818726,
+            "mean_rgb_channel_range": 0.2577694058418274,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.06801041960716248,
+        "source": "Archived Epoch 25 evaluation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.83980089999386,
+        "images_per_second": 0.36232174469652145,
+        "peak_allocated_mib": 1198.34130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_030_ordinary",
+        "validation_loss": 0.015639471560716628,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.3811604082584381,
+                0.36606860160827637,
+                0.45072925090789795
+            ],
+            "std_rgb": [
+                0.28414493799209595,
+                0.2147902399301529,
+                0.3308752179145813
+            ],
+            "per_image_mean_rgb_std": [
+                0.2396913319826126,
+                0.13803713023662567,
+                0.28047114610671997
+            ],
+            "red_minus_green": 0.015091806650161743,
+            "green_minus_blue": -0.08466064929962158,
+            "red_minus_blue": -0.06956884264945984,
+            "mean_pixel_chroma": 0.30583807826042175,
+            "mean_rgb_channel_range": 0.08466064929962158,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.08400269349416097,
+        "source": "New Epoch 30 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2035,
+        "generation_duration_seconds": 24.422643800004153,
+        "images_per_second": 0.36851047223636246,
+        "peak_allocated_mib": 1198.34130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_030_ordinary",
+        "validation_loss": 0.015639471560716628,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.46029287576675415,
+                0.45086008310317993,
+                0.6557855010032654
+            ],
+            "std_rgb": [
+                0.2736290395259857,
+                0.24387314915657043,
+                0.2598142921924591
+            ],
+            "per_image_mean_rgb_std": [
+                0.2255602926015854,
+                0.1780361533164978,
+                0.18236583471298218
+            ],
+            "red_minus_green": 0.009432792663574219,
+            "green_minus_blue": -0.20492541790008545,
+            "red_minus_blue": -0.19549262523651123,
+            "mean_pixel_chroma": 0.35138046741485596,
+            "mean_rgb_channel_range": 0.20492541790008545,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.09771346052487691,
+        "source": "New Epoch 30 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2036,
+        "generation_duration_seconds": 24.34982659999514,
+        "images_per_second": 0.36961248832884075,
+        "peak_allocated_mib": 1198.34130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_030_ordinary",
+        "validation_loss": 0.015639471560716628,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.48397213220596313,
+                0.3901578187942505,
+                0.5556967258453369
+            ],
+            "std_rgb": [
+                0.3007233738899231,
+                0.23313625156879425,
+                0.2697189450263977
+            ],
+            "per_image_mean_rgb_std": [
+                0.25508618354797363,
+                0.16851893067359924,
+                0.19996681809425354
+            ],
+            "red_minus_green": 0.09381431341171265,
+            "green_minus_blue": -0.16553890705108643,
+            "red_minus_blue": -0.07172459363937378,
+            "mean_pixel_chroma": 0.35936450958251953,
+            "mean_rgb_channel_range": 0.16553890705108643,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.07669153809547424,
+        "source": "New Epoch 30 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.54080069999327,
+        "images_per_second": 0.3667362002578208,
+        "peak_allocated_mib": 1198.34130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_030_ema",
+        "validation_loss": 0.015385853260755538,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.48890528082847595,
+                0.49341338872909546,
+                0.35610300302505493
+            ],
+            "std_rgb": [
+                0.28728950023651123,
+                0.23444874584674835,
+                0.30614545941352844
+            ],
+            "per_image_mean_rgb_std": [
+                0.233467236161232,
+                0.1635473519563675,
+                0.25520217418670654
+            ],
+            "red_minus_green": -0.004508107900619507,
+            "green_minus_blue": 0.13731038570404053,
+            "red_minus_blue": 0.13280227780342102,
+            "mean_pixel_chroma": 0.3127564489841461,
+            "mean_rgb_channel_range": 0.13731038570404053,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.030688424905141194,
+        "source": "New Epoch 30 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2035,
+        "generation_duration_seconds": 24.4372422999877,
+        "images_per_second": 0.36829032873339107,
+        "peak_allocated_mib": 1198.34130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_030_ema",
+        "validation_loss": 0.015385853260755538,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.5784372687339783,
+                0.5553497076034546,
+                0.5464422702789307
+            ],
+            "std_rgb": [
+                0.2943279445171356,
+                0.2969074249267578,
+                0.32099294662475586
+            ],
+            "per_image_mean_rgb_std": [
+                0.2462318390607834,
+                0.24454404413700104,
+                0.2670272886753082
+            ],
+            "red_minus_green": 0.02308756113052368,
+            "green_minus_blue": 0.008907437324523926,
+            "red_minus_blue": 0.03199499845504761,
+            "mean_pixel_chroma": 0.2429330050945282,
+            "mean_rgb_channel_range": 0.03199499845504761,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.10883294542630513,
+        "source": "New Epoch 30 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2036,
+        "generation_duration_seconds": 24.903471500001615,
+        "images_per_second": 0.3613953982278903,
+        "peak_allocated_mib": 1198.34130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_030_ema",
+        "validation_loss": 0.015385853260755538,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.5728104710578918,
+                0.486627459526062,
+                0.433276504278183
+            ],
+            "std_rgb": [
+                0.32582852244377136,
+                0.2694467008113861,
+                0.27604445815086365
+            ],
+            "per_image_mean_rgb_std": [
+                0.28478240966796875,
+                0.21268482506275177,
+                0.21375319361686707
+            ],
+            "red_minus_green": 0.08618301153182983,
+            "green_minus_blue": 0.05335095524787903,
+            "red_minus_blue": 0.13953396677970886,
+            "mean_pixel_chroma": 0.3048635721206665,
+            "mean_rgb_channel_range": 0.13953396677970886,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.04632800817489624,
+        "source": "New Epoch 30 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 25.272315600013826,
+        "images_per_second": 0.35612090884125697,
+        "peak_allocated_mib": 1195.84130859375,
+        "peak_reserved_mib": 1388.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_035_ordinary",
+        "validation_loss": 0.01554258056730032,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.3159596025943756,
+                0.5373690128326416,
+                0.5235012769699097
+            ],
+            "std_rgb": [
+                0.24353712797164917,
+                0.21508903801441193,
+                0.3208807110786438
+            ],
+            "per_image_mean_rgb_std": [
+                0.19146953523159027,
+                0.14912816882133484,
+                0.276469886302948
+            ],
+            "red_minus_green": -0.221409410238266,
+            "green_minus_blue": 0.013867735862731934,
+            "red_minus_blue": -0.20754167437553406,
+            "mean_pixel_chroma": 0.37329861521720886,
+            "mean_rgb_channel_range": 0.221409410238266,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.12778276205062866,
+        "source": "Epoch 35 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2035,
+        "generation_duration_seconds": 25.31311160000041,
+        "images_per_second": 0.3555469648385643,
+        "peak_allocated_mib": 1195.84130859375,
+        "peak_reserved_mib": 1388.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_035_ordinary",
+        "validation_loss": 0.01554258056730032,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.32142695784568787,
+                0.565637469291687,
+                0.7127639055252075
+            ],
+            "std_rgb": [
+                0.2218756377696991,
+                0.24803496897220612,
+                0.2199018895626068
+            ],
+            "per_image_mean_rgb_std": [
+                0.15633246302604675,
+                0.19837594032287598,
+                0.16155529022216797
+            ],
+            "red_minus_green": -0.24421051144599915,
+            "green_minus_blue": -0.1471264362335205,
+            "red_minus_blue": -0.39133694767951965,
+            "mean_pixel_chroma": 0.41584154963493347,
+            "mean_rgb_channel_range": 0.39133694767951965,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.198470671971639,
+        "source": "Epoch 35 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2036,
+        "generation_duration_seconds": 24.621825100010028,
+        "images_per_second": 0.3655293611843719,
+        "peak_allocated_mib": 1195.84130859375,
+        "peak_reserved_mib": 1388.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_035_ordinary",
+        "validation_loss": 0.01554258056730032,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.36083370447158813,
+                0.5252243876457214,
+                0.6272812485694885
+            ],
+            "std_rgb": [
+                0.251213014125824,
+                0.21720671653747559,
+                0.23473219573497772
+            ],
+            "per_image_mean_rgb_std": [
+                0.19175618886947632,
+                0.15202471613883972,
+                0.17345744371414185
+            ],
+            "red_minus_green": -0.1643906831741333,
+            "green_minus_blue": -0.10205686092376709,
+            "red_minus_blue": -0.2664475440979004,
+            "mean_pixel_chroma": 0.3837953507900238,
+            "mean_rgb_channel_range": 0.2664475440979004,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.14336984356244406,
+        "source": "Epoch 35 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 24.592694799997844,
+        "images_per_second": 0.3659623344734384,
+        "peak_allocated_mib": 1195.84130859375,
+        "peak_reserved_mib": 1388.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_035_ema",
+        "validation_loss": 0.015193004533648491,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.4751151502132416,
+                0.4824993908405304,
+                0.36477696895599365
+            ],
+            "std_rgb": [
+                0.2908763587474823,
+                0.23422230780124664,
+                0.31138867139816284
+            ],
+            "per_image_mean_rgb_std": [
+                0.23941616714000702,
+                0.1660170555114746,
+                0.2629876732826233
+            ],
+            "red_minus_green": -0.007384240627288818,
+            "green_minus_blue": 0.11772242188453674,
+            "red_minus_blue": 0.11033818125724792,
+            "mean_pixel_chroma": 0.31240203976631165,
+            "mean_rgb_channel_range": 0.11772242188453674,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.02875581383705139,
+        "source": "Epoch 35 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2035,
+        "generation_duration_seconds": 24.614742799982196,
+        "images_per_second": 0.36563453346368135,
+        "peak_allocated_mib": 1195.84130859375,
+        "peak_reserved_mib": 1388.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_035_ema",
+        "validation_loss": 0.015193004533648491,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.5740500688552856,
+                0.553442656993866,
+                0.5570207238197327
+            ],
+            "std_rgb": [
+                0.2956984341144562,
+                0.29559847712516785,
+                0.3189806640148163
+            ],
+            "per_image_mean_rgb_std": [
+                0.25073865056037903,
+                0.2452509105205536,
+                0.2665734589099884
+            ],
+            "red_minus_green": 0.020607411861419678,
+            "green_minus_blue": -0.0035780668258666992,
+            "red_minus_blue": 0.01702934503555298,
+            "mean_pixel_chroma": 0.2417779564857483,
+            "mean_rgb_channel_range": 0.020607411861419678,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.11026101311047871,
+        "source": "Epoch 35 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2036,
+        "generation_duration_seconds": 24.657741999981226,
+        "images_per_second": 0.3649969246984112,
+        "peak_allocated_mib": 1195.84130859375,
+        "peak_reserved_mib": 1388.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_035_ema",
+        "validation_loss": 0.015193004533648491,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.5667412877082825,
+                0.483810693025589,
+                0.44373080134391785
+            ],
+            "std_rgb": [
+                0.3271371126174927,
+                0.2704041004180908,
+                0.2747684419155121
+            ],
+            "per_image_mean_rgb_std": [
+                0.2885017395019531,
+                0.2158931940793991,
+                0.21461746096611023
+            ],
+            "red_minus_green": 0.08293059468269348,
+            "green_minus_blue": 0.04007989168167114,
+            "red_minus_blue": 0.12301048636436462,
+            "mean_pixel_chroma": 0.30480828881263733,
+            "mean_rgb_channel_range": 0.12301048636436462,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.04685079058011373,
+        "source": "Epoch 35 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 25.228706599998986,
+        "images_per_second": 0.356736480497988,
+        "peak_allocated_mib": 1198.09130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_040_ordinary",
+        "validation_loss": 0.01550836705416441,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.41017305850982666,
+                0.5114846229553223,
+                0.439128041267395
+            ],
+            "std_rgb": [
+                0.31197550892829895,
+                0.2849365472793579,
+                0.34914320707321167
+            ],
+            "per_image_mean_rgb_std": [
+                0.2163579761981964,
+                0.15780092775821686,
+                0.26402679085731506
+            ],
+            "red_minus_green": -0.1013115644454956,
+            "green_minus_blue": 0.07235658168792725,
+            "red_minus_blue": -0.02895498275756836,
+            "mean_pixel_chroma": 0.30674028396606445,
+            "mean_rgb_channel_range": 0.1013115644454956,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.05962573488553365,
+        "source": "Epoch 40 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2035,
+        "generation_duration_seconds": 24.713370600016788,
+        "images_per_second": 0.3641753343023912,
+        "peak_allocated_mib": 1198.09130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_040_ordinary",
+        "validation_loss": 0.01550836705416441,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.48542797565460205,
+                0.5736280083656311,
+                0.6131851673126221
+            ],
+            "std_rgb": [
+                0.30473098158836365,
+                0.3141780197620392,
+                0.31821832060813904
+            ],
+            "per_image_mean_rgb_std": [
+                0.20779582858085632,
+                0.21627891063690186,
+                0.21846678853034973
+            ],
+            "red_minus_green": -0.08820003271102905,
+            "green_minus_blue": -0.03955715894699097,
+            "red_minus_blue": -0.12775719165802002,
+            "mean_pixel_chroma": 0.2644486725330353,
+            "mean_rgb_channel_range": 0.12775719165802002,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.11327426632245381,
+        "source": "Epoch 40 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2036,
+        "generation_duration_seconds": 24.75420789999771,
+        "images_per_second": 0.3635745500869302,
+        "peak_allocated_mib": 1198.09130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_040_ordinary",
+        "validation_loss": 0.01550836705416441,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.5072295665740967,
+                0.5141915678977966,
+                0.511472761631012
+            ],
+            "std_rgb": [
+                0.330249547958374,
+                0.29253605008125305,
+                0.3003174662590027
+            ],
+            "per_image_mean_rgb_std": [
+                0.23459479212760925,
+                0.18155738711357117,
+                0.18783611059188843
+            ],
+            "red_minus_green": -0.006962001323699951,
+            "green_minus_blue": 0.002718806266784668,
+            "red_minus_blue": -0.004243195056915283,
+            "mean_pixel_chroma": 0.2838679552078247,
+            "mean_rgb_channel_range": 0.006962001323699951,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.05972116192181905,
+        "source": "Epoch 40 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2030,
+        "reverse_noise_seed": 2031,
+        "generation_duration_seconds": 25.038082499988377,
+        "images_per_second": 0.3594524460890397,
+        "peak_allocated_mib": 1198.09130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_040_ema",
+        "validation_loss": 0.015089647516608238,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.47848108410835266,
+                0.48308494687080383,
+                0.3722470700740814
+            ],
+            "std_rgb": [
+                0.2903902530670166,
+                0.23622775077819824,
+                0.31568658351898193
+            ],
+            "per_image_mean_rgb_std": [
+                0.23918040096759796,
+                0.1687934398651123,
+                0.2678527534008026
+            ],
+            "red_minus_green": -0.004603862762451172,
+            "green_minus_blue": 0.11083787679672241,
+            "red_minus_blue": 0.10623401403427124,
+            "mean_pixel_chroma": 0.30796846747398376,
+            "mean_rgb_channel_range": 0.11083787679672241,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.025338987509409588,
+        "source": "Epoch 40 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2032,
+        "reverse_noise_seed": 2035,
+        "generation_duration_seconds": 24.537194100004854,
+        "images_per_second": 0.36679010498589243,
+        "peak_allocated_mib": 1198.09130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_040_ema",
+        "validation_loss": 0.015089647516608238,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.5808345675468445,
+                0.5578920841217041,
+                0.5650589466094971
+            ],
+            "std_rgb": [
+                0.29587027430534363,
+                0.2968183159828186,
+                0.3182468116283417
+            ],
+            "per_image_mean_rgb_std": [
+                0.25222286581993103,
+                0.24711266160011292,
+                0.2660224437713623
+            ],
+            "red_minus_green": 0.02294248342514038,
+            "green_minus_blue": -0.007166862487792969,
+            "red_minus_blue": 0.015775620937347412,
+            "mean_pixel_chroma": 0.23683728277683258,
+            "mean_rgb_channel_range": 0.02294248342514038,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.11668506264686584,
+        "source": "Epoch 40 generation"
+    },
+    {
+        "number_of_images": 9,
+        "inference_timesteps": 1000,
+        "initial_noise_seed": 2033,
+        "reverse_noise_seed": 2036,
+        "generation_duration_seconds": 24.527620699984254,
+        "images_per_second": 0.3669332671964296,
+        "peak_allocated_mib": 1198.09130859375,
+        "peak_reserved_mib": 1374.0,
+        "minimum_pixel_value": -1.0,
+        "maximum_pixel_value": 1.0,
+        "numerical_verification": "PASS",
+        "candidate": "epoch_040_ema",
+        "validation_loss": 0.015089647516608238,
+        "color_statistics": {
+            "number_of_images": 9,
+            "mean_rgb": [
+                0.5705850124359131,
+                0.48806196451187134,
+                0.45103707909584045
+            ],
+            "std_rgb": [
+                0.32927441596984863,
+                0.27151745557785034,
+                0.27446863055229187
+            ],
+            "per_image_mean_rgb_std": [
+                0.2912956774234772,
+                0.21849659085273743,
+                0.21530406177043915
+            ],
+            "red_minus_green": 0.08252304792404175,
+            "green_minus_blue": 0.037024885416030884,
+            "red_minus_blue": 0.11954793334007263,
+            "mean_pixel_chroma": 0.30307573080062866,
+            "mean_rgb_channel_range": 0.11954793334007263,
+            "raw_out_of_range_fraction": 0.0
+        },
+        "rgb_mean_difference_mae": 0.051984548568725586,
+        "source": "Epoch 40 generation"
+    }
+]

@@ -1,0 +1,58 @@
+[
+    {
+        "sheet_id": 1,
+        "filename": "contact_sheet_01_001_025.png",
+        "first_sample_id": 1,
+        "last_sample_id": 25,
+        "number_of_images": 25
+    },
+    {
+        "sheet_id": 2,
+        "filename": "contact_sheet_02_026_050.png",
+        "first_sample_id": 26,
+        "last_sample_id": 50,
+        "number_of_images": 25
+    },
+    {
+        "sheet_id": 3,
+        "filename": "contact_sheet_03_051_075.png",
+        "first_sample_id": 51,
+        "last_sample_id": 75,
+        "number_of_images": 25
+    },
+    {
+        "sheet_id": 4,
+        "filename": "contact_sheet_04_076_100.png",
+        "first_sample_id": 76,
+        "last_sample_id": 100,
+        "number_of_images": 25
+    },
+    {
+        "sheet_id": 5,
+        "filename": "contact_sheet_05_101_125.png",
+        "first_sample_id": 101,
+        "last_sample_id": 125,
+        "number_of_images": 25
+    },
+    {
+        "sheet_id": 6,
+        "filename": "contact_sheet_06_126_150.png",
+        "first_sample_id": 126,
+        "last_sample_id": 150,
+        "number_of_images": 25
+    },
+    {
+        "sheet_id": 7,
+        "filename": "contact_sheet_07_151_175.png",
+        "first_sample_id": 151,
+        "last_sample_id": 175,
+        "number_of_images": 25
+    },
+    {
+        "sheet_id": 8,
+        "filename": "contact_sheet_08_176_200.png",
+        "first_sample_id": 176,
+        "last_sample_id": 200,
+        "number_of_images": 25
+    }
+]

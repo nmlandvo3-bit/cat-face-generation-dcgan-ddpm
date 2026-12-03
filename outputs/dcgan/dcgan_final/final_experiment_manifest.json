@@ -1,0 +1,112 @@
+{
+    "model": "Deep Convolutional GAN",
+    "training_dataset_size": 15747,
+    "maximum_training_epochs": 100,
+    "selected_checkpoint_epoch": 90,
+    "source_checkpoint": "checkpoints\\dcgan\\dcgan_extended_v3\\epoch_090.pt",
+    "generator_parameters": 3576704,
+    "evaluation_checkpoints": [
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+    ],
+    "evaluation_images_per_checkpoint": 100,
+    "total_evaluation_images": 600,
+    "evaluation_seed": 2026,
+    "selected_sample_ids": [
+        4,
+        8,
+        34,
+        79,
+        33,
+        69,
+        81,
+        75,
+        90
+    ],
+    "selection_method": "Qualitative visual selection",
+    "selected_examples_are_curated": true,
+    "final_generated_images": 9,
+    "image_resolution": [
+        64,
+        64
+    ],
+    "grid_dimensions": [
+        3,
+        3
+    ],
+    "external_image_enhancement": false,
+    "additional_training": false,
+    "final_image_files": [
+        "outputs\\dcgan\\dcgan_final\\individual_images\\generated_cat_01.png",
+        "outputs\\dcgan\\dcgan_final\\individual_images\\generated_cat_02.png",
+        "outputs\\dcgan\\dcgan_final\\individual_images\\generated_cat_03.png",
+        "outputs\\dcgan\\dcgan_final\\individual_images\\generated_cat_04.png",
+        "outputs\\dcgan\\dcgan_final\\individual_images\\generated_cat_05.png",
+        "outputs\\dcgan\\dcgan_final\\individual_images\\generated_cat_06.png",
+        "outputs\\dcgan\\dcgan_final\\individual_images\\generated_cat_07.png",
+        "outputs\\dcgan\\dcgan_final\\individual_images\\generated_cat_08.png",
+        "outputs\\dcgan\\dcgan_final\\individual_images\\generated_cat_09.png"
+    ],
+    "reproduction_results": [
+        {
+            "sample_id": 4,
+            "max_pixel_difference": 0,
+            "mean_pixel_difference": 0.0,
+            "status": "PASS"
+        },
+        {
+            "sample_id": 8,
+            "max_pixel_difference": 0,
+            "mean_pixel_difference": 0.0,
+            "status": "PASS"
+        },
+        {
+            "sample_id": 34,
+            "max_pixel_difference": 0,
+            "mean_pixel_difference": 0.0,
+            "status": "PASS"
+        },
+        {
+            "sample_id": 79,
+            "max_pixel_difference": 0,
+            "mean_pixel_difference": 0.0,
+            "status": "PASS"
+        },
+        {
+            "sample_id": 33,
+            "max_pixel_difference": 0,
+            "mean_pixel_difference": 0.0,
+            "status": "PASS"
+        },
+        {
+            "sample_id": 69,
+            "max_pixel_difference": 0,
+            "mean_pixel_difference": 0.0,
+            "status": "PASS"
+        },
+        {
+            "sample_id": 81,
+            "max_pixel_difference": 0,
+            "mean_pixel_difference": 0.0,
+            "status": "PASS"
+        },
+        {
+            "sample_id": 75,
+            "max_pixel_difference": 0,
+            "mean_pixel_difference": 0.0,
+            "status": "PASS"
+        },
+        {
+            "sample_id": 90,
+            "max_pixel_difference": 0,
+            "mean_pixel_difference": 0.0,
+            "status": "PASS"
+        }
+    ],
+    "final_grid": "outputs\\dcgan\\dcgan_final\\dcgan_final_3x3_grid.png",
+    "final_model": "checkpoints\\dcgan\\dcgan_final\\dcgan_final_generator.pt"
+}

@@ -1,0 +1,22 @@
+{
+    "schema_version": 1,
+    "publication_edition": "portfolio",
+    "notebook": "cat_face_generation_dcgan_ddpm.ipynb",
+    "notebook_sha256": "6ced0494c824987d081af916a1f6d823dfbda1b2652537b2cac5baec2e9414af",
+    "notebook_cells": 208,
+    "code_cells": 105,
+    "preserved_experimental_image_outputs": 104,
+    "preserved_overview_attachments": 2,
+    "historical_json_records_sanitized": [
+        "models/inference_bundle/model_manifest.json",
+        "review_outputs/dataset_verification/dataset_acquisition_information.json",
+        "verification/distribution_report.json",
+        "verification/historical_assignment_verification_report.json"
+    ],
+    "personal_identifiers_removed": true,
+    "original_academic_submission_modified": false,
+    "training_reexecuted": false,
+    "external_dataset_identity_verified": false,
+    "binary_privacy_audit_completed": false,
+    "redistribution_permission_audit_completed": false
+}

@@ -1,0 +1,25 @@
+# Preserve historical resource bytes
+* -text
+
+# Documentation uses consistent line endings
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Preserve exact submitted notebook
+/cat_face_generation_dcgan_ddpm.ipynb -text
+
+# Preserve original environment record
+/requirements-original.txt -text
+
+# Preserve experimental and verification artifacts
+outputs/** -text
+models/inference_bundle/** -text
+review_outputs/** -text
+verification/** -text
+
+# Binary resources
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pt binary

@@ -1,0 +1,110 @@
+[
+    {
+        "epoch": 50,
+        "generated_images": 100,
+        "tensor_shape": [
+            100,
+            3,
+            64,
+            64
+        ],
+        "minimum_pixel_value": -0.9704888463020325,
+        "maximum_pixel_value": 0.980718731880188,
+        "generation_time_seconds": 0.008452199996099807,
+        "images_per_second": 11831.239209453646,
+        "individual_images_saved": 100,
+        "overview_grids_saved": 1,
+        "detail_grids_saved": 4,
+        "numerical_verification": "PASS"
+    },
+    {
+        "epoch": 60,
+        "generated_images": 100,
+        "tensor_shape": [
+            100,
+            3,
+            64,
+            64
+        ],
+        "minimum_pixel_value": -0.9984909296035767,
+        "maximum_pixel_value": 0.9985829591751099,
+        "generation_time_seconds": 0.006942499996512197,
+        "images_per_second": 14404.033136512557,
+        "individual_images_saved": 100,
+        "overview_grids_saved": 1,
+        "detail_grids_saved": 4,
+        "numerical_verification": "PASS"
+    },
+    {
+        "epoch": 70,
+        "generated_images": 100,
+        "tensor_shape": [
+            100,
+            3,
+            64,
+            64
+        ],
+        "minimum_pixel_value": -0.9955110549926758,
+        "maximum_pixel_value": 0.9985402822494507,
+        "generation_time_seconds": 0.005494400000316091,
+        "images_per_second": 18200.349445662316,
+        "individual_images_saved": 100,
+        "overview_grids_saved": 1,
+        "detail_grids_saved": 4,
+        "numerical_verification": "PASS"
+    },
+    {
+        "epoch": 80,
+        "generated_images": 100,
+        "tensor_shape": [
+            100,
+            3,
+            64,
+            64
+        ],
+        "minimum_pixel_value": -0.9965120553970337,
+        "maximum_pixel_value": 0.9989823698997498,
+        "generation_time_seconds": 0.006404599989764392,
+        "images_per_second": 15613.777622305297,
+        "individual_images_saved": 100,
+        "overview_grids_saved": 1,
+        "detail_grids_saved": 4,
+        "numerical_verification": "PASS"
+    },
+    {
+        "epoch": 90,
+        "generated_images": 100,
+        "tensor_shape": [
+            100,
+            3,
+            64,
+            64
+        ],
+        "minimum_pixel_value": -0.9774353504180908,
+        "maximum_pixel_value": 0.9927541017532349,
+        "generation_time_seconds": 0.0065384000045014545,
+        "images_per_second": 15294.261582520736,
+        "individual_images_saved": 100,
+        "overview_grids_saved": 1,
+        "detail_grids_saved": 4,
+        "numerical_verification": "PASS"
+    },
+    {
+        "epoch": 100,
+        "generated_images": 100,
+        "tensor_shape": [
+            100,
+            3,
+            64,
+            64
+        ],
+        "minimum_pixel_value": -0.9921788573265076,
+        "maximum_pixel_value": 0.9851219058036804,
+        "generation_time_seconds": 0.0066507000010460615,
+        "images_per_second": 15036.01124457146,
+        "individual_images_saved": 100,
+        "overview_grids_saved": 1,
+        "detail_grids_saved": 4,
+        "numerical_verification": "PASS"
+    }
+]

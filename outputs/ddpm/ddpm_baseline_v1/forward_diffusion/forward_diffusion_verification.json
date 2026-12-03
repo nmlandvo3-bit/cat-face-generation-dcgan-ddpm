@@ -1,0 +1,44 @@
+[
+    {
+        "timestep": 0,
+        "maximum_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0,
+        "status": "PASS"
+    },
+    {
+        "timestep": 100,
+        "maximum_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0,
+        "status": "PASS"
+    },
+    {
+        "timestep": 200,
+        "maximum_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0,
+        "status": "PASS"
+    },
+    {
+        "timestep": 300,
+        "maximum_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0,
+        "status": "PASS"
+    },
+    {
+        "timestep": 500,
+        "maximum_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0,
+        "status": "PASS"
+    },
+    {
+        "timestep": 700,
+        "maximum_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0,
+        "status": "PASS"
+    },
+    {
+        "timestep": 999,
+        "maximum_absolute_difference": 0.0,
+        "mean_absolute_difference": 0.0,
+        "status": "PASS"
+    }
+]

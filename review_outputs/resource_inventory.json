@@ -1,0 +1,234 @@
+{
+    "datasets": {
+        "dcgan_train": {
+            "name": "DCGAN Cat Faces",
+            "path": "data\\cats",
+            "available": true,
+            "expected_images": 15747,
+            "image_count": 15747,
+            "total_bytes": 50518344,
+            "total_mib": 48.17804718017578,
+            "total_gib": 0.04704887419939041,
+            "count_matches": true
+        },
+        "ddpm_train": {
+            "name": "AFHQ Cat Training",
+            "path": "data\\afhq\\train\\cat",
+            "available": true,
+            "expected_images": 5153,
+            "image_count": 5153,
+            "total_bytes": 230693603,
+            "total_mib": 220.00656414031982,
+            "total_gib": 0.21485016029328108,
+            "count_matches": true
+        },
+        "ddpm_validation": {
+            "name": "AFHQ Cat Validation",
+            "path": "data\\afhq\\val\\cat",
+            "available": true,
+            "expected_images": 500,
+            "image_count": 500,
+            "total_bytes": 22755754,
+            "total_mib": 21.70157814025879,
+            "total_gib": 0.021192947402596474,
+            "count_matches": true
+        }
+    },
+    "checkpoints": {
+        "dcgan": {
+            "name": "DCGAN Selected Epoch 90",
+            "available": true,
+            "path": "checkpoints\\dcgan\\dcgan_extended_v3\\epoch_090.pt",
+            "file_bytes": 76683147,
+            "file_mib": 73.13074779510498,
+            "checkpoint_epoch": 90,
+            "expected_epoch": 90,
+            "epoch_matches": true,
+            "checkpoint_keys": [
+                "experiment",
+                "epoch",
+                "generator_state_dict",
+                "discriminator_state_dict",
+                "optimizerG_state_dict",
+                "optimizerD_state_dict",
+                "iteration_history",
+                "epoch_history",
+                "fixed_noise",
+                "config",
+                "torch_rng_state",
+                "cuda_rng_state",
+                "loader_rng_state",
+                "python_rng_state"
+            ],
+            "model_states": {
+                "generator_state_dict": {
+                    "tensor_entries": 25,
+                    "weight_bias_elements": 3576704,
+                    "total_tensor_elements": 3578628,
+                    "total_tensor_bytes": 14314528,
+                    "total_tensor_mib": 13.651397705078125,
+                    "dtype_distribution": {
+                        "torch.float32": 3578624,
+                        "torch.int64": 4
+                    }
+                },
+                "discriminator_state_dict": {
+                    "tensor_entries": 20,
+                    "weight_bias_elements": 2765568,
+                    "total_tensor_elements": 2767363,
+                    "total_tensor_bytes": 11069464,
+                    "total_tensor_mib": 10.556663513183594,
+                    "dtype_distribution": {
+                        "torch.float32": 2767360,
+                        "torch.int64": 3
+                    }
+                }
+            },
+            "configuration_fields": {
+                "config": [
+                    "experiment",
+                    "dataset_size",
+                    "image_size",
+                    "channels",
+                    "latent_dimension",
+                    "generator_features",
+                    "discriminator_features",
+                    "batch_size",
+                    "epochs",
+                    "learning_rate",
+                    "beta1",
+                    "beta2",
+                    "random_seed",
+                    "precision",
+                    "optimizer",
+                    "loss_function",
+                    "device",
+                    "gpu",
+                    "pytorch_version",
+                    "baseline_epochs",
+                    "additional_epochs",
+                    "checkpoint_interval",
+                    "monitor_interval",
+                    "previous_stage_epochs",
+                    "stage_additional_epochs"
+                ]
+            },
+            "required_states_available": true
+        },
+        "ddpm": {
+            "name": "DDPM Selected Epoch 40 EMA",
+            "available": true,
+            "path": "checkpoints\\ddpm\\ddpm_optimized_v3\\epoch_040.pt",
+            "file_bytes": 1011066078,
+            "file_mib": 964.2277507781982,
+            "checkpoint_epoch": 40,
+            "expected_epoch": 40,
+            "epoch_matches": true,
+            "checkpoint_keys": [
+                "experiment",
+                "configuration",
+                "completed_epoch",
+                "global_step",
+                "ema_updates",
+                "model_state_dict",
+                "ema_state_dict",
+                "optimizer_state_dict",
+                "random_states",
+                "history"
+            ],
+            "model_states": {
+                "ema_state_dict": {
+                    "tensor_entries": 382,
+                    "weight_bias_elements": 63151235,
+                    "total_tensor_elements": 63151235,
+                    "total_tensor_bytes": 252604940,
+                    "total_tensor_mib": 240.9028434753418,
+                    "dtype_distribution": {
+                        "torch.float32": 63151235
+                    }
+                }
+            },
+            "configuration_fields": {
+                "configuration": [
+                    "experiment",
+                    "source_experiment",
+                    "source_checkpoint",
+                    "starting_epoch",
+                    "original_learning_rate",
+                    "optimized_learning_rate",
+                    "ema_enabled",
+                    "ema_decay",
+                    "ema_update_interval",
+                    "ema_initialization",
+                    "model_parameters",
+                    "training_configuration",
+                    "source_extension_configuration",
+                    "architecture_changed",
+                    "optimizer_reset",
+                    "checkpoint_interval",
+                    "manual_color_correction"
+                ]
+            },
+            "required_states_available": true
+        }
+    },
+    "experimental_artifacts": {
+        "dcgan_final": {
+            "name": "DCGAN Final Experiment",
+            "available": true,
+            "path": "outputs\\dcgan\\dcgan_final",
+            "file_count": 14,
+            "total_bytes": 822532,
+            "total_mib": 0.7844276428222656
+        },
+        "dcgan_training": {
+            "name": "DCGAN Extended V3",
+            "available": true,
+            "path": "outputs\\dcgan\\dcgan_extended_v3",
+            "file_count": 12,
+            "total_bytes": 5723532,
+            "total_mib": 5.458385467529297
+        },
+        "ddpm_final": {
+            "name": "DDPM Final Generation",
+            "available": true,
+            "path": "outputs\\ddpm\\ddpm_optimized_v3\\final_generation_epoch_040_ema",
+            "file_count": 267,
+            "total_bytes": 37792163,
+            "total_mib": 36.041415214538574
+        },
+        "ddpm_checkpoint_evaluation": {
+            "name": "DDPM Checkpoint Evaluation",
+            "available": true,
+            "path": "outputs\\ddpm\\ddpm_optimized_v3\\checkpoint_evaluation",
+            "file_count": 96,
+            "total_bytes": 33763711,
+            "total_mib": 32.199584007263184
+        },
+        "comparison": {
+            "name": "Comparative Analysis",
+            "available": true,
+            "path": "outputs\\comparison",
+            "file_count": 8,
+            "total_bytes": 1530377,
+            "total_mib": 1.4594812393188477
+        }
+    },
+    "size_estimates": {
+        "combined_dataset_bytes": 303967701,
+        "original_checkpoint_bytes": 1087749225,
+        "dcgan_generator_tensor_bytes": 14314528,
+        "ddpm_ema_tensor_bytes": 252604940,
+        "combined_inference_tensor_bytes": 266919468,
+        "estimated_model_size_reduction_percent": 75.46130469548254
+    },
+    "verification": {
+        "dataset_counts_verified": true,
+        "checkpoint_structures_verified": true,
+        "experimental_artifacts_available": true,
+        "local_resources_verified": true,
+        "external_distribution_verified": false,
+        "additional_training_performed": false,
+        "original_checkpoints_modified": false
+    }
+}

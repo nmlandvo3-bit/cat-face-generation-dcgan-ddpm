@@ -1,0 +1,256 @@
+{
+    "dcgan_selected_epoch": 90,
+    "ddpm_selected_epoch": 40,
+    "ddpm_weight_type": "EMA",
+    "dcgan_selected_ids": [
+        4,
+        8,
+        34,
+        79,
+        33,
+        69,
+        81,
+        75,
+        90
+    ],
+    "ddpm_selected_ids": [
+        109,
+        136,
+        179,
+        112,
+        115,
+        148,
+        57,
+        124,
+        184
+    ],
+    "images_per_model": 9,
+    "image_resolution": [
+        64,
+        64
+    ],
+    "measurement_source": "Exported RGB PNG pixels",
+    "quality_statistics": {
+        "DCGAN": {
+            "mean_pixel_chroma": 0.09025703380310457,
+            "brightness": 0.4648769968469158,
+            "contrast": 0.1666669464206019,
+            "red_mean": 0.49349660437091447,
+            "green_mean": 0.45874725541258193,
+            "blue_mean": 0.42137608081427097
+        },
+        "DDPM": {
+            "mean_pixel_chroma": 0.17036515778186273,
+            "brightness": 0.6815888971864787,
+            "contrast": 0.16474620720600344,
+            "red_mean": 0.7304928981141168,
+            "green_mean": 0.6691094558483184,
+            "blue_mean": 0.6175813163807241
+        }
+    },
+    "individual_image_statistics": [
+        {
+            "model": "DCGAN",
+            "final_position": 1,
+            "sample_id": 4,
+            "red_mean": 0.6524892769607784,
+            "green_mean": 0.610137101715688,
+            "blue_mean": 0.4723805147058876,
+            "mean_pixel_chroma": 0.18990789675245096,
+            "brightness": 0.6070961511948528,
+            "contrast": 0.14131649422398312
+        },
+        {
+            "model": "DCGAN",
+            "final_position": 2,
+            "sample_id": 8,
+            "red_mean": 0.5367053462009795,
+            "green_mean": 0.47434129901960975,
+            "blue_mean": 0.3978496476715666,
+            "mean_pixel_chroma": 0.13926547181372548,
+            "brightness": 0.4842681008731617,
+            "contrast": 0.16918101019671608
+        },
+        {
+            "model": "DCGAN",
+            "final_position": 3,
+            "sample_id": 34,
+            "red_mean": 0.4924881280637257,
+            "green_mean": 0.4716816023284326,
+            "blue_mean": 0.4583333333333342,
+            "mean_pixel_chroma": 0.036147173713235295,
+            "brightness": 0.47638105085784316,
+            "contrast": 0.2300863226225593
+        },
+        {
+            "model": "DCGAN",
+            "final_position": 4,
+            "sample_id": 79,
+            "red_mean": 0.45298521752450677,
+            "green_mean": 0.4526635263480365,
+            "blue_mean": 0.4791082643995072,
+            "mean_pixel_chroma": 0.03730373008578432,
+            "brightness": 0.45577441214767156,
+            "contrast": 0.14713539445988263
+        },
+        {
+            "model": "DCGAN",
+            "final_position": 5,
+            "sample_id": 33,
+            "red_mean": 0.47200903799020016,
+            "green_mean": 0.34785922181372453,
+            "blue_mean": 0.21832203584558868,
+            "mean_pixel_chroma": 0.2536870021446078,
+            "brightness": 0.3702127776501225,
+            "contrast": 0.1763823415761858
+        },
+        {
+            "model": "DCGAN",
+            "final_position": 6,
+            "sample_id": 69,
+            "red_mean": 0.3520345052083316,
+            "green_mean": 0.3433794806985284,
+            "blue_mean": 0.37060834099264617,
+            "mean_pixel_chroma": 0.03438553155637255,
+            "brightness": 0.3490714231004902,
+            "contrast": 0.12879209157470464
+        },
+        {
+            "model": "DCGAN",
+            "final_position": 7,
+            "sample_id": 81,
+            "red_mean": 0.535116996017158,
+            "green_mean": 0.520301011029413,
+            "blue_mean": 0.520637063419119,
+            "mean_pixel_chroma": 0.032662185968137254,
+            "brightness": 0.5247693005131739,
+            "contrast": 0.20443844678443196
+        },
+        {
+            "model": "DCGAN",
+            "final_position": 8,
+            "sample_id": 75,
+            "red_mean": 0.48693512561274555,
+            "green_mean": 0.4586071537990226,
+            "blue_mean": 0.43455212162990603,
+            "mean_pixel_chroma": 0.05309914981617647,
+            "brightness": 0.46433494370404405,
+            "contrast": 0.12804097486849322
+        },
+        {
+            "model": "DCGAN",
+            "final_position": 9,
+            "sample_id": 90,
+            "red_mean": 0.4607058057598049,
+            "green_mean": 0.4497549019607822,
+            "blue_mean": 0.4405934053308834,
+            "mean_pixel_chroma": 0.03585516237745098,
+            "brightness": 0.45198481158088233,
+            "contrast": 0.17462944147846043
+        },
+        {
+            "model": "DDPM",
+            "final_position": 1,
+            "sample_id": 109,
+            "red_mean": 0.7238989736519631,
+            "green_mean": 0.6752096737132293,
+            "blue_mean": 0.5704608992034287,
+            "mean_pixel_chroma": 0.15833237591911764,
+            "brightness": 0.6778264141007965,
+            "contrast": 0.155145627559869
+        },
+        {
+            "model": "DDPM",
+            "final_position": 2,
+            "sample_id": 136,
+            "red_mean": 0.36916168811274547,
+            "green_mean": 0.36602711397058646,
+            "blue_mean": 0.38977002910539044,
+            "mean_pixel_chroma": 0.09434072457107842,
+            "brightness": 0.3696710439644607,
+            "contrast": 0.14522106645468494
+        },
+        {
+            "model": "DDPM",
+            "final_position": 3,
+            "sample_id": 179,
+            "red_mean": 0.7834309895833306,
+            "green_mean": 0.44673330269608064,
+            "blue_mean": 0.38158318014705267,
+            "mean_pixel_chroma": 0.4143277037377451,
+            "brightness": 0.5399787971047794,
+            "contrast": 0.24875127800515998
+        },
+        {
+            "model": "DDPM",
+            "final_position": 4,
+            "sample_id": 112,
+            "red_mean": 0.7974054074755194,
+            "green_mean": 0.7294969745710892,
+            "blue_mean": 0.602729587928917,
+            "mean_pixel_chroma": 0.20217715992647062,
+            "brightness": 0.7353501139322915,
+            "contrast": 0.15076064882035253
+        },
+        {
+            "model": "DDPM",
+            "final_position": 5,
+            "sample_id": 115,
+            "red_mean": 0.6146656709558801,
+            "green_mean": 0.6575989966299127,
+            "blue_mean": 0.7006548713235347,
+            "mean_pixel_chroma": 0.11828469669117647,
+            "brightness": 0.6496703019684436,
+            "contrast": 0.2371570317292657
+        },
+        {
+            "model": "DDPM",
+            "final_position": 6,
+            "sample_id": 148,
+            "red_mean": 0.9038114659926682,
+            "green_mean": 0.7411831724877477,
+            "blue_mean": 0.6938572303921654,
+            "mean_pixel_chroma": 0.22508808210784312,
+            "brightness": 0.7844138748468137,
+            "contrast": 0.15405793388193273
+        },
+        {
+            "model": "DDPM",
+            "final_position": 7,
+            "sample_id": 57,
+            "red_mean": 0.8264466528799398,
+            "green_mean": 0.8616948146446379,
+            "blue_mean": 0.8734959022671843,
+            "mean_pixel_chroma": 0.07920592064950982,
+            "brightness": 0.8525009382659313,
+            "contrast": 0.09652823472660287
+        },
+        {
+            "model": "DDPM",
+            "final_position": 8,
+            "sample_id": 124,
+            "red_mean": 0.839647480085807,
+            "green_mean": 0.8208591835171786,
+            "blue_mean": 0.7988702512255142,
+            "mean_pixel_chroma": 0.0452914368872549,
+            "brightness": 0.8239701459099265,
+            "contrast": 0.16117849291577074
+        },
+        {
+            "model": "DDPM",
+            "final_position": 9,
+            "sample_id": 184,
+            "red_mean": 0.715967754289197,
+            "green_mean": 0.7231818704044034,
+            "blue_mean": 0.5468098958333296,
+            "mean_pixel_chroma": 0.19623831954656862,
+            "brightness": 0.7009184445848652,
+            "contrast": 0.13391555076039263
+        }
+    ],
+    "manual_image_selection": true,
+    "manual_color_correction": false,
+    "image_enhancement": false,
+    "different_training_datasets": true,
+    "controlled_architecture_comparison": false
+}

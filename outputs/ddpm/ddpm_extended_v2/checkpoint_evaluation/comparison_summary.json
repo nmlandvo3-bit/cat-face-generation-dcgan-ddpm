@@ -1,0 +1,27 @@
+{
+    "baseline_epochs": [
+        8,
+        9,
+        10
+    ],
+    "extended_epochs": [
+        15,
+        20
+    ],
+    "comparison_epochs": [
+        8,
+        9,
+        10,
+        15,
+        20
+    ],
+    "images_per_checkpoint": 9,
+    "total_compared_images": 45,
+    "initial_noise_seed": 2030,
+    "reverse_diffusion_seed": 2031,
+    "inference_timesteps": 1000,
+    "manual_image_selection": false,
+    "color_correction": false,
+    "qualitative_review": "Pending",
+    "further_training_decision": "Pending"
+}

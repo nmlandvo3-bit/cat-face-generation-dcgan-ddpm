@@ -1,0 +1,33 @@
+{
+    "batch_size": 16,
+    "precision": "FP32",
+    "diagnostic_seed": 2029,
+    "diagnostic_iterations": 1,
+    "training_loss": 1.1088098287582397,
+    "gradient_norm": 2.851785659790039,
+    "gradient_parameter_count": 63151235,
+    "minimum_timestep": 83,
+    "maximum_timestep": 979,
+    "initialized_optimizer_states": 382,
+    "trainable_parameter_tensors": 382,
+    "optimizer_state_memory_mib": 481.80714416503906,
+    "changed_parameter_tensors": 382,
+    "changed_parameter_values": 63151209,
+    "parameter_update_percentage": 99.99995882899202,
+    "maximum_parameter_difference": 0.00010102987289428711,
+    "training_duration_seconds": 0.6831666999933077,
+    "gpu_memory_before_training": {
+        "allocated_mib": 283.14501953125,
+        "reserved_mib": 300.0,
+        "free_mib": 10748.0,
+        "total_mib": 12203.75
+    },
+    "peak_allocated_mib": 2075.74658203125,
+    "peak_reserved_mib": 2690.0,
+    "additional_training_memory_mib": 1792.6015625,
+    "numerical_verification": "PASS",
+    "model_restoration": "PASS",
+    "optimizer_restoration": "PASS",
+    "random_state_restoration": "PASS",
+    "formal_training_iterations": 0
+}

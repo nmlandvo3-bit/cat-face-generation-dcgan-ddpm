@@ -1,0 +1,54 @@
+{
+    "final_timestep": 999,
+    "number_of_images": 3,
+    "tensor_values_analyzed": 36864,
+    "sampled_gaussian_noise": {
+        "mean": 0.0011428521247580647,
+        "standard_deviation": 1.0003576278686523,
+        "variance": 1.0007153749465942
+    },
+    "final_noisy_images": {
+        "mean": -0.0009132950799539685,
+        "standard_deviation": 1.0003700256347656,
+        "variance": 1.0007401704788208
+    },
+    "rmse_from_gaussian_noise": 0.0035353803541511297,
+    "noise_progression": [
+        {
+            "timestep": 0,
+            "rmse_from_clean_image": 0.03163398057222366,
+            "rmse_from_gaussian_noise": 1.1908221244812012
+        },
+        {
+            "timestep": 100,
+            "rmse_from_clean_image": 0.42796120047569275,
+            "rmse_from_gaussian_noise": 0.8539458513259888
+        },
+        {
+            "timestep": 200,
+            "rmse_from_clean_image": 0.6876190304756165,
+            "rmse_from_gaussian_noise": 0.6180570125579834
+        },
+        {
+            "timestep": 300,
+            "rmse_from_clean_image": 0.8830111622810364,
+            "rmse_from_gaussian_noise": 0.4253760278224945
+        },
+        {
+            "timestep": 500,
+            "rmse_from_clean_image": 1.106661319732666,
+            "rmse_from_gaussian_noise": 0.16652339696884155
+        },
+        {
+            "timestep": 700,
+            "rmse_from_clean_image": 1.188722014427185,
+            "rmse_from_gaussian_noise": 0.04711444675922394
+        },
+        {
+            "timestep": 999,
+            "rmse_from_clean_image": 1.214777946472168,
+            "rmse_from_gaussian_noise": 0.0035353803541511297
+        }
+    ],
+    "verification": "PASS"
+}

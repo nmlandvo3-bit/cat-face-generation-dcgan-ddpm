@@ -1,0 +1,22 @@
+{
+    "experiment": "ddpm_optimized_v3",
+    "previous_epoch": 30,
+    "completed_epoch": 35,
+    "global_step": 11305,
+    "ema_updates": 4845,
+    "previous_ordinary_mse": 0.015639471560716628,
+    "previous_ema_mse": 0.015385853260755538,
+    "current_ordinary_mse": 0.01554258056730032,
+    "current_ema_mse": 0.015193004533648491,
+    "ordinary_improvement_percent": 0.6195285629706299,
+    "ema_improvement_percent": 1.253415873911546,
+    "best_ordinary_epoch": 35,
+    "best_ordinary_mse": 0.01554258056730032,
+    "best_ema_epoch": 35,
+    "best_ema_mse": 0.015193004533648491,
+    "remaining_initial_ema_contribution_percent": 0.7848568533689951,
+    "additional_training_duration_seconds": 343.5329733999679,
+    "additional_training_image_presentations": 25765,
+    "maximum_allocated_memory_mib": 2811.16455078125,
+    "maximum_reserved_memory_mib": 3334.0
+}

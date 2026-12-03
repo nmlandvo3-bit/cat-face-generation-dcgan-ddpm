@@ -1,0 +1,18 @@
+parameter,DCGAN,DDPM
+Training dataset,Cat Faces,AFHQ Cat Faces
+Training images,15747,5153
+Original image resolution,64 x 64,512 x 512
+Training resolution,64 x 64 RGB,64 x 64 RGB
+Completed training epochs,100,40
+Selected checkpoint,Epoch 90,Epoch 40 EMA
+Training batch size,128,16
+Iterations through selected epoch,11160,12920
+Architecture,Generator and discriminator,U-Net
+Generation model parameters,3576704,63151235
+Total training model parameters,6342272,63151235
+Training objective,Adversarial BCE,Noise prediction MSE
+Generation procedure,Single generator forward pass,1000 reverse diffusion steps
+Generated candidate images,100,200
+Final selected images,9,9
+Manual color correction,None,None
+Image enhancement,None,None

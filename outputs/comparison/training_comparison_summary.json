@@ -1,0 +1,39 @@
+{
+    "dcgan": {
+        "experiment": "dcgan_extended_v3",
+        "completed_epochs": 100,
+        "selected_epoch": 90,
+        "checkpoint": "checkpoints\\dcgan\\dcgan_extended_v3\\epoch_090.pt",
+        "generator_parameters": 3576704,
+        "discriminator_parameters": 2765568,
+        "total_parameters": 6342272,
+        "iterations_per_epoch": 124,
+        "selected_checkpoint_iterations": 11160,
+        "total_training_iterations": 12400,
+        "selected_epoch_generator_loss": 4.238738134973668,
+        "selected_epoch_discriminator_loss": 0.3791384474091237,
+        "final_epoch_generator_loss": 4.11434795827406,
+        "final_epoch_discriminator_loss": 0.34242293333079143,
+        "training_duration_through_epoch_90": 956.5766995000595,
+        "complete_training_duration_seconds": 1062.674889800037,
+        "mean_epoch_duration_seconds": 10.626748898000368,
+        "training_epochs_analyzed": 100,
+        "checkpoint_history_consistency": true
+    },
+    "ddpm": {
+        "completed_epochs": 40,
+        "selected_epoch": 40,
+        "selected_weights": "EMA",
+        "model_parameters": 63151235,
+        "optimization_iterations": 12920,
+        "ema_updates": 6460,
+        "selected_validation_mse": 0.015089647516608238,
+        "exact_selected_tensor_matches": 9,
+        "exact_selected_pixel_matches": 9,
+        "maximum_reproducibility_error": 0.0
+    },
+    "different_training_datasets": true,
+    "direct_loss_comparison": false,
+    "controlled_architecture_comparison": false,
+    "additional_training": false
+}

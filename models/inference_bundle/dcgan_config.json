@@ -1,0 +1,28 @@
+{
+    "model": "DCGAN",
+    "selected_epoch": 90,
+    "completed_training_epochs": 100,
+    "architecture": {
+        "latent_dimension": 100,
+        "generator_features": 64,
+        "num_channels": 3,
+        "image_size": 64
+    },
+    "generator_parameters": 3576704,
+    "evaluation_seed": 2026,
+    "inference_batch_size": 25,
+    "evaluation_images": 100,
+    "selected_sample_ids": [
+        4,
+        8,
+        34,
+        79,
+        33,
+        69,
+        81,
+        75,
+        90
+    ],
+    "weights_file": "dcgan_generator.pt",
+    "precision": "float32"
+}

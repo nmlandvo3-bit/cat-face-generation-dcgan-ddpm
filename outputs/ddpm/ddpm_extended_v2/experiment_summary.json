@@ -1,0 +1,23 @@
+{
+    "experiment": "ddpm_extended_v2",
+    "starting_epoch": 10,
+    "completed_epoch": 20,
+    "planned_target_epoch": 50,
+    "additional_epochs": 10,
+    "cumulative_optimization_iterations": 6460,
+    "additional_training_image_presentations": 51530,
+    "initial_validation_loss": 1.1084859380722045,
+    "baseline_final_validation_loss": 0.02294691550731659,
+    "final_validation_loss": 0.016968116253614426,
+    "best_recorded_epoch": 19,
+    "best_recorded_validation_loss": 0.016778602361679076,
+    "best_retained_checkpoint_epoch": 20,
+    "best_retained_checkpoint_validation_loss": 0.016968116253614426,
+    "improvement_from_epoch_zero_percent": 98.46925290878077,
+    "improvement_from_baseline_percent": 26.054914665092273,
+    "additional_training_duration_seconds": 619.4541488999967,
+    "additional_validation_duration_seconds": 24.740443099974073,
+    "maximum_allocated_memory_mib": 2574.69970703125,
+    "maximum_reserved_memory_mib": 3100.0,
+    "image_quality_evaluation": "Pending"
+}

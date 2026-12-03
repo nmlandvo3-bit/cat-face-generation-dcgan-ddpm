@@ -1,0 +1,89 @@
+{
+    "experiment": "ddpm_baseline_v1",
+    "model": "UNet2DModel",
+    "trainable_parameters": 63151235,
+    "training_batch_size": 16,
+    "precision": "FP32",
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "total_gpu_memory_mib": 12203.75,
+    "single_batch_training": {
+        "batch_size": 16,
+        "precision": "FP32",
+        "diagnostic_seed": 2029,
+        "diagnostic_iterations": 1,
+        "training_loss": 1.1088098287582397,
+        "gradient_norm": 2.851785659790039,
+        "gradient_parameter_count": 63151235,
+        "minimum_timestep": 83,
+        "maximum_timestep": 979,
+        "initialized_optimizer_states": 382,
+        "trainable_parameter_tensors": 382,
+        "optimizer_state_memory_mib": 481.80714416503906,
+        "changed_parameter_tensors": 382,
+        "changed_parameter_values": 63151209,
+        "parameter_update_percentage": 99.99995882899202,
+        "maximum_parameter_difference": 0.00010102987289428711,
+        "training_duration_seconds": 0.6831666999933077,
+        "gpu_memory_before_training": {
+            "allocated_mib": 283.14501953125,
+            "reserved_mib": 300.0,
+            "free_mib": 10748.0,
+            "total_mib": 12203.75
+        },
+        "peak_allocated_mib": 2075.74658203125,
+        "peak_reserved_mib": 2690.0,
+        "additional_training_memory_mib": 1792.6015625,
+        "numerical_verification": "PASS",
+        "model_restoration": "PASS",
+        "optimizer_restoration": "PASS",
+        "random_state_restoration": "PASS",
+        "formal_training_iterations": 0
+    },
+    "initial_validation": {
+        "epoch": 0,
+        "validation_run_1": {
+            "validation_loss": 1.1084859380722045,
+            "images_processed": 500,
+            "batches_processed": 32,
+            "duration_seconds": 5.288336300000083,
+            "validation_seed": 2027
+        },
+        "validation_run_2": {
+            "validation_loss": 1.1084859380722045,
+            "images_processed": 500,
+            "batches_processed": 32,
+            "duration_seconds": 2.520357800007332,
+            "validation_seed": 2027
+        },
+        "initial_validation_loss": 1.1084859380722045,
+        "absolute_loss_difference": 0.0,
+        "reproducibility": "PASS",
+        "model_parameters_unchanged": true,
+        "optimizer_states_unchanged": true,
+        "formal_training_iterations": 0
+    },
+    "memory_comparison": {
+        "inference_peak_allocated_mib": 535.7373046875,
+        "inference_peak_reserved_mib": 730.0,
+        "training_peak_allocated_mib": 2075.74658203125,
+        "training_peak_reserved_mib": 2690.0,
+        "training_to_inference_allocation_ratio": 3.874560468104886,
+        "training_allocated_percentage": 17.009088042865923,
+        "training_reserved_percentage": 22.04240499846359
+    },
+    "baseline_configuration": {
+        "epochs": 10,
+        "training_images": 5153,
+        "validation_images": 500,
+        "iterations_per_epoch": 323,
+        "expected_total_iterations": 3230,
+        "initial_validation_loss": 1.1084859380722045,
+        "completed_iterations": 0
+    },
+    "initial_model_restored": true,
+    "initial_optimizer_restored": true,
+    "single_batch_training_verified": true,
+    "validation_verified": true,
+    "formal_baseline_training_started": false,
+    "verification": "PASS"
+}

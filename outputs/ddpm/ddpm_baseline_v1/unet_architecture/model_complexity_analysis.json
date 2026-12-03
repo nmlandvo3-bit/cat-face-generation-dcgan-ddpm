@@ -1,0 +1,96 @@
+{
+    "model": "UNet2DModel",
+    "initialization": "Random initialization",
+    "pretrained_weights": false,
+    "image_size": 64,
+    "input_channels": 3,
+    "output_channels": 3,
+    "block_channels": [
+        64,
+        128,
+        256,
+        512
+    ],
+    "down_block_types": [
+        "DownBlock2D",
+        "DownBlock2D",
+        "AttnDownBlock2D",
+        "AttnDownBlock2D"
+    ],
+    "up_block_types": [
+        "AttnUpBlock2D",
+        "AttnUpBlock2D",
+        "UpBlock2D",
+        "UpBlock2D"
+    ],
+    "total_parameters": 63151235,
+    "trainable_parameters": 63151235,
+    "non_trainable_parameters": 0,
+    "parameter_memory_mib": 240.9028434753418,
+    "buffer_memory_mib": 0.0,
+    "estimated_fp32_adamw_storage_mib": 963.6113739013672,
+    "activation_memory_included": false,
+    "component_parameters": {
+        "conv_in": 1792,
+        "time_embedding": 82432,
+        "down_blocks": 15067712,
+        "up_blocks": 37239296,
+        "mid_block": 10758144,
+        "conv_norm_out": 128,
+        "conv_out": 1731
+    },
+    "encoder_parameters": [
+        {
+            "block": 1,
+            "type": "DownBlock2D",
+            "channels": 64,
+            "parameters": 218048
+        },
+        {
+            "block": 2,
+            "type": "DownBlock2D",
+            "channels": 128,
+            "parameters": 739200
+        },
+        {
+            "block": 3,
+            "type": "AttnDownBlock2D",
+            "channels": 256,
+            "parameters": 3349248
+        },
+        {
+            "block": 4,
+            "type": "AttnDownBlock2D",
+            "channels": 512,
+            "parameters": 10761216
+        }
+    ],
+    "decoder_parameters": [
+        {
+            "block": 1,
+            "type": "AttnUpBlock2D",
+            "channels": 512,
+            "parameters": 27418624
+        },
+        {
+            "block": 2,
+            "type": "AttnUpBlock2D",
+            "channels": 256,
+            "parameters": 7614976
+        },
+        {
+            "block": 3,
+            "type": "UpBlock2D",
+            "channels": 128,
+            "parameters": 1757184
+        },
+        {
+            "block": 4,
+            "type": "UpBlock2D",
+            "channels": 64,
+            "parameters": 448512
+        }
+    ],
+    "dcgan_generator_parameters": 3576704,
+    "ddpm_to_dcgan_parameter_ratio": 17.656265377285905
+}

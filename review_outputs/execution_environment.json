@@ -1,0 +1,35 @@
+{
+    "execution_mode": "review",
+    "requested_device": "cpu",
+    "selected_device": "cpu",
+    "device_name": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+    "operating_system": "Windows",
+    "operating_system_release": "11",
+    "machine_architecture": "AMD64",
+    "python_version": "3.14.7",
+    "torch_version": "2.13.0+cu130",
+    "cuda_available": true,
+    "torch_cuda_version": "13.0",
+    "gpu_name": null,
+    "gpu_memory_gib": null,
+    "dependencies": {
+        "torch": "2.13.0+cu130",
+        "torchvision": "0.28.0+cu130",
+        "diffusers": "0.43.0",
+        "accelerate": "1.16.0",
+        "numpy": "2.5.5",
+        "Pillow": "13.0.0",
+        "matplotlib": "3.11.2"
+    },
+    "dataset_availability": {
+        "DCGAN training dataset": true,
+        "DDPM training dataset": true,
+        "DDPM validation dataset": true
+    },
+    "checkpoint_availability": {
+        "DCGAN Epoch 90": true,
+        "DDPM Epoch 40 EMA": true
+    },
+    "device_computation_test": "PASS",
+    "full_notebook_portability": "Pending"
+}

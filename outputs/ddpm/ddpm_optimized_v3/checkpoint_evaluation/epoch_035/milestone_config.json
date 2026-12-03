@@ -1,0 +1,15 @@
+{
+    "experiment": "ddpm_optimized_v3",
+    "previous_milestone": 30,
+    "current_milestone": 35,
+    "final_planned_milestone": 40,
+    "learning_rate": 5e-05,
+    "ema_decay": 0.999,
+    "model_parameters": 63151235,
+    "batch_size": 16,
+    "precision": "FP32",
+    "inference_timesteps": 1000,
+    "architecture_changed": false,
+    "optimizer_reset": false,
+    "ema_reset": false
+}

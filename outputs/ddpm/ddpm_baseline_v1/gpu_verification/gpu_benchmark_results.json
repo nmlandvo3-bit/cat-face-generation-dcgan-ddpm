@@ -1,0 +1,76 @@
+{
+    "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "model_parameters": 63151235,
+    "precision": "FP32",
+    "memory_before_cleanup": {
+        "allocated_mib": 281.146484375,
+        "reserved_mib": 308.0,
+        "free_mib": 10750.0,
+        "total_mib": 12203.75
+    },
+    "memory_after_cleanup": {
+        "allocated_mib": 1.78662109375,
+        "reserved_mib": 10.0,
+        "free_mib": 11048.0,
+        "total_mib": 12203.75
+    },
+    "memory_after_model_transfer": {
+        "allocated_mib": 244.85693359375,
+        "reserved_mib": 302.0,
+        "free_mib": 10756.0,
+        "total_mib": 12203.75
+    },
+    "initial_prediction_mse": 1.0954608917236328,
+    "timestep_conditioning_mean_difference": 0.04348522052168846,
+    "timestep_conditioning_max_difference": 0.2538687586784363,
+    "benchmark_results": [
+        {
+            "batch_size": 1,
+            "repetitions": 3,
+            "average_forward_seconds": 0.015189633336073408,
+            "images_per_second": 65.83437387031125,
+            "initial_allocated_mib": 279.294921875,
+            "peak_allocated_mib": 313.234375,
+            "peak_reserved_mib": 348.0,
+            "additional_peak_memory_mib": 33.939453125,
+            "status": "PASS"
+        },
+        {
+            "batch_size": 4,
+            "repetitions": 3,
+            "average_forward_seconds": 0.021042600002450246,
+            "images_per_second": 190.09057813835892,
+            "initial_allocated_mib": 279.294921875,
+            "peak_allocated_mib": 343.72265625,
+            "peak_reserved_mib": 414.0,
+            "additional_peak_memory_mib": 64.427734375,
+            "status": "PASS"
+        },
+        {
+            "batch_size": 8,
+            "repetitions": 3,
+            "average_forward_seconds": 0.026171000000128213,
+            "images_per_second": 305.6818616010396,
+            "initial_allocated_mib": 279.294921875,
+            "peak_allocated_mib": 408.4775390625,
+            "peak_reserved_mib": 532.0,
+            "additional_peak_memory_mib": 129.1826171875,
+            "status": "PASS"
+        },
+        {
+            "batch_size": 16,
+            "repetitions": 3,
+            "average_forward_seconds": 0.046197299995886475,
+            "images_per_second": 346.34058703484146,
+            "initial_allocated_mib": 279.294921875,
+            "peak_allocated_mib": 535.7373046875,
+            "peak_reserved_mib": 730.0,
+            "additional_peak_memory_mib": 256.4423828125,
+            "status": "PASS"
+        }
+    ],
+    "largest_verified_inference_batch": 16,
+    "target_inference_batch_verified": true,
+    "training_memory_verified": false,
+    "weight_updates": false
+}

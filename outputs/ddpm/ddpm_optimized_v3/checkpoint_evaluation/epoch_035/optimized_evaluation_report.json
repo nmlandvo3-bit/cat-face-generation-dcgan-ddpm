@@ -1,0 +1,3392 @@
+{
+    "experiment": "ddpm_optimized_v3",
+    "evaluated_epoch": 35,
+    "previous_milestone": 30,
+    "training_summary": {
+        "experiment": "ddpm_optimized_v3",
+        "previous_epoch": 30,
+        "completed_epoch": 35,
+        "global_step": 11305,
+        "ema_updates": 4845,
+        "previous_ordinary_mse": 0.015639471560716628,
+        "previous_ema_mse": 0.015385853260755538,
+        "current_ordinary_mse": 0.01554258056730032,
+        "current_ema_mse": 0.015193004533648491,
+        "ordinary_improvement_percent": 0.6195285629706299,
+        "ema_improvement_percent": 1.253415873911546,
+        "best_ordinary_epoch": 35,
+        "best_ordinary_mse": 0.01554258056730032,
+        "best_ema_epoch": 35,
+        "best_ema_mse": 0.015193004533648491,
+        "remaining_initial_ema_contribution_percent": 0.7848568533689951,
+        "additional_training_duration_seconds": 343.5329733999679,
+        "additional_training_image_presentations": 25765,
+        "maximum_allocated_memory_mib": 2811.16455078125,
+        "maximum_reserved_memory_mib": 3334.0
+    },
+    "real_color_reference": {
+        "number_of_images": 500,
+        "mean_rgb": [
+            0.4960840046405792,
+            0.45503512024879456,
+            0.40261128544807434
+        ],
+        "std_rgb": [
+            0.24712514877319336,
+            0.24075639247894287,
+            0.2470117062330246
+        ],
+        "per_image_mean_rgb_std": [
+            0.12002097815275192,
+            0.11080587655305862,
+            0.11933394521474838
+        ],
+        "red_minus_green": 0.04104888439178467,
+        "green_minus_blue": 0.052423834800720215,
+        "red_minus_blue": 0.09347271919250488,
+        "mean_pixel_chroma": 0.12094660848379135,
+        "mean_rgb_channel_range": 0.09347271919250488,
+        "raw_out_of_range_fraction": 0.0
+    },
+    "real_chroma_p95": 0.2711518704891205,
+    "color_summary": {
+        "epoch_020_ordinary": {
+            "label": "Epoch 20 - Ordinary",
+            "number_of_images": 27,
+            "validation_loss": 0.016968116253614426,
+            "mean_rgb": [
+                0.7859644293785095,
+                0.6144005060195923,
+                0.13545559346675873
+            ],
+            "rgb_mean_difference_mae": 0.23880051159196433,
+            "mean_pixel_chroma": 0.659722626209259,
+            "absolute_chroma_difference": 0.5387760177254677,
+            "median_image_chroma": 0.6878008246421814,
+            "image_chroma_p95": 0.7884669899940491,
+            "fraction_above_real_chroma_p95": 1.0,
+            "t999_channel_signed_bias": [
+                -0.013418446960929087,
+                -0.0065170532612921495,
+                0.021616250293775008
+            ],
+            "t999_mean_absolute_channel_bias": 0.013850583505332081,
+            "t999_overall_mse": 0.0009553684764184912
+        },
+        "epoch_025_ordinary": {
+            "label": "Epoch 25 - Ordinary",
+            "number_of_images": 27,
+            "validation_loss": 0.0158497768715024,
+            "mean_rgb": [
+                0.5309626460075378,
+                0.5695440769195557,
+                0.2439098358154297
+            ],
+            "rgb_mean_difference_mae": 0.10556416710217793,
+            "mean_pixel_chroma": 0.40221619606018066,
+            "absolute_chroma_difference": 0.2812695875763893,
+            "median_image_chroma": 0.39113274216651917,
+            "image_chroma_p95": 0.6976695656776428,
+            "fraction_above_real_chroma_p95": 0.6666666666666666,
+            "t999_channel_signed_bias": [
+                0.0008913703729653832,
+                -0.00737803490812744,
+                0.012217719982754893
+            ],
+            "t999_mean_absolute_channel_bias": 0.0068290417546159055,
+            "t999_overall_mse": 0.0006114022722865387
+        },
+        "epoch_025_ema": {
+            "label": "Epoch 25 - EMA",
+            "number_of_images": 27,
+            "validation_loss": 0.01568156972527504,
+            "mean_rgb": [
+                0.6027489900588989,
+                0.5276515483856201,
+                0.37236613035202026
+            ],
+            "rgb_mean_difference_mae": 0.08589163422584534,
+            "mean_pixel_chroma": 0.31565067172050476,
+            "absolute_chroma_difference": 0.1947040632367134,
+            "median_image_chroma": 0.2502472698688507,
+            "image_chroma_p95": 0.7030144333839417,
+            "fraction_above_real_chroma_p95": 0.48148148148148145,
+            "t999_channel_signed_bias": [
+                -0.002728543754206933,
+                -0.0012848067606654467,
+                0.005673123605732439
+            ],
+            "t999_mean_absolute_channel_bias": 0.0032288247068682726,
+            "t999_overall_mse": 0.0005201422466560103
+        },
+        "epoch_030_ordinary": {
+            "label": "Epoch 30 - Ordinary",
+            "number_of_images": 27,
+            "validation_loss": 0.015639471560716628,
+            "mean_rgb": [
+                0.4418084919452667,
+                0.4023621380329132,
+                0.5540705323219299
+            ],
+            "rgb_mean_difference_mae": 0.08613589737150402,
+            "mean_pixel_chroma": 0.33886101841926575,
+            "absolute_chroma_difference": 0.2179144099354744,
+            "median_image_chroma": 0.33980199694633484,
+            "image_chroma_p95": 0.5940232276916504,
+            "fraction_above_real_chroma_p95": 0.5555555555555556,
+            "t999_channel_signed_bias": [
+                0.002766506922916412,
+                0.005227173402296836,
+                -0.0034575043854429555
+            ],
+            "t999_mean_absolute_channel_bias": 0.0038170615702187347,
+            "t999_overall_mse": 0.00048466901882561166
+        },
+        "epoch_030_ema": {
+            "label": "Epoch 30 - EMA",
+            "number_of_images": 27,
+            "validation_loss": 0.015385853260755538,
+            "mean_rgb": [
+                0.5467177033424377,
+                0.5117968320846558,
+                0.44527390599250793
+            ],
+            "rgb_mean_difference_mae": 0.06194979283544752,
+            "mean_pixel_chroma": 0.28685101866722107,
+            "absolute_chroma_difference": 0.16590441018342972,
+            "median_image_chroma": 0.27925148606300354,
+            "image_chroma_p95": 0.6410601139068604,
+            "fraction_above_real_chroma_p95": 0.5185185185185185,
+            "t999_channel_signed_bias": [
+                -0.0004118538144227135,
+                -0.00040088166487539656,
+                0.0022381047072971005
+            ],
+            "t999_mean_absolute_channel_bias": 0.0010169467288650702,
+            "t999_overall_mse": 0.00046732778672826177
+        },
+        "epoch_035_ordinary": {
+            "label": "Epoch 35 - Ordinary",
+            "number_of_images": 27,
+            "validation_loss": 0.01554258056730032,
+            "mean_rgb": [
+                0.33274006843566895,
+                0.5427436232566833,
+                0.6211821436882019
+            ],
+            "rgb_mean_difference_mae": 0.15654109252823725,
+            "mean_pixel_chroma": 0.39097848534584045,
+            "absolute_chroma_difference": 0.2700318768620491,
+            "median_image_chroma": 0.3899068832397461,
+            "image_chroma_p95": 0.655840277671814,
+            "fraction_above_real_chroma_p95": 0.7777777777777778,
+            "t999_channel_signed_bias": [
+                0.008980814205647891,
+                -0.003890274516982789,
+                -0.00633359551893492
+            ],
+            "t999_mean_absolute_channel_bias": 0.0064015614138552,
+            "t999_overall_mse": 0.0006136031660119527,
+            "improvement_over_previous_ema_percent": {
+                "validation_loss": -1.0186455303362567,
+                "rgb_mean_difference_mae": -152.69025990780202,
+                "absolute_chroma_difference": -62.763531459767954,
+                "t999_mean_absolute_channel_bias": -529.4883726111643
+            }
+        },
+        "epoch_035_ema": {
+            "label": "Epoch 35 - EMA",
+            "number_of_images": 27,
+            "validation_loss": 0.015193004533648491,
+            "mean_rgb": [
+                0.5386354923248291,
+                0.5065842866897583,
+                0.45517614483833313
+            ],
+            "rgb_mean_difference_mae": 0.06195587250921461,
+            "mean_pixel_chroma": 0.286329448223114,
+            "absolute_chroma_difference": 0.16538283973932266,
+            "median_image_chroma": 0.2643846571445465,
+            "image_chroma_p95": 0.6317923665046692,
+            "fraction_above_real_chroma_p95": 0.48148148148148145,
+            "t999_channel_signed_bias": [
+                -0.00014682288096951046,
+                2.688686412344321e-06,
+                0.001595339582340316
+            ],
+            "t999_mean_absolute_channel_bias": 0.0005816170499073903,
+            "t999_overall_mse": 0.00042926326172411985,
+            "improvement_over_previous_ema_percent": {
+                "validation_loss": 1.253415873911546,
+                "rgb_mean_difference_mae": -0.009813872635924408,
+                "absolute_chroma_difference": 0.31438009606278045,
+                "t999_mean_absolute_channel_bias": 42.807520453260636
+            }
+        }
+    },
+    "generation_results": [
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2030,
+            "reverse_noise_seed": 2031,
+            "generation_duration_seconds": 25.222326899995096,
+            "images_per_second": 0.35682671292321366,
+            "peak_allocated_mib": 1441.19287109375,
+            "peak_reserved_mib": 1610.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_020_ordinary",
+            "validation_loss": 0.016968116253614426,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.8142724633216858,
+                    0.6496825814247131,
+                    0.1141621544957161
+                ],
+                "std_rgb": [
+                    0.2084527164697647,
+                    0.1995217204093933,
+                    0.11313717067241669
+                ],
+                "per_image_mean_rgb_std": [
+                    0.09948088973760605,
+                    0.10168182849884033,
+                    0.039946362376213074
+                ],
+                "red_minus_green": 0.16458988189697266,
+                "green_minus_blue": 0.5355204343795776,
+                "red_minus_blue": 0.7001103162765503,
+                "mean_pixel_chroma": 0.7043049931526184,
+                "mean_rgb_channel_range": 0.7001103162765503,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.26709501693646115,
+            "original_generation_max_difference": 0.0,
+            "source": "Archived Epoch 25 evaluation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2032,
+            "reverse_noise_seed": 2035,
+            "generation_duration_seconds": 24.640746799996123,
+            "images_per_second": 0.36524867014182444,
+            "peak_allocated_mib": 1441.19287109375,
+            "peak_reserved_mib": 1610.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_020_ordinary",
+            "validation_loss": 0.016968116253614426,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.7663719654083252,
+                    0.6011554002761841,
+                    0.14974209666252136
+                ],
+                "std_rgb": [
+                    0.23004309833049774,
+                    0.249541774392128,
+                    0.14355723559856415
+                ],
+                "per_image_mean_rgb_std": [
+                    0.13184024393558502,
+                    0.184629887342453,
+                    0.05891155079007149
+                ],
+                "red_minus_green": 0.1652165651321411,
+                "green_minus_blue": 0.4514133036136627,
+                "red_minus_blue": 0.6166298389434814,
+                "mean_pixel_chroma": 0.6374447345733643,
+                "mean_rgb_channel_range": 0.6166298389434814,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.22309247652689615,
+            "source": "Archived Epoch 25 evaluation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2033,
+            "reverse_noise_seed": 2036,
+            "generation_duration_seconds": 24.69407619998674,
+            "images_per_second": 0.36445987803361657,
+            "peak_allocated_mib": 1441.19287109375,
+            "peak_reserved_mib": 1610.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_020_ordinary",
+            "validation_loss": 0.016968116253614426,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.7772489190101624,
+                    0.5923635959625244,
+                    0.14246255159378052
+                ],
+                "std_rgb": [
+                    0.24284587800502777,
+                    0.22919775545597076,
+                    0.14110922813415527
+                ],
+                "per_image_mean_rgb_std": [
+                    0.1255376935005188,
+                    0.1411975771188736,
+                    0.07436200231313705
+                ],
+                "red_minus_green": 0.18488532304763794,
+                "green_minus_blue": 0.4499010443687439,
+                "red_minus_blue": 0.6347863674163818,
+                "mean_pixel_chroma": 0.6374180316925049,
+                "mean_rgb_channel_range": 0.6347863674163818,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.2262140413125356,
+            "source": "Archived Epoch 25 evaluation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2030,
+            "reverse_noise_seed": 2031,
+            "generation_duration_seconds": 24.5881284000061,
+            "images_per_second": 0.3660302994024453,
+            "peak_allocated_mib": 1441.19287109375,
+            "peak_reserved_mib": 1610.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_025_ordinary",
+            "validation_loss": 0.0158497768715024,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.4831789433956146,
+                    0.578815758228302,
+                    0.17803449928760529
+                ],
+                "std_rgb": [
+                    0.29191872477531433,
+                    0.22319206595420837,
+                    0.1645975559949875
+                ],
+                "per_image_mean_rgb_std": [
+                    0.24089929461479187,
+                    0.1368664652109146,
+                    0.0976572185754776
+                ],
+                "red_minus_green": -0.09563681483268738,
+                "green_minus_blue": 0.4007812738418579,
+                "red_minus_blue": 0.30514442920684814,
+                "mean_pixel_chroma": 0.4499930143356323,
+                "mean_rgb_channel_range": 0.4007812738418579,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.12042082846164703,
+            "source": "Archived Epoch 25 evaluation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2032,
+            "reverse_noise_seed": 2035,
+            "generation_duration_seconds": 24.56048240000382,
+            "images_per_second": 0.36644231385286635,
+            "peak_allocated_mib": 1441.19287109375,
+            "peak_reserved_mib": 1610.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_025_ordinary",
+            "validation_loss": 0.0158497768715024,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.5464997887611389,
+                    0.5791575908660889,
+                    0.3139984607696533
+                ],
+                "std_rgb": [
+                    0.3011373281478882,
+                    0.2822389006614685,
+                    0.25282052159309387
+                ],
+                "per_image_mean_rgb_std": [
+                    0.24829882383346558,
+                    0.2226589322090149,
+                    0.19701479375362396
+                ],
+                "red_minus_green": -0.03265780210494995,
+                "green_minus_blue": 0.26515913009643555,
+                "red_minus_blue": 0.2325013279914856,
+                "mean_pixel_chroma": 0.3603368401527405,
+                "mean_rgb_channel_range": 0.26515913009643555,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.08771702647209167,
+            "source": "Archived Epoch 25 evaluation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2033,
+            "reverse_noise_seed": 2036,
+            "generation_duration_seconds": 24.647139100008644,
+            "images_per_second": 0.3651539419435842,
+            "peak_allocated_mib": 1441.19287109375,
+            "peak_reserved_mib": 1610.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_025_ordinary",
+            "validation_loss": 0.0158497768715024,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.5632094144821167,
+                    0.5506589412689209,
+                    0.23969657719135284
+                ],
+                "std_rgb": [
+                    0.3186723589897156,
+                    0.25947487354278564,
+                    0.225444495677948
+                ],
+                "per_image_mean_rgb_std": [
+                    0.2683833837509155,
+                    0.19205135107040405,
+                    0.17739640176296234
+                ],
+                "red_minus_green": 0.0125504732131958,
+                "green_minus_blue": 0.31096237897872925,
+                "red_minus_blue": 0.32351285219192505,
+                "mean_pixel_chroma": 0.3963187634944916,
+                "mean_rgb_channel_range": 0.32351285219192505,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.1085546463727951,
+            "source": "Archived Epoch 25 evaluation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2030,
+            "reverse_noise_seed": 2031,
+            "generation_duration_seconds": 24.553662000020267,
+            "images_per_second": 0.36654410246392455,
+            "peak_allocated_mib": 1441.19287109375,
+            "peak_reserved_mib": 1610.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_025_ema",
+            "validation_loss": 0.01568156972527504,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.5702725648880005,
+                    0.5249669551849365,
+                    0.29092898964881897
+                ],
+                "std_rgb": [
+                    0.2753607928752899,
+                    0.2281477451324463,
+                    0.2567726969718933
+                ],
+                "per_image_mean_rgb_std": [
+                    0.21686528623104095,
+                    0.1544048935174942,
+                    0.20155204832553864
+                ],
+                "red_minus_green": 0.045305609703063965,
+                "green_minus_blue": 0.23403796553611755,
+                "red_minus_blue": 0.2793435752391815,
+                "mean_pixel_chroma": 0.34185513854026794,
+                "mean_rgb_channel_range": 0.2793435752391815,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.08526756366093953,
+            "source": "Archived Epoch 25 evaluation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2032,
+            "reverse_noise_seed": 2035,
+            "generation_duration_seconds": 24.570330599992303,
+            "images_per_second": 0.3662954376365949,
+            "peak_allocated_mib": 1441.19287109375,
+            "peak_reserved_mib": 1610.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_025_ema",
+            "validation_loss": 0.01568156972527504,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.6288695931434631,
+                    0.5632179379463196,
+                    0.4748336374759674
+                ],
+                "std_rgb": [
+                    0.2812292277812958,
+                    0.2957425117492676,
+                    0.31331950426101685
+                ],
+                "per_image_mean_rgb_std": [
+                    0.22769707441329956,
+                    0.24312131106853485,
+                    0.2616718113422394
+                ],
+                "red_minus_green": 0.06565165519714355,
+                "green_minus_blue": 0.08838430047035217,
+                "red_minus_blue": 0.15403595566749573,
+                "mean_pixel_chroma": 0.2712908089160919,
+                "mean_rgb_channel_range": 0.15403595566749573,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.104396919409434,
+            "source": "Archived Epoch 25 evaluation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2033,
+            "reverse_noise_seed": 2036,
+            "generation_duration_seconds": 24.5354335999873,
+            "images_per_second": 0.3668164234115944,
+            "peak_allocated_mib": 1441.19287109375,
+            "peak_reserved_mib": 1610.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_025_ema",
+            "validation_loss": 0.01568156972527504,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.6091049313545227,
+                    0.4947696924209595,
+                    0.3513355255126953
+                ],
+                "std_rgb": [
+                    0.3243292570114136,
+                    0.27179381251335144,
+                    0.26342952251434326
+                ],
+                "per_image_mean_rgb_std": [
+                    0.2819036543369293,
+                    0.21355393528938293,
+                    0.20534202456474304
+                ],
+                "red_minus_green": 0.11433523893356323,
+                "green_minus_blue": 0.14343416690826416,
+                "red_minus_blue": 0.2577694058418274,
+                "mean_pixel_chroma": 0.33380597829818726,
+                "mean_rgb_channel_range": 0.2577694058418274,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.06801041960716248,
+            "source": "Archived Epoch 25 evaluation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2030,
+            "reverse_noise_seed": 2031,
+            "generation_duration_seconds": 24.83980089999386,
+            "images_per_second": 0.36232174469652145,
+            "peak_allocated_mib": 1198.34130859375,
+            "peak_reserved_mib": 1374.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_030_ordinary",
+            "validation_loss": 0.015639471560716628,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.3811604082584381,
+                    0.36606860160827637,
+                    0.45072925090789795
+                ],
+                "std_rgb": [
+                    0.28414493799209595,
+                    0.2147902399301529,
+                    0.3308752179145813
+                ],
+                "per_image_mean_rgb_std": [
+                    0.2396913319826126,
+                    0.13803713023662567,
+                    0.28047114610671997
+                ],
+                "red_minus_green": 0.015091806650161743,
+                "green_minus_blue": -0.08466064929962158,
+                "red_minus_blue": -0.06956884264945984,
+                "mean_pixel_chroma": 0.30583807826042175,
+                "mean_rgb_channel_range": 0.08466064929962158,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.08400269349416097,
+            "source": "New Epoch 30 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2032,
+            "reverse_noise_seed": 2035,
+            "generation_duration_seconds": 24.422643800004153,
+            "images_per_second": 0.36851047223636246,
+            "peak_allocated_mib": 1198.34130859375,
+            "peak_reserved_mib": 1374.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_030_ordinary",
+            "validation_loss": 0.015639471560716628,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.46029287576675415,
+                    0.45086008310317993,
+                    0.6557855010032654
+                ],
+                "std_rgb": [
+                    0.2736290395259857,
+                    0.24387314915657043,
+                    0.2598142921924591
+                ],
+                "per_image_mean_rgb_std": [
+                    0.2255602926015854,
+                    0.1780361533164978,
+                    0.18236583471298218
+                ],
+                "red_minus_green": 0.009432792663574219,
+                "green_minus_blue": -0.20492541790008545,
+                "red_minus_blue": -0.19549262523651123,
+                "mean_pixel_chroma": 0.35138046741485596,
+                "mean_rgb_channel_range": 0.20492541790008545,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.09771346052487691,
+            "source": "New Epoch 30 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2033,
+            "reverse_noise_seed": 2036,
+            "generation_duration_seconds": 24.34982659999514,
+            "images_per_second": 0.36961248832884075,
+            "peak_allocated_mib": 1198.34130859375,
+            "peak_reserved_mib": 1374.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_030_ordinary",
+            "validation_loss": 0.015639471560716628,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.48397213220596313,
+                    0.3901578187942505,
+                    0.5556967258453369
+                ],
+                "std_rgb": [
+                    0.3007233738899231,
+                    0.23313625156879425,
+                    0.2697189450263977
+                ],
+                "per_image_mean_rgb_std": [
+                    0.25508618354797363,
+                    0.16851893067359924,
+                    0.19996681809425354
+                ],
+                "red_minus_green": 0.09381431341171265,
+                "green_minus_blue": -0.16553890705108643,
+                "red_minus_blue": -0.07172459363937378,
+                "mean_pixel_chroma": 0.35936450958251953,
+                "mean_rgb_channel_range": 0.16553890705108643,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.07669153809547424,
+            "source": "New Epoch 30 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2030,
+            "reverse_noise_seed": 2031,
+            "generation_duration_seconds": 24.54080069999327,
+            "images_per_second": 0.3667362002578208,
+            "peak_allocated_mib": 1198.34130859375,
+            "peak_reserved_mib": 1374.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_030_ema",
+            "validation_loss": 0.015385853260755538,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.48890528082847595,
+                    0.49341338872909546,
+                    0.35610300302505493
+                ],
+                "std_rgb": [
+                    0.28728950023651123,
+                    0.23444874584674835,
+                    0.30614545941352844
+                ],
+                "per_image_mean_rgb_std": [
+                    0.233467236161232,
+                    0.1635473519563675,
+                    0.25520217418670654
+                ],
+                "red_minus_green": -0.004508107900619507,
+                "green_minus_blue": 0.13731038570404053,
+                "red_minus_blue": 0.13280227780342102,
+                "mean_pixel_chroma": 0.3127564489841461,
+                "mean_rgb_channel_range": 0.13731038570404053,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.030688424905141194,
+            "source": "New Epoch 30 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2032,
+            "reverse_noise_seed": 2035,
+            "generation_duration_seconds": 24.4372422999877,
+            "images_per_second": 0.36829032873339107,
+            "peak_allocated_mib": 1198.34130859375,
+            "peak_reserved_mib": 1374.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_030_ema",
+            "validation_loss": 0.015385853260755538,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.5784372687339783,
+                    0.5553497076034546,
+                    0.5464422702789307
+                ],
+                "std_rgb": [
+                    0.2943279445171356,
+                    0.2969074249267578,
+                    0.32099294662475586
+                ],
+                "per_image_mean_rgb_std": [
+                    0.2462318390607834,
+                    0.24454404413700104,
+                    0.2670272886753082
+                ],
+                "red_minus_green": 0.02308756113052368,
+                "green_minus_blue": 0.008907437324523926,
+                "red_minus_blue": 0.03199499845504761,
+                "mean_pixel_chroma": 0.2429330050945282,
+                "mean_rgb_channel_range": 0.03199499845504761,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.10883294542630513,
+            "source": "New Epoch 30 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2033,
+            "reverse_noise_seed": 2036,
+            "generation_duration_seconds": 24.903471500001615,
+            "images_per_second": 0.3613953982278903,
+            "peak_allocated_mib": 1198.34130859375,
+            "peak_reserved_mib": 1374.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_030_ema",
+            "validation_loss": 0.015385853260755538,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.5728104710578918,
+                    0.486627459526062,
+                    0.433276504278183
+                ],
+                "std_rgb": [
+                    0.32582852244377136,
+                    0.2694467008113861,
+                    0.27604445815086365
+                ],
+                "per_image_mean_rgb_std": [
+                    0.28478240966796875,
+                    0.21268482506275177,
+                    0.21375319361686707
+                ],
+                "red_minus_green": 0.08618301153182983,
+                "green_minus_blue": 0.05335095524787903,
+                "red_minus_blue": 0.13953396677970886,
+                "mean_pixel_chroma": 0.3048635721206665,
+                "mean_rgb_channel_range": 0.13953396677970886,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.04632800817489624,
+            "source": "New Epoch 30 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2030,
+            "reverse_noise_seed": 2031,
+            "generation_duration_seconds": 25.272315600013826,
+            "images_per_second": 0.35612090884125697,
+            "peak_allocated_mib": 1195.84130859375,
+            "peak_reserved_mib": 1388.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_035_ordinary",
+            "validation_loss": 0.01554258056730032,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.3159596025943756,
+                    0.5373690128326416,
+                    0.5235012769699097
+                ],
+                "std_rgb": [
+                    0.24353712797164917,
+                    0.21508903801441193,
+                    0.3208807110786438
+                ],
+                "per_image_mean_rgb_std": [
+                    0.19146953523159027,
+                    0.14912816882133484,
+                    0.276469886302948
+                ],
+                "red_minus_green": -0.221409410238266,
+                "green_minus_blue": 0.013867735862731934,
+                "red_minus_blue": -0.20754167437553406,
+                "mean_pixel_chroma": 0.37329861521720886,
+                "mean_rgb_channel_range": 0.221409410238266,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.12778276205062866,
+            "source": "Epoch 35 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2032,
+            "reverse_noise_seed": 2035,
+            "generation_duration_seconds": 25.31311160000041,
+            "images_per_second": 0.3555469648385643,
+            "peak_allocated_mib": 1195.84130859375,
+            "peak_reserved_mib": 1388.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_035_ordinary",
+            "validation_loss": 0.01554258056730032,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.32142695784568787,
+                    0.565637469291687,
+                    0.7127639055252075
+                ],
+                "std_rgb": [
+                    0.2218756377696991,
+                    0.24803496897220612,
+                    0.2199018895626068
+                ],
+                "per_image_mean_rgb_std": [
+                    0.15633246302604675,
+                    0.19837594032287598,
+                    0.16155529022216797
+                ],
+                "red_minus_green": -0.24421051144599915,
+                "green_minus_blue": -0.1471264362335205,
+                "red_minus_blue": -0.39133694767951965,
+                "mean_pixel_chroma": 0.41584154963493347,
+                "mean_rgb_channel_range": 0.39133694767951965,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.198470671971639,
+            "source": "Epoch 35 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2033,
+            "reverse_noise_seed": 2036,
+            "generation_duration_seconds": 24.621825100010028,
+            "images_per_second": 0.3655293611843719,
+            "peak_allocated_mib": 1195.84130859375,
+            "peak_reserved_mib": 1388.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_035_ordinary",
+            "validation_loss": 0.01554258056730032,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.36083370447158813,
+                    0.5252243876457214,
+                    0.6272812485694885
+                ],
+                "std_rgb": [
+                    0.251213014125824,
+                    0.21720671653747559,
+                    0.23473219573497772
+                ],
+                "per_image_mean_rgb_std": [
+                    0.19175618886947632,
+                    0.15202471613883972,
+                    0.17345744371414185
+                ],
+                "red_minus_green": -0.1643906831741333,
+                "green_minus_blue": -0.10205686092376709,
+                "red_minus_blue": -0.2664475440979004,
+                "mean_pixel_chroma": 0.3837953507900238,
+                "mean_rgb_channel_range": 0.2664475440979004,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.14336984356244406,
+            "source": "Epoch 35 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2030,
+            "reverse_noise_seed": 2031,
+            "generation_duration_seconds": 24.592694799997844,
+            "images_per_second": 0.3659623344734384,
+            "peak_allocated_mib": 1195.84130859375,
+            "peak_reserved_mib": 1388.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_035_ema",
+            "validation_loss": 0.015193004533648491,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.4751151502132416,
+                    0.4824993908405304,
+                    0.36477696895599365
+                ],
+                "std_rgb": [
+                    0.2908763587474823,
+                    0.23422230780124664,
+                    0.31138867139816284
+                ],
+                "per_image_mean_rgb_std": [
+                    0.23941616714000702,
+                    0.1660170555114746,
+                    0.2629876732826233
+                ],
+                "red_minus_green": -0.007384240627288818,
+                "green_minus_blue": 0.11772242188453674,
+                "red_minus_blue": 0.11033818125724792,
+                "mean_pixel_chroma": 0.31240203976631165,
+                "mean_rgb_channel_range": 0.11772242188453674,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.02875581383705139,
+            "source": "Epoch 35 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2032,
+            "reverse_noise_seed": 2035,
+            "generation_duration_seconds": 24.614742799982196,
+            "images_per_second": 0.36563453346368135,
+            "peak_allocated_mib": 1195.84130859375,
+            "peak_reserved_mib": 1388.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_035_ema",
+            "validation_loss": 0.015193004533648491,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.5740500688552856,
+                    0.553442656993866,
+                    0.5570207238197327
+                ],
+                "std_rgb": [
+                    0.2956984341144562,
+                    0.29559847712516785,
+                    0.3189806640148163
+                ],
+                "per_image_mean_rgb_std": [
+                    0.25073865056037903,
+                    0.2452509105205536,
+                    0.2665734589099884
+                ],
+                "red_minus_green": 0.020607411861419678,
+                "green_minus_blue": -0.0035780668258666992,
+                "red_minus_blue": 0.01702934503555298,
+                "mean_pixel_chroma": 0.2417779564857483,
+                "mean_rgb_channel_range": 0.020607411861419678,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.11026101311047871,
+            "source": "Epoch 35 generation"
+        },
+        {
+            "number_of_images": 9,
+            "inference_timesteps": 1000,
+            "initial_noise_seed": 2033,
+            "reverse_noise_seed": 2036,
+            "generation_duration_seconds": 24.657741999981226,
+            "images_per_second": 0.3649969246984112,
+            "peak_allocated_mib": 1195.84130859375,
+            "peak_reserved_mib": 1388.0,
+            "minimum_pixel_value": -1.0,
+            "maximum_pixel_value": 1.0,
+            "numerical_verification": "PASS",
+            "candidate": "epoch_035_ema",
+            "validation_loss": 0.015193004533648491,
+            "color_statistics": {
+                "number_of_images": 9,
+                "mean_rgb": [
+                    0.5667412877082825,
+                    0.483810693025589,
+                    0.44373080134391785
+                ],
+                "std_rgb": [
+                    0.3271371126174927,
+                    0.2704041004180908,
+                    0.2747684419155121
+                ],
+                "per_image_mean_rgb_std": [
+                    0.2885017395019531,
+                    0.2158931940793991,
+                    0.21461746096611023
+                ],
+                "red_minus_green": 0.08293059468269348,
+                "green_minus_blue": 0.04007989168167114,
+                "red_minus_blue": 0.12301048636436462,
+                "mean_pixel_chroma": 0.30480828881263733,
+                "mean_rgb_channel_range": 0.12301048636436462,
+                "raw_out_of_range_fraction": 0.0
+            },
+            "rgb_mean_difference_mae": 0.04685079058011373,
+            "source": "Epoch 35 generation"
+        }
+    ],
+    "noise_bias_results": [
+        {
+            "timestep": 0,
+            "images_processed": 128,
+            "overall_mse": 0.38888384195467535,
+            "channel_mse": [
+                0.39503967525605793,
+                0.3493371180224609,
+                0.4222747325855073
+            ],
+            "channel_signed_bias": [
+                -0.004953279977850666,
+                -0.008107484272991572,
+                0.018058165219565714
+            ],
+            "spatial_mean_error_rmse": [
+                0.017633957301063437,
+                0.02130601619530731,
+                0.02509155432837891
+            ],
+            "alpha_bar": 0.9990000128746033,
+            "x0_error_amplification": 0.0316383959866807,
+            "estimated_unclipped_x0_bias": [
+                0.0001567138333721364,
+                0.0002565077978846935,
+                -0.0005713313820095249
+            ],
+            "candidate": "epoch_020_ordinary"
+        },
+        {
+            "timestep": 50,
+            "images_processed": 128,
+            "overall_mse": 0.07386496373728894,
+            "channel_mse": [
+                0.07332593989112611,
+                0.06757418786188854,
+                0.08069476345885217
+            ],
+            "channel_signed_bias": [
+                -0.01143674411348966,
+                -0.0029573004211798093,
+                0.02185157101292834
+            ],
+            "spatial_mean_error_rmse": [
+                0.019340918223640962,
+                0.016588946626163777,
+                0.027079854103940613
+            ],
+            "alpha_bar": 0.9274589419364929,
+            "x0_error_amplification": 0.27966917193169466,
+            "estimated_unclipped_x0_bias": [
+                0.003198504755814337,
+                0.0008270657599446091,
+                -0.006111210770592291
+            ],
+            "candidate": "epoch_020_ordinary"
+        },
+        {
+            "timestep": 100,
+            "images_processed": 128,
+            "overall_mse": 0.04585231751036639,
+            "channel_mse": [
+                0.04548225437341712,
+                0.042103412263049866,
+                0.049971285894632185
+            ],
+            "channel_signed_bias": [
+                -0.01176137264880417,
+                -0.0038607595080892843,
+                0.02169552598530844
+            ],
+            "spatial_mean_error_rmse": [
+                0.019361835868100995,
+                0.016392597722073157,
+                0.02684560635972767
+            ],
+            "alpha_bar": 0.8209819793701172,
+            "x0_error_amplification": 0.46696202456905217,
+            "estimated_unclipped_x0_bias": [
+                0.005492114383796671,
+                0.0018028280762715902,
+                -0.01013098673819011
+            ],
+            "candidate": "epoch_020_ordinary"
+        },
+        {
+            "timestep": 250,
+            "images_processed": 128,
+            "overall_mse": 0.0185833600259115,
+            "channel_mse": [
+                0.018514945433383827,
+                0.01714439657302297,
+                0.020090738071327698
+            ],
+            "channel_signed_bias": [
+                -0.012161236277127174,
+                -0.005088037977871107,
+                0.021901405882475355
+            ],
+            "spatial_mean_error_rmse": [
+                0.019299776462124784,
+                0.01624196123093943,
+                0.026822837228616066
+            ],
+            "alpha_bar": 0.42767295241355896,
+            "x0_error_amplification": 1.156821210727229,
+            "estimated_unclipped_x0_bias": [
+                0.014068376074046159,
+                0.005885950253786977,
+                -0.025336010869593598
+            ],
+            "candidate": "epoch_020_ordinary"
+        },
+        {
+            "timestep": 500,
+            "images_processed": 128,
+            "overall_mse": 0.0049233436828542525,
+            "channel_mse": [
+                0.004906462648859084,
+                0.004407574893371055,
+                0.005455993506332617
+            ],
+            "channel_signed_bias": [
+                -0.0127964945115282,
+                -0.004687372896630931,
+                0.021570560782388393
+            ],
+            "spatial_mean_error_rmse": [
+                0.01942572606523988,
+                0.015920779638359542,
+                0.026336022023821085
+            ],
+            "alpha_bar": 0.05538883060216904,
+            "x0_error_amplification": 4.129670868991975,
+            "estimated_unclipped_x0_bias": [
+                0.05284531060947371,
+                0.01935730730331929,
+                -0.08907931649085009
+            ],
+            "candidate": "epoch_020_ordinary"
+        },
+        {
+            "timestep": 750,
+            "images_processed": 128,
+            "overall_mse": 0.0013859025923939764,
+            "channel_mse": [
+                0.0013727383363310662,
+                0.0011100891248179952,
+                0.0016748803160328673
+            ],
+            "channel_signed_bias": [
+                -0.01281183489751797,
+                -0.0060766958270914995,
+                0.021847891702725275
+            ],
+            "spatial_mean_error_rmse": [
+                0.01928202223522567,
+                0.016371606109416494,
+                0.02649970855663665
+            ],
+            "alpha_bar": 0.002157752402126789,
+            "x0_error_amplification": 21.50453912520116,
+            "estimated_unclipped_x0_bias": [
+                0.2755126048192928,
+                0.13067654316563576,
+                -0.46982884192441343
+            ],
+            "candidate": "epoch_020_ordinary"
+        },
+        {
+            "timestep": 900,
+            "images_processed": 128,
+            "overall_mse": 0.0010224313747593343,
+            "channel_mse": [
+                0.0010508752364617358,
+                0.0007687948307616315,
+                0.0012476240570546359
+            ],
+            "channel_signed_bias": [
+                -0.01345049680396418,
+                -0.006220672206870753,
+                0.02152504869207683
+            ],
+            "spatial_mean_error_rmse": [
+                0.019701600849069172,
+                0.016451385794218405,
+                0.026235321752989035
+            ],
+            "alpha_bar": 0.0001725326874293387,
+            "x0_error_amplification": 76.12491806926614,
+            "estimated_unclipped_x0_bias": [
+                1.0239179671926992,
+                0.4735481620837971,
+                -1.6385925681213132
+            ],
+            "candidate": "epoch_020_ordinary"
+        },
+        {
+            "timestep": 999,
+            "images_processed": 128,
+            "overall_mse": 0.0009553684764184912,
+            "channel_mse": [
+                0.0009623360301003721,
+                0.0007128986480737933,
+                0.001190870751081308
+            ],
+            "channel_signed_bias": [
+                -0.013418446960929087,
+                -0.0065170532612921495,
+                0.021616250293775008
+            ],
+            "spatial_mean_error_rmse": [
+                0.019672676162363047,
+                0.016560387413028677,
+                0.026318341251300868
+            ],
+            "alpha_bar": 2.5651521355030127e-05,
+            "x0_error_amplification": 197.44123822268546,
+            "estimated_unclipped_x0_bias": [
+                2.6493547829912694,
+                1.2867350654727125,
+                -4.267939223734426
+            ],
+            "candidate": "epoch_020_ordinary"
+        },
+        {
+            "timestep": 0,
+            "images_processed": 128,
+            "overall_mse": 0.3762602709555574,
+            "channel_mse": [
+                0.3792976890175119,
+                0.3414223136753416,
+                0.4080608101738188
+            ],
+            "channel_signed_bias": [
+                -0.0075285010621293225,
+                -0.004736100576492985,
+                0.01947735357835112
+            ],
+            "spatial_mean_error_rmse": [
+                0.019155007026014616,
+                0.020037622388303537,
+                0.025588122657122764
+            ],
+            "alpha_bar": 0.9990000128746033,
+            "x0_error_amplification": 0.0316383959866807,
+            "estimated_unclipped_x0_bias": [
+                0.00023818969778979375,
+                0.00014984262547183182,
+                -0.0006162322252844651
+            ],
+            "candidate": "epoch_025_ordinary"
+        },
+        {
+            "timestep": 50,
+            "images_processed": 128,
+            "overall_mse": 0.07059146181700231,
+            "channel_mse": [
+                0.07007023731823646,
+                0.06523123986937368,
+                0.07647290826339675
+            ],
+            "channel_signed_bias": [
+                -0.0030433347719824866,
+                -0.0019079545815492427,
+                0.012552790573247485
+            ],
+            "spatial_mean_error_rmse": [
+                0.015734246047238356,
+                0.016407558666489276,
+                0.020229797855327986
+            ],
+            "alpha_bar": 0.9274589419364929,
+            "x0_error_amplification": 0.27966917193169466,
+            "estimated_unclipped_x0_bias": [
+                0.0008511269155912748,
+                0.0005335960779051597,
+                -0.0035106285450521068
+            ],
+            "candidate": "epoch_025_ordinary"
+        },
+        {
+            "timestep": 100,
+            "images_processed": 128,
+            "overall_mse": 0.04353712876728549,
+            "channel_mse": [
+                0.043332483468333634,
+                0.04050617357468806,
+                0.0467727292588348
+            ],
+            "channel_signed_bias": [
+                -0.0010482553518088578,
+                -0.003586088479978322,
+                0.011980216387812603
+            ],
+            "spatial_mean_error_rmse": [
+                0.015282984872856262,
+                0.016279852851497925,
+                0.019739337647897384
+            ],
+            "alpha_bar": 0.8209819793701172,
+            "x0_error_amplification": 0.46696202456905217,
+            "estimated_unclipped_x0_bias": [
+                0.0004894954413460083,
+                0.0016745671368944323,
+                -0.005594306099228311
+            ],
+            "candidate": "epoch_025_ordinary"
+        },
+        {
+            "timestep": 250,
+            "images_processed": 128,
+            "overall_mse": 0.01737484919415237,
+            "channel_mse": [
+                0.017395234534320028,
+                0.016323649105187143,
+                0.018405663942949926
+            ],
+            "channel_signed_bias": [
+                0.0009472971165925548,
+                -0.005781693231438234,
+                0.011790983808455668
+            ],
+            "spatial_mean_error_rmse": [
+                0.014918548909028287,
+                0.01634026094957178,
+                0.019361096104700083
+            ],
+            "alpha_bar": 0.42767295241355896,
+            "x0_error_amplification": 1.156821210727229,
+            "estimated_unclipped_x0_bias": [
+                -0.0010958533973350123,
+                0.006688385364045804,
+                -0.013640060164962841
+            ],
+            "candidate": "epoch_025_ordinary"
+        },
+        {
+            "timestep": 500,
+            "images_processed": 128,
+            "overall_mse": 0.004365984520087242,
+            "channel_mse": [
+                0.004305462699536068,
+                0.004104743851132374,
+                0.004687747009593285
+            ],
+            "channel_signed_bias": [
+                0.0017527495519154002,
+                -0.005765418984958415,
+                0.011391369401211382
+            ],
+            "spatial_mean_error_rmse": [
+                0.01464041597850158,
+                0.01611814502279042,
+                0.01884327877965303
+            ],
+            "alpha_bar": 0.05538883060216904,
+            "x0_error_amplification": 4.129670868991975,
+            "estimated_unclipped_x0_bias": [
+                -0.007238278765183766,
+                0.023809282829716047,
+                -0.0470426063741092
+            ],
+            "candidate": "epoch_025_ordinary"
+        },
+        {
+            "timestep": 750,
+            "images_processed": 128,
+            "overall_mse": 0.0009051882525643633,
+            "channel_mse": [
+                0.0008071960154526988,
+                0.0008717024012922019,
+                0.0010366663409481893
+            ],
+            "channel_signed_bias": [
+                0.0012798944706831211,
+                -0.006911433047788185,
+                0.012412175597236008
+            ],
+            "spatial_mean_error_rmse": [
+                0.014396485011867155,
+                0.01656808599700048,
+                0.01936493760658275
+            ],
+            "alpha_bar": 0.002157752402126789,
+            "x0_error_amplification": 21.50453912520116,
+            "estimated_unclipped_x0_bias": [
+                -0.027523540720933805,
+                0.1486271823873693,
+                -0.2669181157596288
+            ],
+            "candidate": "epoch_025_ordinary"
+        },
+        {
+            "timestep": 900,
+            "images_processed": 128,
+            "overall_mse": 0.0006054062988571042,
+            "channel_mse": [
+                0.000511823946411805,
+                0.0005886908392045146,
+                0.0007157041109549929
+            ],
+            "channel_signed_bias": [
+                0.0008074529603602637,
+                -0.006844033853389768,
+                0.01233380528030359
+            ],
+            "spatial_mean_error_rmse": [
+                0.014359049274006585,
+                0.01658549512501167,
+                0.019331504771331623
+            ],
+            "alpha_bar": 0.0001725326874293387,
+            "x0_error_amplification": 76.12491806926614,
+            "estimated_unclipped_x0_bias": [
+                -0.06146729045221148,
+                0.52100151635258,
+                -0.9389099164453929
+            ],
+            "candidate": "epoch_025_ordinary"
+        },
+        {
+            "timestep": 999,
+            "images_processed": 128,
+            "overall_mse": 0.0006114022722865387,
+            "channel_mse": [
+                0.000531273331865894,
+                0.0006006876674806617,
+                0.0007022458175130604
+            ],
+            "channel_signed_bias": [
+                0.0008913703729653832,
+                -0.00737803490812744,
+                0.012217719982754893
+            ],
+            "spatial_mean_error_rmse": [
+                0.014353194342246346,
+                0.016805789272578895,
+                0.01925817314012276
+            ],
+            "alpha_bar": 2.5651521355030127e-05,
+            "x0_error_amplification": 197.44123822268546,
+            "estimated_unclipped_x0_bias": [
+                -0.1759932701533022,
+                1.456728347910879,
+                -2.4122817616531735
+            ],
+            "candidate": "epoch_025_ordinary"
+        },
+        {
+            "timestep": 0,
+            "images_processed": 128,
+            "overall_mse": 0.3722152039091058,
+            "channel_mse": [
+                0.3763968978066792,
+                0.3347927625492914,
+                0.40545595137134666
+            ],
+            "channel_signed_bias": [
+                -0.0031756923903709655,
+                5.6745398334001607e-05,
+                0.001994161768161695
+            ],
+            "spatial_mean_error_rmse": [
+                0.017196732142618864,
+                0.019089983508542307,
+                0.017112633671811733
+            ],
+            "alpha_bar": 0.9990000128746033,
+            "x0_error_amplification": 0.0316383959866807,
+            "estimated_unclipped_x0_bias": [
+                0.0001004738133784452,
+                -1.7953333829130742e-06,
+                -6.309207968259907e-05
+            ],
+            "candidate": "epoch_025_ema"
+        },
+        {
+            "timestep": 50,
+            "images_processed": 128,
+            "overall_mse": 0.0698203386573854,
+            "channel_mse": [
+                0.06918272690535193,
+                0.06445436582156956,
+                0.07582392324523472
+            ],
+            "channel_signed_bias": [
+                -0.0024349617668744106,
+                0.0010375026437221546,
+                0.005010713331476513
+            ],
+            "spatial_mean_error_rmse": [
+                0.015632744375796776,
+                0.016266466538363264,
+                0.016687816140710666
+            ],
+            "alpha_bar": 0.9274589419364929,
+            "x0_error_amplification": 0.27966917193169466,
+            "estimated_unclipped_x0_bias": [
+                0.0006809837410271025,
+                -0.000290157505246719,
+                -0.0014013420482011393
+            ],
+            "candidate": "epoch_025_ema"
+        },
+        {
+            "timestep": 100,
+            "images_processed": 128,
+            "overall_mse": 0.04298839415169627,
+            "channel_mse": [
+                0.04263791476903004,
+                0.039995801053152286,
+                0.04633146663290651
+            ],
+            "channel_signed_bias": [
+                -0.002459013407081212,
+                9.50285751758484e-05,
+                0.005127741917036244
+            ],
+            "spatial_mean_error_rmse": [
+                0.015467886587505544,
+                0.0158535258153448,
+                0.016559319757975664
+            ],
+            "alpha_bar": 0.8209819793701172,
+            "x0_error_amplification": 0.46696202456905217,
+            "estimated_unclipped_x0_bias": [
+                0.0011482658790130855,
+                -4.437473585602654e-05,
+                -0.0023944607470468373
+            ],
+            "candidate": "epoch_025_ema"
+        },
+        {
+            "timestep": 250,
+            "images_processed": 128,
+            "overall_mse": 0.017074209121609972,
+            "channel_mse": [
+                0.01704701174236449,
+                0.01606670830351283,
+                0.0181089073189526
+            ],
+            "channel_signed_bias": [
+                -0.0023692850206580296,
+                -0.0008454892583633633,
+                0.005811596385871087
+            ],
+            "spatial_mean_error_rmse": [
+                0.01509764065889083,
+                0.015338879411658393,
+                0.01647038595986028
+            ],
+            "alpha_bar": 0.42767295241355896,
+            "x0_error_amplification": 1.156821210727229,
+            "estimated_unclipped_x0_bias": [
+                0.0027408391661555096,
+                0.0009780799075167729,
+                -0.00672297796736138
+            ],
+            "candidate": "epoch_025_ema"
+        },
+        {
+            "timestep": 500,
+            "images_processed": 128,
+            "overall_mse": 0.00425197966839529,
+            "channel_mse": [
+                0.004228233199749079,
+                0.004011519052791922,
+                0.004516186752644868
+            ],
+            "channel_signed_bias": [
+                -0.002337573522776526,
+                -8.976443288788438e-05,
+                0.005355993729588171
+            ],
+            "spatial_mean_error_rmse": [
+                0.014742900247598178,
+                0.015112675858013293,
+                0.01597777019865873
+            ],
+            "alpha_bar": 0.05538883060216904,
+            "x0_error_amplification": 4.129670868991975,
+            "estimated_unclipped_x0_bias": [
+                0.009653409281137169,
+                0.0003706975635686813,
+                -0.022118491279583954
+            ],
+            "candidate": "epoch_025_ema"
+        },
+        {
+            "timestep": 750,
+            "images_processed": 128,
+            "overall_mse": 0.0008309515658106974,
+            "channel_mse": [
+                0.0008025868021282281,
+                0.0008038942102328261,
+                0.0008863736850710377
+            ],
+            "channel_signed_bias": [
+                -0.0023116989726802983,
+                -0.0008169222771112206,
+                0.00594537566925929
+            ],
+            "spatial_mean_error_rmse": [
+                0.01453788069440211,
+                0.015134615152106628,
+                0.01605571268200314
+            ],
+            "alpha_bar": 0.002157752402126789,
+            "x0_error_amplification": 21.50453912520116,
+            "estimated_unclipped_x0_bias": [
+                0.0497120210036908,
+                0.017567537070386666,
+                -0.12785256369360543
+            ],
+            "candidate": "epoch_025_ema"
+        },
+        {
+            "timestep": 900,
+            "images_processed": 128,
+            "overall_mse": 0.0005275204534917581,
+            "channel_mse": [
+                0.0005104701085346091,
+                0.0005160331314029305,
+                0.0005560581205377345
+            ],
+            "channel_signed_bias": [
+                -0.0028694066201492424,
+                -0.0009129302861055066,
+                0.0056642410267415955
+            ],
+            "spatial_mean_error_rmse": [
+                0.014622780944592266,
+                0.015161828313890622,
+                0.01596078562332737
+            ],
+            "alpha_bar": 0.0001725326874293387,
+            "x0_error_amplification": 76.12491806926614,
+            "estimated_unclipped_x0_bias": [
+                0.21843334386627095,
+                0.06949674323273339,
+                -0.4311898840852799
+            ],
+            "candidate": "epoch_025_ema"
+        },
+        {
+            "timestep": 999,
+            "images_processed": 128,
+            "overall_mse": 0.0005201422466560103,
+            "channel_mse": [
+                0.0005029175987819449,
+                0.0005085462724032714,
+                0.0005489628687828148
+            ],
+            "channel_signed_bias": [
+                -0.002728543754206933,
+                -0.0012848067606654467,
+                0.005673123605732439
+            ],
+            "spatial_mean_error_rmse": [
+                0.014585407354717255,
+                0.015186151378728634,
+                0.015972393669875934
+            ],
+            "alpha_bar": 2.5651521355030127e-05,
+            "x0_error_amplification": 197.44123822268546,
+            "estimated_unclipped_x0_bias": [
+                0.5387270573753916,
+                0.2536738377026633,
+                -1.1201085493061587
+            ],
+            "candidate": "epoch_025_ema"
+        },
+        {
+            "timestep": 0,
+            "images_processed": 128,
+            "overall_mse": 0.36715191313012213,
+            "channel_mse": [
+                0.3705716697523929,
+                0.330640476648927,
+                0.4002435929890465
+            ],
+            "channel_signed_bias": [
+                -0.007802440179374093,
+                0.009433709141531077,
+                -0.01196765435604541
+            ],
+            "spatial_mean_error_rmse": [
+                0.018439117122540063,
+                0.02129611502286688,
+                0.02058681471039089
+            ],
+            "alpha_bar": 0.9990000128746033,
+            "x0_error_amplification": 0.0316383959866807,
+            "estimated_unclipped_x0_bias": [
+                0.0002468566920574256,
+                -0.00029846742544292987,
+                0.0003786373875482889
+            ],
+            "candidate": "epoch_030_ordinary"
+        },
+        {
+            "timestep": 50,
+            "images_processed": 128,
+            "overall_mse": 0.06957900743786627,
+            "channel_mse": [
+                0.06889738989348856,
+                0.06432156196391643,
+                0.0755180704561938
+            ],
+            "channel_signed_bias": [
+                0.00018796425549683082,
+                0.009783595567868897,
+                -0.009139968938459808
+            ],
+            "spatial_mean_error_rmse": [
+                0.01535712757167088,
+                0.01902075233636959,
+                0.01830403144521939
+            ],
+            "alpha_bar": 0.9274589419364929,
+            "x0_error_amplification": 0.27966917193169466,
+            "estimated_unclipped_x0_bias": [
+                -5.256780768755616e-05,
+                -0.0027361700709804923,
+                0.002556167544500465
+            ],
+            "candidate": "epoch_030_ordinary"
+        },
+        {
+            "timestep": 100,
+            "images_processed": 128,
+            "overall_mse": 0.04291329014984624,
+            "channel_mse": [
+                0.04246848945297206,
+                0.03997467570971968,
+                0.046296705286846984
+            ],
+            "channel_signed_bias": [
+                0.00031829850109149627,
+                0.008580942374158462,
+                -0.0077281345962355585
+            ],
+            "spatial_mean_error_rmse": [
+                0.015173752311536398,
+                0.01805633382607559,
+                0.01753810006057694
+            ],
+            "alpha_bar": 0.8209819793701172,
+            "x0_error_amplification": 0.46696202456905217,
+            "estimated_unclipped_x0_bias": [
+                -0.00014863331248697977,
+                -0.004006974223747405,
+                0.003608745377200291
+            ],
+            "candidate": "epoch_030_ordinary"
+        },
+        {
+            "timestep": 250,
+            "images_processed": 128,
+            "overall_mse": 0.01710939755049545,
+            "channel_mse": [
+                0.017068652612053044,
+                0.016135749753611938,
+                0.018123790285821364
+            ],
+            "channel_signed_bias": [
+                0.002172061110676249,
+                0.006094482779067989,
+                -0.005250257040323836
+            ],
+            "spatial_mean_error_rmse": [
+                0.015001863040366364,
+                0.016460704321832248,
+                0.01627409174015407
+            ],
+            "alpha_bar": 0.42767295241355896,
+            "x0_error_amplification": 1.156821210727229,
+            "estimated_unclipped_x0_bias": [
+                -0.002512686363826028,
+                -0.007050226947237679,
+                0.006073608706016578
+            ],
+            "candidate": "epoch_030_ordinary"
+        },
+        {
+            "timestep": 500,
+            "images_processed": 128,
+            "overall_mse": 0.0042294434302273835,
+            "channel_mse": [
+                0.004197982407324438,
+                0.00402227346890134,
+                0.004468074414456372
+            ],
+            "channel_signed_bias": [
+                0.0028025484197364836,
+                0.005896086768480302,
+                -0.004433262432115059
+            ],
+            "spatial_mean_error_rmse": [
+                0.014777969959559871,
+                0.016160981378635902,
+                0.015635665944328456
+            ],
+            "alpha_bar": 0.05538883060216904,
+            "x0_error_amplification": 4.129670868991975,
+            "estimated_unclipped_x0_bias": [
+                -0.01157360256792525,
+                -0.024348897768842137,
+                0.018307914720502076
+            ],
+            "candidate": "epoch_030_ordinary"
+        },
+        {
+            "timestep": 750,
+            "images_processed": 128,
+            "overall_mse": 0.0008486339172711748,
+            "channel_mse": [
+                0.0008228433865565142,
+                0.0008651509569634679,
+                0.0008579074082935426
+            ],
+            "channel_signed_bias": [
+                0.003101845496551181,
+                0.005562237716461513,
+                -0.0031307526400513597
+            ],
+            "spatial_mean_error_rmse": [
+                0.014609563614340584,
+                0.0160229685640258,
+                0.0150956753918618
+            ],
+            "alpha_bar": 0.002157752402126789,
+            "x0_error_amplification": 21.50453912520116,
+            "estimated_unclipped_x0_bias": [
+                -0.06670375784091388,
+                -0.11961335859731616,
+                0.06732539263931128
+            ],
+            "candidate": "epoch_030_ordinary"
+        },
+        {
+            "timestep": 900,
+            "images_processed": 128,
+            "overall_mse": 0.0005238167346994143,
+            "channel_mse": [
+                0.0005035585177498082,
+                0.0005471422808310326,
+                0.0005207494055174022
+            ],
+            "channel_signed_bias": [
+                0.002625185498527305,
+                0.005555037965390752,
+                -0.0031809005709512728
+            ],
+            "spatial_mean_error_rmse": [
+                0.014513406538147786,
+                0.01604486768914582,
+                0.015130832070854968
+            ],
+            "alpha_bar": 0.0001725326874293387,
+            "x0_error_amplification": 76.12491806926614,
+            "estimated_unclipped_x0_bias": [
+                -0.1998420309920167,
+                -0.4228768099870339,
+                0.24214579535014755
+            ],
+            "candidate": "epoch_030_ordinary"
+        },
+        {
+            "timestep": 999,
+            "images_processed": 128,
+            "overall_mse": 0.00048466901882561166,
+            "channel_mse": [
+                0.00045692355758135563,
+                0.0005044304874507845,
+                0.0004926530114446948
+            ],
+            "channel_signed_bias": [
+                0.002766506922916412,
+                0.005227173402296836,
+                -0.0034575043854429555
+            ],
+            "spatial_mean_error_rmse": [
+                0.014528272322518035,
+                0.01593332604383239,
+                0.015196181674340803
+            ],
+            "alpha_bar": 2.5651521355030127e-05,
+            "x0_error_amplification": 197.44123822268546,
+            "estimated_unclipped_x0_bias": [
+                -0.5462225524122478,
+                -1.0320595889541748,
+                0.6826539470222223
+            ],
+            "candidate": "epoch_030_ordinary"
+        },
+        {
+            "timestep": 0,
+            "images_processed": 128,
+            "overall_mse": 0.3650674437528865,
+            "channel_mse": [
+                0.3687874576973922,
+                0.32826279132441694,
+                0.39815208223685045
+            ],
+            "channel_signed_bias": [
+                -0.002955135868760228,
+                0.0013303079226660852,
+                -0.0008777064677230051
+            ],
+            "spatial_mean_error_rmse": [
+                0.01689996727261169,
+                0.018906429142104615,
+                0.01683466367716117
+            ],
+            "alpha_bar": 0.9990000128746033,
+            "x0_error_amplification": 0.0316383959866807,
+            "estimated_unclipped_x0_bias": [
+                9.349575881027979e-05,
+                -4.2088808841528213e-05,
+                2.776922478589122e-05
+            ],
+            "candidate": "epoch_030_ema"
+        },
+        {
+            "timestep": 50,
+            "images_processed": 128,
+            "overall_mse": 0.06870776168199084,
+            "channel_mse": [
+                0.06806887676801968,
+                0.0634840519241307,
+                0.07457035635382214
+            ],
+            "channel_signed_bias": [
+                -0.0008907121257598627,
+                0.0020690528165179245,
+                0.0009595651635760927
+            ],
+            "spatial_mean_error_rmse": [
+                0.015413613959040338,
+                0.016384865645846885,
+                0.015910797169198996
+            ],
+            "alpha_bar": 0.9274589419364929,
+            "x0_error_amplification": 0.27966917193169466,
+            "estimated_unclipped_x0_bias": [
+                0.00024910472264078027,
+                -0.0005786502878785085,
+                -0.000268360794711827
+            ],
+            "candidate": "epoch_030_ema"
+        },
+        {
+            "timestep": 100,
+            "images_processed": 128,
+            "overall_mse": 0.04226846995764952,
+            "channel_mse": [
+                0.041923977285723835,
+                0.03936576476201431,
+                0.04551566782521042
+            ],
+            "channel_signed_bias": [
+                -0.00074220503787914,
+                0.0009345003932714757,
+                0.0015478180959097587
+            ],
+            "spatial_mean_error_rmse": [
+                0.015234391077923907,
+                0.015883106235215164,
+                0.0157873308502963
+            ],
+            "alpha_bar": 0.8209819793701172,
+            "x0_error_amplification": 0.46696202456905217,
+            "estimated_unclipped_x0_bias": [
+                0.0003465815671333933,
+                -0.00043637619560262376,
+                -0.0007227722717306363
+            ],
+            "candidate": "epoch_030_ema"
+        },
+        {
+            "timestep": 250,
+            "images_processed": 128,
+            "overall_mse": 0.016773436573153475,
+            "channel_mse": [
+                0.01675578155490402,
+                0.015800559421964844,
+                0.017763968742591556
+            ],
+            "channel_signed_bias": [
+                -0.0004986481259138253,
+                -7.700658363418711e-05,
+                0.002505170003089141
+            ],
+            "spatial_mean_error_rmse": [
+                0.01487683649517157,
+                0.015265622991531405,
+                0.015561499971060678
+            ],
+            "alpha_bar": 0.42767295241355896,
+            "x0_error_amplification": 1.156821210727229,
+            "estimated_unclipped_x0_bias": [
+                0.0005768467287464952,
+                8.908284931366796e-05,
+                -0.0028980337960511165
+            ],
+            "candidate": "epoch_030_ema"
+        },
+        {
+            "timestep": 500,
+            "images_processed": 128,
+            "overall_mse": 0.004149478448821889,
+            "channel_mse": [
+                0.004128541822953356,
+                0.003925897502550476,
+                0.004393996020961835
+            ],
+            "channel_signed_bias": [
+                -0.00029738549726565644,
+                0.0005967440747944308,
+                0.001973927179779178
+            ],
+            "spatial_mean_error_rmse": [
+                0.014531396421262851,
+                0.015056993734967753,
+                0.015127754106673687
+            ],
+            "alpha_bar": 0.05538883060216904,
+            "x0_error_amplification": 4.129670868991975,
+            "estimated_unclipped_x0_bias": [
+                0.001228104224918674,
+                -0.0024643566219221293,
+                -0.008151669571845557
+            ],
+            "candidate": "epoch_030_ema"
+        },
+        {
+            "timestep": 750,
+            "images_processed": 128,
+            "overall_mse": 0.0007623794063718593,
+            "channel_mse": [
+                0.0007382041233622923,
+                0.0007506190569599098,
+                0.0007983150387933758
+            ],
+            "channel_signed_bias": [
+                -0.00017213912687452648,
+                2.5248671498459552e-05,
+                0.002637280151936039
+            ],
+            "spatial_mean_error_rmse": [
+                0.014308759025257134,
+                0.015032125774801022,
+                0.015058567883773492
+            ],
+            "alpha_bar": 0.002157752402126789,
+            "x0_error_amplification": 21.50453912520116,
+            "estimated_unclipped_x0_bias": [
+                0.003701772588851221,
+                -0.0005429610440979748,
+                -0.056713494211425006
+            ],
+            "candidate": "epoch_030_ema"
+        },
+        {
+            "timestep": 900,
+            "images_processed": 128,
+            "overall_mse": 0.0004697045687635147,
+            "channel_mse": [
+                0.00045320075912609473,
+                0.00047271021066270765,
+                0.0004832027365017417
+            ],
+            "channel_signed_bias": [
+                -0.0005614721652803523,
+                -7.408887934678976e-05,
+                0.0022992455320139382
+            ],
+            "spatial_mean_error_rmse": [
+                0.014303245027634297,
+                0.015051322667652758,
+                0.015009509544643345
+            ],
+            "alpha_bar": 0.0001725326874293387,
+            "x0_error_amplification": 76.12491806926614,
+            "estimated_unclipped_x0_bias": [
+                0.042742022580140274,
+                0.005640009870118115,
+                -0.1750298777456873
+            ],
+            "candidate": "epoch_030_ema"
+        },
+        {
+            "timestep": 999,
+            "images_processed": 128,
+            "overall_mse": 0.00046732778672826177,
+            "channel_mse": [
+                0.00045328600022701444,
+                0.0004692405805327357,
+                0.00047945677942503516
+            ],
+            "channel_signed_bias": [
+                -0.0004118538144227135,
+                -0.00040088166487539656,
+                0.0022381047072971005
+            ],
+            "spatial_mean_error_rmse": [
+                0.014288265894560946,
+                0.015056782762298852,
+                0.0150083123029656
+            ],
+            "alpha_bar": 2.5651521355030127e-05,
+            "x0_error_amplification": 197.44123822268546,
+            "estimated_unclipped_x0_bias": [
+                0.08131692708635667,
+                0.07915057229376993,
+                -0.44189416468076054
+            ],
+            "candidate": "epoch_030_ema"
+        },
+        {
+            "timestep": 0,
+            "images_processed": 128,
+            "overall_mse": 0.3679217362645442,
+            "channel_mse": [
+                0.3708399062032615,
+                0.3325651950213027,
+                0.4003601075690685
+            ],
+            "channel_signed_bias": [
+                0.009497014152270555,
+                -0.010021202314301703,
+                -0.011204195304234998
+            ],
+            "spatial_mean_error_rmse": [
+                0.01905814458442626,
+                0.02174989577674744,
+                0.020099111285168482
+            ],
+            "alpha_bar": 0.9990000128746033,
+            "x0_error_amplification": 0.0316383959866807,
+            "estimated_unclipped_x0_bias": [
+                -0.00030047029444064656,
+                0.00031705476708251837,
+                0.00035448276774749534
+            ],
+            "candidate": "epoch_035_ordinary"
+        },
+        {
+            "timestep": 50,
+            "images_processed": 128,
+            "overall_mse": 0.06920621600058242,
+            "channel_mse": [
+                0.06859539853593812,
+                0.06377740934951012,
+                0.07524584011629903
+            ],
+            "channel_signed_bias": [
+                0.01086168101025331,
+                -0.00350122981845552,
+                -0.0068120840445653474
+            ],
+            "spatial_mean_error_rmse": [
+                0.018844292466110763,
+                0.01668577179033108,
+                0.017278687995299098
+            ],
+            "alpha_bar": 0.9274589419364929,
+            "x0_error_amplification": 0.27966917193169466,
+            "estimated_unclipped_x0_bias": [
+                -0.0030376773339237557,
+                0.000979186044070013,
+                0.0019051299038727002
+            ],
+            "candidate": "epoch_035_ordinary"
+        },
+        {
+            "timestep": 100,
+            "images_processed": 128,
+            "overall_mse": 0.042622988016484,
+            "channel_mse": [
+                0.04225179601014658,
+                0.03960028204815077,
+                0.04601688599115465
+            ],
+            "channel_signed_bias": [
+                0.010586592274852313,
+                -0.004070017145606952,
+                -0.005676020051643915
+            ],
+            "spatial_mean_error_rmse": [
+                0.01853980979274802,
+                0.01639451804698725,
+                0.016683074929566413
+            ],
+            "alpha_bar": 0.8209819793701172,
+            "x0_error_amplification": 0.46696202456905217,
+            "estimated_unclipped_x0_bias": [
+                -0.004943536561952124,
+                0.0019005434463433772,
+                0.0026504858148101787
+            ],
+            "candidate": "epoch_035_ordinary"
+        },
+        {
+            "timestep": 250,
+            "images_processed": 128,
+            "overall_mse": 0.017025826095027057,
+            "channel_mse": [
+                0.017058803212396778,
+                0.015970960391246857,
+                0.01804771468143753
+            ],
+            "channel_signed_bias": [
+                0.009539664535010983,
+                -0.0044123452149773534,
+                -0.0057985708947562165
+            ],
+            "spatial_mean_error_rmse": [
+                0.017640364837451468,
+                0.015855678484486924,
+                0.01633617525714381
+            ],
+            "alpha_bar": 0.42767295241355896,
+            "x0_error_amplification": 1.156821210727229,
+            "estimated_unclipped_x0_bias": [
+                -0.011035686277323015,
+                0.005104294533736598,
+                0.006707909802959559
+            ],
+            "candidate": "epoch_035_ordinary"
+        },
+        {
+            "timestep": 500,
+            "images_processed": 128,
+            "overall_mse": 0.004273771143644431,
+            "channel_mse": [
+                0.004308915164114465,
+                0.003981977889737359,
+                0.004530420377081472
+            ],
+            "channel_signed_bias": [
+                0.009461111051737747,
+                -0.0035511665888129373,
+                -0.005940612391815925
+            ],
+            "spatial_mean_error_rmse": [
+                0.01727448151730326,
+                0.01537532478061137,
+                0.015989115304093245
+            ],
+            "alpha_bar": 0.05538883060216904,
+            "x0_error_amplification": 4.129670868991975,
+            "estimated_unclipped_x0_bias": [
+                -0.039071274698659404,
+                0.014665149212758391,
+                0.024532773938454967
+            ],
+            "candidate": "epoch_035_ordinary"
+        },
+        {
+            "timestep": 750,
+            "images_processed": 128,
+            "overall_mse": 0.000859490328857777,
+            "channel_mse": [
+                0.0009010479899082307,
+                0.0007953187952872283,
+                0.0008821042013778722
+            ],
+            "channel_signed_bias": [
+                0.009171398055919155,
+                -0.0034864550548995288,
+                -0.005783966671208729
+            ],
+            "spatial_mean_error_rmse": [
+                0.01690878807122629,
+                0.015342615787758232,
+                0.015742756892528995
+            ],
+            "alpha_bar": 0.002157752402126789,
+            "x0_error_amplification": 21.50453912520116,
+            "estimated_unclipped_x0_bias": [
+                -0.19722668832630733,
+                0.07497460913634227,
+                0.12438153757986763
+            ],
+            "candidate": "epoch_035_ordinary"
+        },
+        {
+            "timestep": 900,
+            "images_processed": 128,
+            "overall_mse": 0.0005776312352838518,
+            "channel_mse": [
+                0.000617498004895625,
+                0.0005325390340541237,
+                0.0005828566669018063
+            ],
+            "channel_signed_bias": [
+                0.008851917045867852,
+                -0.003566243231089436,
+                -0.006139980662472289
+            ],
+            "spatial_mean_error_rmse": [
+                0.016722497348704766,
+                0.015371894681089905,
+                0.015883168422589685
+            ],
+            "alpha_bar": 0.0001725326874293387,
+            "x0_error_amplification": 76.12491806926614,
+            "estimated_unclipped_x0_bias": [
+                -0.6738514598726306,
+                0.27147997378175825,
+                0.4674055248775814
+            ],
+            "candidate": "epoch_035_ordinary"
+        },
+        {
+            "timestep": 999,
+            "images_processed": 128,
+            "overall_mse": 0.0006136031660119527,
+            "channel_mse": [
+                0.0006785618291074223,
+                0.0005539005866878209,
+                0.0006083470822406147
+            ],
+            "channel_signed_bias": [
+                0.008980814205647891,
+                -0.003890274516982789,
+                -0.00633359551893492
+            ],
+            "spatial_mean_error_rmse": [
+                0.016782837276484663,
+                0.015453717457445587,
+                0.015962575351807916
+            ],
+            "alpha_bar": 2.5651521355030127e-05,
+            "x0_error_amplification": 197.44123822268546,
+            "estimated_unclipped_x0_bias": [
+                -1.7731830770110029,
+                0.7681006176592414,
+                1.2505129416601628
+            ],
+            "candidate": "epoch_035_ordinary"
+        },
+        {
+            "timestep": 0,
+            "images_processed": 128,
+            "overall_mse": 0.3615221041850758,
+            "channel_mse": [
+                0.365157261333375,
+                0.3252417930762834,
+                0.394167258145569
+            ],
+            "channel_signed_bias": [
+                -0.003574518097973156,
+                -0.0004132382459511863,
+                0.0021288287456719956
+            ],
+            "spatial_mean_error_rmse": [
+                0.016948920823539743,
+                0.018757742750992297,
+                0.01658497731577415
+            ],
+            "alpha_bar": 0.9990000128746033,
+            "x0_error_amplification": 0.0316383959866807,
+            "estimated_unclipped_x0_bias": [
+                0.00011309201904523144,
+                1.3074195262244986e-05,
+                -6.735272684339938e-05
+            ],
+            "candidate": "epoch_035_ema"
+        },
+        {
+            "timestep": 50,
+            "images_processed": 128,
+            "overall_mse": 0.06794195298984758,
+            "channel_mse": [
+                0.06728954266960169,
+                0.06277954385194572,
+                0.0737567724479953
+            ],
+            "channel_signed_bias": [
+                -3.210390271290997e-05,
+                0.001858995520166551,
+                0.0008630756537421069
+            ],
+            "spatial_mean_error_rmse": [
+                0.015341776777291484,
+                0.01637478647789566,
+                0.015875618383855997
+            ],
+            "alpha_bar": 0.9274589419364929,
+            "x0_error_amplification": 0.27966917193169466,
+            "estimated_unclipped_x0_bias": [
+                8.978471887495218e-06,
+                -0.0005199037377497092,
+                -0.00024137565339646107
+            ],
+            "candidate": "epoch_035_ema"
+        },
+        {
+            "timestep": 100,
+            "images_processed": 128,
+            "overall_mse": 0.041765216343251456,
+            "channel_mse": [
+                0.04139615296512598,
+                0.03890209209642501,
+                0.0449974039682034
+            ],
+            "channel_signed_bias": [
+                3.612897652671698e-05,
+                0.0010223984807471442,
+                0.0014589801916831402
+            ],
+            "spatial_mean_error_rmse": [
+                0.015183357029396743,
+                0.015907538273376497,
+                0.015761329358001636
+            ],
+            "alpha_bar": 0.8209819793701172,
+            "x0_error_amplification": 0.46696202456905217,
+            "estimated_unclipped_x0_bias": [
+                -1.6870860024523523e-05,
+                -0.0004774212644860096,
+                -0.000681288344114503
+            ],
+            "candidate": "epoch_035_ema"
+        },
+        {
+            "timestep": 250,
+            "images_processed": 128,
+            "overall_mse": 0.016561145563030566,
+            "channel_mse": [
+                0.016533578757160952,
+                0.015594729364815122,
+                0.01755512856711562
+            ],
+            "channel_signed_bias": [
+                -8.428541158567171e-06,
+                0.0002188287662832078,
+                0.0019428631264760687
+            ],
+            "spatial_mean_error_rmse": [
+                0.014848222732599805,
+                0.015260334349846734,
+                0.015439279769512058
+            ],
+            "alpha_bar": 0.42767295241355896,
+            "x0_error_amplification": 1.156821210727229,
+            "estimated_unclipped_x0_bias": [
+                9.750315187717958e-06,
+                -0.0002531457583536863,
+                -0.0022475452742473354
+            ],
+            "candidate": "epoch_035_ema"
+        },
+        {
+            "timestep": 500,
+            "images_processed": 128,
+            "overall_mse": 0.004089707520011543,
+            "channel_mse": [
+                0.0040730205108039565,
+                0.0038657258268823868,
+                0.004330376222348284
+            ],
+            "channel_signed_bias": [
+                5.966586785205452e-05,
+                0.0007548634435934343,
+                0.0016089567957282558
+            ],
+            "spatial_mean_error_rmse": [
+                0.014503312714571078,
+                0.015013158596313149,
+                0.015013913876490318
+            ],
+            "alpha_bar": 0.05538883060216904,
+            "x0_error_amplification": 4.129670868991975,
+            "estimated_unclipped_x0_bias": [
+                -0.00024640039634175436,
+                -0.0031173375730747725,
+                -0.0066444620087856504
+            ],
+            "candidate": "epoch_035_ema"
+        },
+        {
+            "timestep": 750,
+            "images_processed": 128,
+            "overall_mse": 0.0007263030885845701,
+            "channel_mse": [
+                0.0007039554884406903,
+                0.0007170232863242751,
+                0.000757930490988745
+            ],
+            "channel_signed_bias": [
+                8.097264583739605e-05,
+                0.00037629814877693235,
+                0.002038018434848868
+            ],
+            "spatial_mean_error_rmse": [
+                0.014255319114033155,
+                0.014974408587216596,
+                0.014873630383388783
+            ],
+            "alpha_bar": 0.002157752402126789,
+            "x0_error_amplification": 21.50453912520116,
+            "estimated_unclipped_x0_bias": [
+                -0.0017412794304813401,
+                -0.008092118263114309,
+                -0.04382664717008871
+            ],
+            "candidate": "epoch_035_ema"
+        },
+        {
+            "timestep": 900,
+            "images_processed": 128,
+            "overall_mse": 0.00043634034346718233,
+            "channel_mse": [
+                0.00042097159536089694,
+                0.00044151826887855794,
+                0.00044653116616209207
+            ],
+            "channel_signed_bias": [
+                -0.0002976885095915538,
+                0.00026749765312266555,
+                0.0017295724390208045
+            ],
+            "spatial_mean_error_rmse": [
+                0.014241239614620498,
+                0.014987225094383346,
+                0.014838394716009508
+            ],
+            "alpha_bar": 0.0001725326874293387,
+            "x0_error_amplification": 76.12491806926614,
+            "estimated_unclipped_x0_bias": [
+                0.02266151340281898,
+                -0.02036323692768389,
+                -0.13166356021531955
+            ],
+            "candidate": "epoch_035_ema"
+        },
+        {
+            "timestep": 999,
+            "images_processed": 128,
+            "overall_mse": 0.00042926326172411985,
+            "channel_mse": [
+                0.00041639036485852375,
+                0.00043389937540489517,
+                0.00043750004490894067
+            ],
+            "channel_signed_bias": [
+                -0.00014682288096951046,
+                2.688686412344321e-06,
+                0.001595339582340316
+            ],
+            "spatial_mean_error_rmse": [
+                0.014227920229400627,
+                0.014987062142313747,
+                0.014829894907518962
+            ],
+            "alpha_bar": 2.5651521355030127e-05,
+            "x0_error_amplification": 197.44123822268546,
+            "estimated_unclipped_x0_bias": [
+                0.028988891418042107,
+                -0.0005308575744457726,
+                -0.31498582252293383
+            ],
+            "candidate": "epoch_035_ema"
+        }
+    ],
+    "per_image_chroma": {
+        "real_afhq": [
+            0.20463484525680542,
+            0.21110409498214722,
+            0.057522401213645935,
+            0.08967045694589615,
+            0.07812212407588959,
+            0.07586837559938431,
+            0.011771408841013908,
+            0.10871343314647675,
+            0.34172797203063965,
+            0.11772654205560684,
+            0.02588082104921341,
+            0.046304382383823395,
+            0.09129807353019714,
+            0.15513940155506134,
+            0.058207910507917404,
+            0.0872194766998291,
+            0.218828484416008,
+            0.15675359964370728,
+            0.11865521967411041,
+            0.17326229810714722,
+            0.058070044964551926,
+            0.39267390966415405,
+            0.08975949883460999,
+            0.09200366586446762,
+            0.08416532725095749,
+            0.028563495725393295,
+            0.029123583808541298,
+            0.07832030951976776,
+            0.11121705919504166,
+            0.14118701219558716,
+            0.1894761174917221,
+            0.08235485106706619,
+            0.06639476120471954,
+            0.08466031402349472,
+            0.042099419981241226,
+            0.07811351120471954,
+            0.05975126102566719,
+            0.10717390477657318,
+            0.05017329379916191,
+            0.05510301887989044,
+            0.13854452967643738,
+            0.08408299833536148,
+            0.05913660675287247,
+            0.05264150723814964,
+            0.0934666097164154,
+            0.05248449370265007,
+            0.08641716837882996,
+            0.18487858772277832,
+            0.08604473620653152,
+            0.03864698112010956,
+            0.10901787877082825,
+            0.0286659374833107,
+            0.10275160521268845,
+            0.11296722292900085,
+            0.11513959616422653,
+            0.03453201800584793,
+            0.0595301017165184,
+            0.06683899462223053,
+            0.12281422317028046,
+            0.06924402713775635,
+            0.296150267124176,
+            0.052312158048152924,
+            0.2019646316766739,
+            0.08323471993207932,
+            0.12069451063871384,
+            0.04578450322151184,
+            0.045185159891843796,
+            0.09916800260543823,
+            0.1302495002746582,
+            0.036692894995212555,
+            0.12224265187978745,
+            0.11812002956867218,
+            0.18321461975574493,
+            0.039547912776470184,
+            0.20163527131080627,
+            0.1289493292570114,
+            0.049769263714551926,
+            0.03244198113679886,
+            0.25298812985420227,
+            0.062390852719545364,
+            0.10293447971343994,
+            0.04098307341337204,
+            0.15159600973129272,
+            0.048762064427137375,
+            0.19106733798980713,
+            0.08528070896863937,
+            0.12742608785629272,
+            0.11874903738498688,
+            0.14979223906993866,
+            0.1665221005678177,
+            0.20911841094493866,
+            0.1751704216003418,
+            0.16751685738563538,
+            0.1850212663412094,
+            0.04584769159555435,
+            0.1472952961921692,
+            0.2505734860897064,
+            0.07925187051296234,
+            0.14541399478912354,
+            0.10603266954421997,
+            0.21469822525978088,
+            0.07645431160926819,
+            0.09721775352954865,
+            0.25761717557907104,
+            0.12980718910694122,
+            0.16149567067623138,
+            0.05008425563573837,
+            0.1003628596663475,
+            0.14047276973724365,
+            0.12727577984333038,
+            0.11656519025564194,
+            0.1569843292236328,
+            0.016140088438987732,
+            0.22042644023895264,
+            0.054241351783275604,
+            0.08438361436128616,
+            0.1655081957578659,
+            0.048752494156360626,
+            0.11641392111778259,
+            0.11343826353549957,
+            0.10179419815540314,
+            0.10837068408727646,
+            0.056807223707437515,
+            0.16142770648002625,
+            0.06238415464758873,
+            0.38632428646087646,
+            0.11536744982004166,
+            0.10318339616060257,
+            0.048147402703762054,
+            0.12458448112010956,
+            0.16321519017219543,
+            0.048448994755744934,
+            0.28179478645324707,
+            0.02015356719493866,
+            0.06233532726764679,
+            0.031210746616125107,
+            0.04115636646747589,
+            0.09954331815242767,
+            0.06931009143590927,
+            0.19676585495471954,
+            0.14081649482250214,
+            0.2686590552330017,
+            0.24924078583717346,
+            0.07201094925403595,
+            0.25729072093963623,
+            0.07357057929039001,
+            0.15725816786289215,
+            0.12710630893707275,
+            0.09020470082759857,
+            0.07136087119579315,
+            0.07946154475212097,
+            0.038630709052085876,
+            0.1390596330165863,
+            0.09239430725574493,
+            0.0768640860915184,
+            0.11274701356887817,
+            0.22109375894069672,
+            0.07654431462287903,
+            0.1672573834657669,
+            0.07488510757684708,
+            0.08660481125116348,
+            0.116252101957798,
+            0.1043083667755127,
+            0.14919674396514893,
+            0.27580326795578003,
+            0.08025907725095749,
+            0.06610754132270813,
+            0.1831849366426468,
+            0.14800667762756348,
+            0.1350528597831726,
+            0.22657111287117004,
+            0.13219401240348816,
+            0.07367398589849472,
+            0.17890816926956177,
+            0.06738856434822083,
+            0.022514551877975464,
+            0.25210249423980713,
+            0.05996093526482582,
+            0.25085020065307617,
+            0.04773667827248573,
+            0.15136240422725677,
+            0.13342908024787903,
+            0.05858226493000984,
+            0.031290214508771896,
+            0.2060163915157318,
+            0.255454421043396,
+            0.11681698262691498,
+            0.03929419443011284,
+            0.04701957479119301,
+            0.05815812945365906,
+            0.03836550563573837,
+            0.17707186937332153,
+            0.06942018866539001,
+            0.10141026973724365,
+            0.24028417468070984,
+            0.11451823264360428,
+            0.062075868248939514,
+            0.16794289648532867,
+            0.0783088207244873,
+            0.10110102593898773,
+            0.09671033918857574,
+            0.04657533019781113,
+            0.13027632236480713,
+            0.05771580711007118,
+            0.14403147995471954,
+            0.05628351494669914,
+            0.14361883699893951,
+            0.05609394609928131,
+            0.1609920710325241,
+            0.07768363505601883,
+            0.06685049831867218,
+            0.06933881342411041,
+            0.07281997054815292,
+            0.08477137237787247,
+            0.09752988070249557,
+            0.146196186542511,
+            0.1626158505678177,
+            0.18796338140964508,
+            0.193321093916893,
+            0.16722773015499115,
+            0.1968788206577301,
+            0.2658423185348511,
+            0.12782341241836548,
+            0.01556180976331234,
+            0.09598556160926819,
+            0.09700999408960342,
+            0.1741344928741455,
+            0.15109241008758545,
+            0.14808231592178345,
+            0.04163411259651184,
+            0.09511144459247589,
+            0.10588713735342026,
+            0.12365961819887161,
+            0.08882985264062881,
+            0.15143612027168274,
+            0.2767530381679535,
+            0.22981292009353638,
+            0.18598344922065735,
+            0.056706689298152924,
+            0.07177925854921341,
+            0.07029909640550613,
+            0.12693877518177032,
+            0.21449142694473267,
+            0.09298501908779144,
+            0.07345090806484222,
+            0.05253523215651512,
+            0.15448454022407532,
+            0.3733293414115906,
+            0.2218644618988037,
+            0.053252335637807846,
+            0.32851946353912354,
+            0.10095645487308502,
+            0.10191483795642853,
+            0.009368298575282097,
+            0.12189223617315292,
+            0.044577207416296005,
+            0.029562078416347504,
+            0.0923655778169632,
+            0.11524108052253723,
+            0.1464221477508545,
+            0.2459118515253067,
+            0.07590092718601227,
+            0.23926453292369843,
+            0.09849782288074493,
+            0.08391256630420685,
+            0.05203738063573837,
+            0.073201984167099,
+            0.08662205934524536,
+            0.06172066926956177,
+            0.10815142840147018,
+            0.019829005002975464,
+            0.13773170113563538,
+            0.17052887380123138,
+            0.05663009732961655,
+            0.06222809851169586,
+            0.03880878537893295,
+            0.07283815741539001,
+            0.2454025149345398,
+            0.08055300265550613,
+            0.12708429992198944,
+            0.06382028013467789,
+            0.1103525310754776,
+            0.1757582724094391,
+            0.0406498983502388,
+            0.1933794915676117,
+            0.32113587856292725,
+            0.24403627216815948,
+            0.1014610156416893,
+            0.29039329290390015,
+            0.3198510408401489,
+            0.10326478630304337,
+            0.13004270195960999,
+            0.03378714621067047,
+            0.08012695610523224,
+            0.02344132959842682,
+            0.09083563089370728,
+            0.08190296590328217,
+            0.14978936314582825,
+            0.07533605396747589,
+            0.15168888866901398,
+            0.22572381794452667,
+            0.3369370698928833,
+            0.07923943549394608,
+            0.09567823261022568,
+            0.05921224132180214,
+            0.034215111285448074,
+            0.19890855252742767,
+            0.06318550556898117,
+            0.07010378688573837,
+            0.19924364984035492,
+            0.16928711533546448,
+            0.12859509885311127,
+            0.058853209018707275,
+            0.1162712499499321,
+            0.10240408033132553,
+            0.04128369688987732,
+            0.04845856502652168,
+            0.09504441916942596,
+            0.13854454457759857,
+            0.16818705201148987,
+            0.06433728337287903,
+            0.19591662287712097,
+            0.17684589326381683,
+            0.05268363282084465,
+            0.062220435589551926,
+            0.028913911432027817,
+            0.251344233751297,
+            0.21164503693580627,
+            0.19434934854507446,
+            0.19387735426425934,
+            0.11755131185054779,
+            0.06061102822422981,
+            0.23373928666114807,
+            0.310787171125412,
+            0.17378216981887817,
+            0.09579312801361084,
+            0.08864986151456833,
+            0.17353132367134094,
+            0.3008185625076294,
+            0.07042547315359116,
+            0.05631127953529358,
+            0.024036839604377747,
+            0.21701420843601227,
+            0.2738022804260254,
+            0.12594592571258545,
+            0.07804075628519058,
+            0.029249005019664764,
+            0.17377834022045135,
+            0.09752987325191498,
+            0.05393688753247261,
+            0.07615559548139572,
+            0.23741000890731812,
+            0.07734375447034836,
+            0.07293964922428131,
+            0.08716873079538345,
+            0.1403837502002716,
+            0.2710123658180237,
+            0.2853353023529053,
+            0.13824869692325592,
+            0.1472168117761612,
+            0.06065985560417175,
+            0.0337115116417408,
+            0.08946940302848816,
+            0.14094668626785278,
+            0.10073050856590271,
+            0.11525065451860428,
+            0.09230909496545792,
+            0.19886067509651184,
+            0.1434761881828308,
+            0.07211052626371384,
+            0.15029488503932953,
+            0.12605507671833038,
+            0.1458745151758194,
+            0.16176088154315948,
+            0.030111636966466904,
+            0.0795908123254776,
+            0.06253351271152496,
+            0.11690983921289444,
+            0.33725109696388245,
+            0.09256567806005478,
+            0.10879002511501312,
+            0.05591681972146034,
+            0.04958735406398773,
+            0.06423483788967133,
+            0.15356159210205078,
+            0.06759057193994522,
+            0.0531814880669117,
+            0.0758884847164154,
+            0.2635933756828308,
+            0.15132026374340057,
+            0.24075713753700256,
+            0.35550516843795776,
+            0.04828144609928131,
+            0.11050859093666077,
+            0.1504097878932953,
+            0.20999924838542938,
+            0.024097159504890442,
+            0.03435010835528374,
+            0.2526510953903198,
+            0.019761987030506134,
+            0.07520106434822083,
+            0.035934627056121826,
+            0.046717025339603424,
+            0.03007621131837368,
+            0.13023610413074493,
+            0.04843367263674736,
+            0.06238607317209244,
+            0.20620885491371155,
+            0.04139668121933937,
+            0.3453823924064636,
+            0.029149433597922325,
+            0.08528166264295578,
+            0.06495959311723709,
+            0.021607881411910057,
+            0.08622950315475464,
+            0.11501513421535492,
+            0.05795324221253395,
+            0.13286228477954865,
+            0.06638231873512268,
+            0.045187078416347504,
+            0.10213695466518402,
+            0.20770813524723053,
+            0.18597866594791412,
+            0.0800991952419281,
+            0.1439213901758194,
+            0.042376112192869186,
+            0.17383673787117004,
+            0.3321681618690491,
+            0.1409083902835846,
+            0.06564415246248245,
+            0.11709559708833694,
+            0.18951727449893951,
+            0.14731062948703766,
+            0.10403741896152496,
+            0.10007371753454208,
+            0.036856621503829956,
+            0.10771772265434265,
+            0.06350433081388474,
+            0.3744696080684662,
+            0.04856005311012268,
+            0.24565334618091583,
+            0.04515452682971954,
+            0.1299440860748291,
+            0.10647883266210556,
+            0.2979741096496582,
+            0.08011738210916519,
+            0.10517578572034836,
+            0.35515186190605164,
+            0.10421549528837204,
+            0.08997300267219543,
+            0.03780733421444893,
+            0.15028053522109985,
+            0.22649741172790527,
+            0.18191061913967133,
+            0.19961515069007874,
+            0.08468998968601227,
+            0.08587909489870071,
+            0.0763968750834465,
+            0.15826727449893951,
+            0.22092142701148987,
+            0.05972541123628616,
+            0.0883990153670311,
+            0.05380859225988388,
+            0.0970885157585144,
+            0.023626109585165977,
+            0.1346047818660736,
+            0.17741461098194122,
+            0.09689223766326904,
+            0.29137563705444336,
+            0.06271445751190186,
+            0.20094211399555206,
+            0.11328987777233124,
+            0.13571444153785706,
+            0.07593730837106705,
+            0.06231522187590599,
+            0.24324257671833038,
+            0.20758368074893951,
+            0.13507869839668274,
+            0.08226964622735977,
+            0.12158586829900742,
+            0.020443666726350784,
+            0.04689798131585121,
+            0.07464767247438431,
+            0.13023130595684052,
+            0.0954589918255806,
+            0.07560604810714722,
+            0.06871362030506134,
+            0.12387598305940628,
+            0.07913986593484879,
+            0.05728113651275635,
+            0.06129365786910057,
+            0.18390107154846191,
+            0.11207204312086105,
+            0.1693550944328308,
+            0.0649634301662445,
+            0.1785280704498291,
+            0.10376838594675064,
+            0.04950501769781113,
+            0.15169751644134521,
+            0.0727328509092331
+        ],
+        "epoch_020_ordinary": [
+            0.7282427549362183,
+            0.6875928640365601,
+            0.6878008246421814,
+            0.8441969156265259,
+            0.6415948271751404,
+            0.7603722214698792,
+            0.5335727334022522,
+            0.7147923707962036,
+            0.7405802011489868,
+            0.7092213034629822,
+            0.5633280277252197,
+            0.6390306353569031,
+            0.7912744283676147,
+            0.5369433164596558,
+            0.6674128770828247,
+            0.6167622208595276,
+            0.5188139081001282,
+            0.6942156553268433,
+            0.39656999707221985,
+            0.7257645726203918,
+            0.546340823173523,
+            0.5433197617530823,
+            0.7819163799285889,
+            0.7105029821395874,
+            0.5962564945220947,
+            0.7020366191864014,
+            0.7340547442436218
+        ],
+        "epoch_025_ordinary": [
+            0.3766137361526489,
+            0.42249903082847595,
+            0.46038204431533813,
+            0.7862576842308044,
+            0.19688256084918976,
+            0.4410307705402374,
+            0.4014120101928711,
+            0.3006661534309387,
+            0.6641936302185059,
+            0.39113274216651917,
+            0.371859073638916,
+            0.25326451659202576,
+            0.6733306646347046,
+            0.07750450819730759,
+            0.26075300574302673,
+            0.25044211745262146,
+            0.3902064859867096,
+            0.5745382905006409,
+            0.20717693865299225,
+            0.6165946125984192,
+            0.09815070778131485,
+            0.17880822718143463,
+            0.7081005573272705,
+            0.5186444520950317,
+            0.24858155846595764,
+            0.40413951873779297,
+            0.5866722464561462
+        ],
+        "epoch_025_ema": [
+            0.09289392083883286,
+            0.19331733882427216,
+            0.3490125834941864,
+            0.7816992998123169,
+            0.22275406122207642,
+            0.4477396011352539,
+            0.3291598856449127,
+            0.08395924419164658,
+            0.5761603713035583,
+            0.16050633788108826,
+            0.18577754497528076,
+            0.1542622148990631,
+            0.7139157056808472,
+            0.14870882034301758,
+            0.07723522186279297,
+            0.1538762003183365,
+            0.33551204204559326,
+            0.5118232369422913,
+            0.08303386718034744,
+            0.6207813620567322,
+            0.08073706179857254,
+            0.2502472698688507,
+            0.6775781512260437,
+            0.41794657707214355,
+            0.07582986354827881,
+            0.2724786102771759,
+            0.5256209373474121
+        ],
+        "epoch_030_ordinary": [
+            0.4693206548690796,
+            0.5245050191879272,
+            0.08524391055107117,
+            0.634032666683197,
+            0.15135976672172546,
+            0.09901405870914459,
+            0.1659730225801468,
+            0.42570629715919495,
+            0.19738732278347015,
+            0.1776593178510666,
+            0.2414083033800125,
+            0.3413583040237427,
+            0.4284961223602295,
+            0.24971991777420044,
+            0.24483975768089294,
+            0.5788683295249939,
+            0.5414685010910034,
+            0.3586055636405945,
+            0.4269503057003021,
+            0.38165563344955444,
+            0.2625862658023834,
+            0.6005182266235352,
+            0.5397301912307739,
+            0.12325308471918106,
+            0.22150510549545288,
+            0.33980199694633484,
+            0.3382798433303833
+        ],
+        "epoch_030_ema": [
+            0.23472860455513,
+            0.26612159609794617,
+            0.27925148606300354,
+            0.7526514530181885,
+            0.08888524770736694,
+            0.29129162430763245,
+            0.2980853319168091,
+            0.15830084681510925,
+            0.4454919695854187,
+            0.06204235181212425,
+            0.04992576688528061,
+            0.20171892642974854,
+            0.6427701711654663,
+            0.032184042036533356,
+            0.03499457612633705,
+            0.3517865538597107,
+            0.38545677065849304,
+            0.4255176782608032,
+            0.17422206699848175,
+            0.5731059312820435,
+            0.09722542017698288,
+            0.41478651762008667,
+            0.6370699405670166,
+            0.2816590666770935,
+            0.0474248006939888,
+            0.13376760482788086,
+            0.38451087474823
+        ],
+        "epoch_035_ordinary": [
+            0.5519076585769653,
+            0.6603154540061951,
+            0.3104993999004364,
+            0.41607779264450073,
+            0.2988050878047943,
+            0.19569961726665497,
+            0.28883132338523865,
+            0.5344612002372742,
+            0.10309029370546341,
+            0.3783283829689026,
+            0.461925745010376,
+            0.562430739402771,
+            0.15038132667541504,
+            0.38322487473487854,
+            0.4008370339870453,
+            0.6896861791610718,
+            0.5525962114334106,
+            0.16316339373588562,
+            0.5266287326812744,
+            0.16099800169467926,
+            0.4855019450187683,
+            0.6453981399536133,
+            0.3899068832397461,
+            0.35864192247390747,
+            0.31558820605278015,
+            0.42004531621932983,
+            0.1514488011598587
+        ],
+        "epoch_035_ema": [
+            0.2760395109653473,
+            0.2878870368003845,
+            0.260371595621109,
+            0.7477330565452576,
+            0.07168791443109512,
+            0.26132306456565857,
+            0.2854782044887543,
+            0.18892918527126312,
+            0.43216896057128906,
+            0.05036136507987976,
+            0.04528456926345825,
+            0.19299019873142242,
+            0.6272377967834473,
+            0.043453942984342575,
+            0.0369579941034317,
+            0.37483376264572144,
+            0.3888913691043854,
+            0.4159907102584839,
+            0.18914805352687836,
+            0.5672534704208374,
+            0.09868627786636353,
+            0.44134965538978577,
+            0.6337443590164185,
+            0.2643846571445465,
+            0.05637284740805626,
+            0.12488491833209991,
+            0.3674505352973938
+        ]
+    },
+    "sampling_seeds": [
+        [
+            2030,
+            2031
+        ],
+        [
+            2032,
+            2035
+        ],
+        [
+            2033,
+            2036
+        ]
+    ],
+    "archived_generated_images": 135,
+    "new_generated_images": 54,
+    "total_compared_images": 189,
+    "new_image_timestep_evaluations": 2048,
+    "total_image_timestep_evaluations": 7168,
+    "manual_image_selection": false,
+    "manual_color_correction": false,
+    "final_checkpoint_selection": "Pending",
+    "qualitative_review": "Pending",
+    "further_training_decision": "Pending"
+}

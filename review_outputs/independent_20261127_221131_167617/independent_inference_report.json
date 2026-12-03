@@ -1,0 +1,308 @@
+{
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "test_level": "full",
+    "environment": {
+        "python": "3.14.7",
+        "torch": "2.13.0+cu130",
+        "diffusers": "0.43.0",
+        "cuda_version": "13.0"
+    },
+    "dcgan": {
+        "selected_epoch": 90,
+        "generated_candidates": 100,
+        "generated_selected_images": 9,
+        "exact_pixel_matches": 9,
+        "inference_duration_seconds": 0.5914378999732435,
+        "individual_results": [
+            {
+                "sample_id": 4,
+                "position": 1,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 8,
+                "position": 2,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 34,
+                "position": 3,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 79,
+                "position": 4,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 33,
+                "position": 5,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 69,
+                "position": 6,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 81,
+                "position": 7,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 75,
+                "position": 8,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 90,
+                "position": 9,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            }
+        ]
+    },
+    "ddpm": {
+        "selected_epoch": 40,
+        "weight_type": "EMA",
+        "original_reverse_rng_device": "cuda",
+        "current_reverse_rng_device": "cuda",
+        "generated_candidates": 80,
+        "generated_selected_images": 9,
+        "exact_pixel_matches": 9,
+        "exact_tensor_matches": 9,
+        "smoke_test_steps": 0,
+        "inference_duration_seconds": 251.89061250002123,
+        "batch_results": [
+            {
+                "batch_id": 6,
+                "generated_images": 10,
+                "denoising_steps": 1000,
+                "duration_seconds": 40.20190809998894
+            },
+            {
+                "batch_id": 11,
+                "generated_images": 10,
+                "denoising_steps": 1000,
+                "duration_seconds": 30.224061399989296
+            },
+            {
+                "batch_id": 12,
+                "generated_images": 10,
+                "denoising_steps": 1000,
+                "duration_seconds": 30.176421399984974
+            },
+            {
+                "batch_id": 13,
+                "generated_images": 10,
+                "denoising_steps": 1000,
+                "duration_seconds": 30.25996540003689
+            },
+            {
+                "batch_id": 14,
+                "generated_images": 10,
+                "denoising_steps": 1000,
+                "duration_seconds": 30.219897700008005
+            },
+            {
+                "batch_id": 15,
+                "generated_images": 10,
+                "denoising_steps": 1000,
+                "duration_seconds": 30.232578200055286
+            },
+            {
+                "batch_id": 18,
+                "generated_images": 10,
+                "denoising_steps": 1000,
+                "duration_seconds": 30.08252569998149
+            },
+            {
+                "batch_id": 19,
+                "generated_images": 10,
+                "denoising_steps": 1000,
+                "duration_seconds": 30.493254599976353
+            }
+        ],
+        "individual_results": [
+            {
+                "sample_id": 109,
+                "position": 1,
+                "batch_id": 11,
+                "tensor_exact_match": true,
+                "tensor_maximum_absolute_error": 0.0,
+                "tensor_mse": 0.0,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 136,
+                "position": 2,
+                "batch_id": 14,
+                "tensor_exact_match": true,
+                "tensor_maximum_absolute_error": 0.0,
+                "tensor_mse": 0.0,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 179,
+                "position": 3,
+                "batch_id": 18,
+                "tensor_exact_match": true,
+                "tensor_maximum_absolute_error": 0.0,
+                "tensor_mse": 0.0,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 112,
+                "position": 4,
+                "batch_id": 12,
+                "tensor_exact_match": true,
+                "tensor_maximum_absolute_error": 0.0,
+                "tensor_mse": 0.0,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 115,
+                "position": 5,
+                "batch_id": 12,
+                "tensor_exact_match": true,
+                "tensor_maximum_absolute_error": 0.0,
+                "tensor_mse": 0.0,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 148,
+                "position": 6,
+                "batch_id": 15,
+                "tensor_exact_match": true,
+                "tensor_maximum_absolute_error": 0.0,
+                "tensor_mse": 0.0,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 57,
+                "position": 7,
+                "batch_id": 6,
+                "tensor_exact_match": true,
+                "tensor_maximum_absolute_error": 0.0,
+                "tensor_mse": 0.0,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 124,
+                "position": 8,
+                "batch_id": 13,
+                "tensor_exact_match": true,
+                "tensor_maximum_absolute_error": 0.0,
+                "tensor_mse": 0.0,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            },
+            {
+                "sample_id": 184,
+                "position": 9,
+                "batch_id": 19,
+                "tensor_exact_match": true,
+                "tensor_maximum_absolute_error": 0.0,
+                "tensor_mse": 0.0,
+                "exact_pixel_match": true,
+                "maximum_pixel_difference": 0,
+                "changed_pixels": 0,
+                "pixel_match_percentage": 100.0,
+                "mean_absolute_pixel_error": 0.0,
+                "normalized_pixel_mse": 0.0
+            }
+        ],
+        "status": "COMPLETED - Exact reproduction"
+    },
+    "original_training_checkpoints_required": false,
+    "training_datasets_required": false,
+    "original_bundle_preserved": true,
+    "additional_training": false,
+    "manual_color_correction": false,
+    "image_enhancement": false,
+    "inference_execution": "COMPLETED"
+}

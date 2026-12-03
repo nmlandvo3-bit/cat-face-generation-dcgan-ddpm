@@ -1,0 +1,64 @@
+{
+    "selected_epoch": 40,
+    "selected_weights": "EMA",
+    "generated_images": 200,
+    "real_reference_images": 500,
+    "unique_exported_pixel_images": 200,
+    "exact_duplicate_images": 0,
+    "images_above_real_chroma_p95": 117,
+    "fraction_above_real_chroma_p95": 0.585,
+    "images_outside_real_brightness_range": 95,
+    "generated_color_statistics": {
+        "number_of_images": 200,
+        "mean_rgb": [
+            0.5158246755599976,
+            0.48562565445899963,
+            0.46162018179893494
+        ],
+        "std_rgb": [
+            0.30384281277656555,
+            0.27549314498901367,
+            0.29837679862976074
+        ],
+        "per_image_mean_rgb_std": [
+            0.26135823130607605,
+            0.22502197325229645,
+            0.2469053417444229
+        ],
+        "red_minus_green": 0.030199021100997925,
+        "green_minus_blue": 0.024005472660064697,
+        "red_minus_blue": 0.05420449376106262,
+        "mean_pixel_chroma": 0.3140494227409363,
+        "mean_rgb_channel_range": 0.05420449376106262,
+        "raw_out_of_range_fraction": 0.0
+    },
+    "real_reference_statistics": {
+        "mean_pixel_chroma": {
+            "mean": 0.12094660464674234,
+            "median": 0.10162760689854622,
+            "p05": 0.03128624111413956,
+            "p95": 0.27115186154842363
+        },
+        "brightness": {
+            "mean": 0.4613325201869011,
+            "median": 0.4640688896179199,
+            "p05": 0.277454374730587,
+            "p95": 0.6272050619125366
+        },
+        "contrast": {
+            "mean": 0.20422983323037625,
+            "median": 0.1985177844762802,
+            "p05": 0.12559363879263402,
+            "p95": 0.3020900502800941
+        },
+        "channel_mean_range": {
+            "mean": 0.10095239351689815,
+            "median": 0.08110496401786804,
+            "p05": 0.012886151671409609,
+            "p95": 0.2532032310962675
+        }
+    },
+    "generation_duration_seconds": 581.5645251000824,
+    "manual_color_correction": false,
+    "final_selection": "Pending"
+}

@@ -1,0 +1,69 @@
+{
+    "packaging_run": "20261127_221940_969846",
+    "review_archive": {
+        "filename": "HW3_[redacted]_Review_Resources.zip",
+        "size_bytes": 323168595,
+        "size_mib": 308.19758892059326,
+        "sha256": "784b380a730c267d6aaaf84a4f6726844397ea24b396aa1eda4e0065370450f8",
+        "archived_files": 463,
+        "uncompressed_size_bytes": 357691699,
+        "compression_reduction_percent": 9.651636897505977,
+        "integrity_verification": "PASS"
+    },
+    "model_bundle": {
+        "copied_files": 36,
+        "size_bytes": 271661797,
+        "original_preserved": true
+    },
+    "historical_results": {
+        "copied_files": 423,
+        "size_bytes": 80766790,
+        "main_directories": [
+            {
+                "name": "DCGAN Final Experiment",
+                "directory": "dcgan/dcgan_final",
+                "copied_files": 14,
+                "size_bytes": 822532
+            },
+            {
+                "name": "DCGAN Extended V3",
+                "directory": "dcgan/dcgan_extended_v3",
+                "copied_files": 12,
+                "size_bytes": 5723532
+            },
+            {
+                "name": "DDPM Final Generation",
+                "directory": "ddpm/ddpm_optimized_v3/final_generation_epoch_040_ema",
+                "copied_files": 267,
+                "size_bytes": 37792163
+            },
+            {
+                "name": "DDPM Checkpoint Evaluation",
+                "directory": "ddpm/ddpm_optimized_v3/checkpoint_evaluation",
+                "copied_files": 96,
+                "size_bytes": 33763711
+            },
+            {
+                "name": "Comparative Analysis",
+                "directory": "comparison",
+                "copied_files": 8,
+                "size_bytes": 1530377
+            }
+        ],
+        "additional_metadata_files": 26
+    },
+    "datasets": {
+        "total_images": 21400,
+        "total_bytes": 303967701,
+        "integrity_manifest": "dataset_manifest.json",
+        "manifest_sha256": "596a30e90a675c60553c92dbd0eb3049d8adec04d4b4dd4070898ceb8fd99127",
+        "redistribution_permission": "Not yet verified",
+        "dataset_archive_created": false
+    },
+    "additional_training": false,
+    "additional_image_generation": false,
+    "review_resource_packaging": "PASS",
+    "external_hosting": "Pending",
+    "external_download_test": "Pending",
+    "final_notebook_integration": "Pending"
+}
